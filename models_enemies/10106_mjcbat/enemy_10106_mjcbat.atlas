@@ -1,55 +1,18 @@
-
 enemy_10106_mjcbat.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 A
-  rotate: false
-  xy: 111, 17
-  size: 22, 24
-  orig: 22, 24
-  offset: 0, 0
-  index: -1
+bounds:111,17,22,24
 B
-  rotate: false
-  xy: 2, 6
-  size: 108, 102
-  orig: 108, 102
-  offset: 0, 0
-  index: -1
+bounds:2,6,108,102
 C
-  rotate: false
-  xy: 104, 43
-  size: 20, 32
-  orig: 20, 32
-  offset: 0, 0
-  index: -1
+bounds:104,43,20,32
 D
-  rotate: true
-  xy: 91, 76
-  size: 31, 20
-  orig: 31, 20
-  offset: 0, 0
-  index: -1
+bounds:91,76,31,20
+rotate:90
 E
-  rotate: false
-  xy: 2, 4
-  size: 34, 17
-  orig: 34, 17
-  offset: 0, 0
-  index: -1
+bounds:2,4,34,17
 Eye_L
-  rotate: false
-  xy: 2, 96
-  size: 12, 11
-  orig: 12, 11
-  offset: 0, 0
-  index: -1
+bounds:2,96,12,11
 Eye_R
-  rotate: false
-  xy: 16, 98
-  size: 7, 9
-  orig: 7, 9
-  offset: 0, 0
-  index: -1
+bounds:16,98,7,9

@@ -1,209 +1,84 @@
-
 enemy_10086_hltigr_2.png
-size: 252,252
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:252,252
+filter:Linear,Linear
 Body_A
-  rotate: 270
-  xy: 2, 114
-  size: 61, 75
-  orig: 61, 75
-  offset: 0, 0
-  index: -1
+bounds:2,114,61,75
+rotate:270
 Body_B
-  rotate: false
-  xy: 2, 140
-  size: 119, 81
-  orig: 119, 81
-  offset: 0, 0
-  index: -1
+bounds:2,140,119,81
 Ear_L
-  rotate: 270
-  xy: 2, 79
-  size: 36, 127
-  orig: 36, 127
-  offset: 0, 0
-  index: -1
+bounds:2,79,36,127
+rotate:270
 Ear_R
-  rotate: 270
-  xy: 2, 63
-  size: 27, 119
-  orig: 27, 120
-  offset: 0, 0
-  index: -1
+bounds:2,63,27,119
+offsets:0,0,27,120
+rotate:270
 Foot_Aa
-  rotate: 270
-  xy: 159, 34
-  size: 23, 44
-  orig: 23, 44
-  offset: 0, 0
-  index: -1
+bounds:159,34,23,44
+rotate:270
 Foot_Ab
-  rotate: 180
-  xy: 106, 11
-  size: 33, 18
-  orig: 33, 18
-  offset: 0, 0
-  index: -1
+bounds:106,11,33,18
+rotate:180
 Foot_Ac
-  rotate: true
-  xy: 38, 22
-  size: 29, 37
-  orig: 29, 37
-  offset: 0, 0
-  index: -1
+bounds:38,22,29,37
+rotate:90
 Foot_Ba
-  rotate: 180
-  xy: 37, 3
-  size: 28, 24
-  orig: 28, 24
-  offset: 0, 0
-  index: -1
+bounds:37,3,28,24
+rotate:180
 Foot_Bb
-  rotate: 270
-  xy: 174, 58
-  size: 29, 39
-  orig: 29, 39
-  offset: 0, 0
-  index: -1
+bounds:174,58,29,39
+rotate:270
 Foot_Bc
-  rotate: false
-  xy: 2, 8
-  size: 32, 18
-  orig: 32, 18
-  offset: 0, 0
-  index: -1
+bounds:2,8,32,18
 Foot_Bd
-  rotate: true
-  xy: 216, 7
-  size: 21, 30
-  orig: 21, 30
-  offset: 0, 0
-  index: -1
+bounds:216,7,21,30
+rotate:90
 Foot_Ca
-  rotate: false
-  xy: 50, 146
-  size: 24, 20
-  orig: 24, 20
-  offset: 0, 0
-  index: -1
+bounds:50,146,24,20
 Foot_Cb
-  rotate: true
-  xy: 131, 56
-  size: 32, 41
-  orig: 32, 41
-  offset: 0, 0
-  index: -1
+bounds:131,56,32,41
+rotate:90
 Foot_Cc
-  rotate: false
-  xy: 77, 24
-  size: 31, 18
-  orig: 31, 18
-  offset: 0, 0
-  index: -1
+bounds:77,24,31,18
 Foot_Cd
-  rotate: true
-  xy: 69, 3
-  size: 19, 29
-  orig: 19, 29
-  offset: 0, 0
-  index: -1
+bounds:69,3,19,29
+rotate:90
 Foot_Da
-  rotate: 270
-  xy: 2, 48
-  size: 24, 43
-  orig: 24, 43
-  offset: 0, 0
-  index: -1
+bounds:2,48,24,43
+rotate:270
 Foot_Db
-  rotate: false
-  xy: 2, 28
-  size: 33, 19
-  orig: 33, 19
-  offset: 0, 0
-  index: -1
+bounds:2,28,33,19
 Foot_Dc
-  rotate: 180
-  xy: 220, 31
-  size: 29, 38
-  orig: 29, 38
-  offset: 0, 0
-  index: -1
+bounds:220,31,29,38
+rotate:180
 Head
-  rotate: false
-  xy: 185, 148
-  size: 51, 73
-  orig: 51, 73
-  offset: 0, 0
-  index: -1
+bounds:185,148,51,73
 Head_B
-  rotate: 180
-  xy: 160, 90
-  size: 64, 57
-  orig: 64, 57
-  offset: 0, 0
-  index: -1
+bounds:160,90,64,57
+rotate:180
 Ring
-  rotate: true
-  xy: 238, 177
-  size: 44, 11
-  orig: 44, 11
-  offset: 0, 0
-  index: -1
+bounds:238,177,44,11
+rotate:90
 Tail
-  rotate: 180
-  xy: 132, 15
-  size: 44, 33
-  orig: 44, 33
-  offset: 0, 0
-  index: -1
+bounds:132,15,44,33
+rotate:180
 Wing_Ca
-  rotate: false
-  xy: 102, 124
-  size: 75, 20
-  orig: 75, 20
-  offset: 0, 0
-  index: -1
+bounds:102,124,75,20
 Wing_Cb
-  rotate: true
-  xy: 123, 146
-  size: 75, 61
-  orig: 75, 61
-  offset: 0, 0
-  index: -1
+bounds:123,146,75,61
+rotate:90
 Wing_Cc
-  rotate: true
-  xy: 85, 98
-  size: 24, 62
-  orig: 24, 62
-  offset: 0, 0
-  index: -1
+bounds:85,98,24,62
+rotate:90
 Wing_Cd
-  rotate: 270
-  xy: 46, 43
-  size: 21, 84
-  orig: 21, 84
-  offset: 0, 0
-  index: -1
+bounds:46,43,21,84
+rotate:270
 Wings_A
-  rotate: true
-  xy: 205, 53
-  size: 68, 44
-  orig: 68, 44
-  offset: 0, 0
-  index: -1
+bounds:205,53,68,44
+rotate:90
 Wings_Ab
-  rotate: false
-  xy: 224, 124
-  size: 23, 22
-  orig: 23, 22
-  offset: 0, 0
-  index: -1
+bounds:224,124,23,22
 Wings_B
-  rotate: true
-  xy: 180, 16
-  size: 29, 39
-  orig: 31, 42
-  offset: 0, 0
-  index: -1
+bounds:180,16,29,39
+offsets:0,0,31,42
+rotate:90

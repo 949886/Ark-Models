@@ -1,125 +1,46 @@
-
 enemy_10084_hlegle_2.png
-size: 244,244
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:244,244
+filter:Linear,Linear
 ACC_A
-  rotate: true
-  xy: 31, 64
-  size: 71, 90
-  orig: 71, 90
-  offset: 0, 0
-  index: -1
+bounds:31,64,71,90
+rotate:90
 ACC_B
-  rotate: 180
-  xy: 175, 20
-  size: 67, 31
-  orig: 67, 31
-  offset: 0, 0
-  index: -1
+bounds:175,20,67,31
+rotate:180
 ACC_C
-  rotate: true
-  xy: 71, 84
-  size: 117, 83
-  orig: 117, 83
-  offset: 0, 0
-  index: -1
+bounds:71,84,117,83
+rotate:90
 Body_A
-  rotate: false
-  xy: 2, 182
-  size: 23, 19
-  orig: 23, 19
-  offset: 0, 0
-  index: -1
+bounds:2,182,23,19
 Body_Aa
-  rotate: false
-  xy: 126, 193
-  size: 16, 7
-  orig: 16, 7
-  offset: 0, 0
-  index: -1
+bounds:126,193,16,7
 Body_B
-  rotate: false
-  xy: 149, 132
-  size: 54, 68
-  orig: 54, 68
-  offset: 0, 0
-  index: -1
+bounds:149,132,54,68
 Body_C
-  rotate: false
-  xy: 2, 85
-  size: 96, 116
-  orig: 96, 118
-  offset: 0, 2
-  index: -1
+bounds:2,85,96,116
+offsets:0,2,96,118
 Body_D
-  rotate: false
-  xy: 159, 8
-  size: 25, 35
-  orig: 25, 35
-  offset: 0, 0
-  index: -1
+bounds:159,8,25,35
 Body_E
-  rotate: 270
-  xy: 138, 40
-  size: 91, 59
-  orig: 91, 59
-  offset: 0, 0
-  index: -1
+bounds:138,40,91,59
+rotate:270
 Body_F
-  rotate: 180
-  xy: 203, 56
-  size: 39, 115
-  orig: 39, 115
-  offset: 0, 0
-  index: -1
+bounds:203,56,39,115
+rotate:180
 Body_G
-  rotate: true
-  xy: 2, 37
-  size: 52, 62
-  orig: 52, 62
-  offset: 0, 0
-  index: -1
+bounds:2,37,52,62
+rotate:90
 Foot_A
-  rotate: true
-  xy: 31, 3
-  size: 31, 32
-  orig: 31, 32
-  offset: 0, 0
-  index: -1
+bounds:31,3,31,32
+rotate:90
 Foot_B
-  rotate: false
-  xy: 105, 83
-  size: 29, 24
-  orig: 29, 24
-  offset: 0, 0
-  index: -1
+bounds:105,83,29,24
 Foot_C
-  rotate: false
-  xy: 65, 28
-  size: 41, 37
-  orig: 41, 37
-  offset: 0, 0
-  index: -1
+bounds:65,28,41,37
 Foot_D
-  rotate: false
-  xy: 108, 44
-  size: 29, 19
-  orig: 29, 19
-  offset: 0, 0
-  index: -1
+bounds:108,44,29,19
 Foot_E
-  rotate: true
-  xy: 205, 172
-  size: 29, 36
-  orig: 29, 36
-  offset: 0, 0
-  index: -1
+bounds:205,172,29,36
+rotate:90
 Ring
-  rotate: false
-  xy: 108, 15
-  size: 49, 23
-  orig: 49, 23
-  offset: 0, 0
-  index: -1
+bounds:108,15,49,23

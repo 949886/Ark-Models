@@ -1,41 +1,18 @@
-
 enemy_1398_dhdcr_2.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 F_Body
-  rotate: false
-  xy: 2, 2
-  size: 51, 208
-  orig: 51, 208
-  offset: 0, 0
-  index: -1
+bounds:2,2,51,208
 F_Body_2
-  rotate: false
-  xy: 55, 3
-  size: 50, 207
-  orig: 50, 207
-  offset: 0, 0
-  index: -1
+bounds:55,3,50,207
 F_Glow
-  rotate: true
-  xy: 107, 95
-  size: 56, 19
-  orig: 56, 20
-  offset: 0, 0
-  index: -1
+bounds:107,95,56,19
+offsets:0,0,56,20
+rotate:90
 F_RedGlow
-  rotate: true
-  xy: 107, 153
-  size: 57, 24
-  orig: 58, 24
-  offset: 0, 0
-  index: -1
+bounds:107,153,57,24
+offsets:0,0,58,24
+rotate:90
 F_RedPoint
-  rotate: false
-  xy: 107, 80
-  size: 9, 13
-  orig: 10, 14
-  offset: 1, 1
-  index: -1
+bounds:107,80,9,13
+offsets:1,1,10,14

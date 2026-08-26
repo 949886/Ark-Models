@@ -1,160 +1,52 @@
-
 enemy_10048_prtsld.png
-size: 316,316
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:316,316
+filter:Linear,Linear
 Belt
-  rotate: false
-  xy: 181, 115
-  size: 116, 41
-  orig: 116, 41
-  offset: 0, 0
-  index: -1
+bounds:181,115,116,41
 Body
-  rotate: true
-  xy: 116, 180
-  size: 96, 92
-  orig: 96, 92
-  offset: 0, 0
-  index: -1
+bounds:116,180,96,92
+rotate:90
 Hair
-  rotate: false
-  xy: 175, 4
-  size: 79, 57
-  orig: 79, 57
-  offset: 0, 0
-  index: -1
+bounds:175,4,79,57
 HairB
-  rotate: 270
-  xy: 112, 72
-  size: 41, 37
-  orig: 41, 37
-  offset: 0, 0
-  index: -1
+bounds:112,72,41,37
+rotate:270
 Head
-  rotate: false
-  xy: 113, 114
-  size: 66, 57
-  orig: 66, 57
-  offset: 0, 0
-  index: -1
+bounds:113,114,66,57
 Hip
-  rotate: false
-  xy: 2, 111
-  size: 95, 33
-  orig: 95, 33
-  offset: 0, 0
-  index: -1
+bounds:2,111,95,33
 Knife
-  rotate: true
-  xy: 95, 7
-  size: 38, 79
-  orig: 38, 79
-  offset: 0, 0
-  index: -1
+bounds:95,7,38,79
+rotate:90
 L_Foot
-  rotate: false
-  xy: 254, 5
-  size: 46, 13
-  orig: 46, 13
-  offset: 0, 0
-  index: -1
+bounds:254,5,46,13
 L_Forearm
-  rotate: false
-  xy: 266, 21
-  size: 48, 41
-  orig: 48, 41
-  offset: 0, 0
-  index: -1
+bounds:266,21,48,41
 L_Hand
-  rotate: false
-  xy: 278, 231
-  size: 35, 44
-  orig: 35, 44
-  offset: 0, 0
-  index: -1
+bounds:278,231,35,44
 L_Shank
-  rotate: 270
-  xy: 45, 3
-  size: 54, 57
-  orig: 54, 57
-  offset: 0, 0
-  index: -1
+bounds:45,3,54,57
+rotate:270
 L_Thigh
-  rotate: false
-  xy: 266, 63
-  size: 46, 51
-  orig: 46, 51
-  offset: 0, 0
-  index: -1
+bounds:266,63,46,51
 L_Upperarm
-  rotate: true
-  xy: 137, 48
-  size: 66, 73
-  orig: 66, 73
-  offset: 0, 0
-  index: -1
+bounds:137,48,66,73
+rotate:90
 Mouth
-  rotate: false
-  xy: 108, 269
-  size: 15, 6
-  orig: 15, 6
-  offset: 0, 0
-  index: -1
+bounds:108,269,15,6
 R_Foot
-  rotate: false
-  xy: 242, 145
-  size: 47, 13
-  orig: 47, 13
-  offset: 0, 0
-  index: -1
+bounds:242,145,47,13
 R_Forearm
-  rotate: false
-  xy: 57, 58
-  size: 53, 50
-  orig: 53, 50
-  offset: 0, 0
-  index: -1
+bounds:57,58,53,50
 R_Hand
-  rotate: false
-  xy: 2, 12
-  size: 29, 38
-  orig: 29, 38
-  offset: 0, 0
-  index: -1
+bounds:2,12,29,38
 R_Shank
-  rotate: false
-  xy: 2, 52
-  size: 53, 56
-  orig: 53, 56
-  offset: 0, 0
-  index: -1
+bounds:2,52,53,56
 R_Thigh
-  rotate: false
-  xy: 263, 160
-  size: 50, 52
-  orig: 50, 52
-  offset: 0, 0
-  index: -1
+bounds:263,160,50,52
 R_Upperarm
-  rotate: false
-  xy: 212, 56
-  size: 52, 57
-  orig: 52, 57
-  offset: 0, 0
-  index: -1
+bounds:212,56,52,57
 Shield
-  rotate: false
-  xy: 2, 145
-  size: 125, 131
-  orig: 125, 131
-  offset: 0, 0
-  index: -1
+bounds:2,145,125,131
 cloth
-  rotate: false
-  xy: 191, 157
-  size: 86, 118
-  orig: 86, 118
-  offset: 0, 0
-  index: -1
+bounds:191,157,86,118

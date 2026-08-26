@@ -1,223 +1,80 @@
-
 enemy_10022_vtskny.png
-size: 276,276
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:276,276
+filter:Linear,Linear
 Body_A
-  rotate: true
-  xy: 99, 17
-  size: 25, 28
-  orig: 25, 28
-  offset: 0, 0
-  index: -1
+bounds:99,17,25,28
+rotate:90
 Body_B
-  rotate: false
-  xy: 146, 59
-  size: 42, 27
-  orig: 42, 27
-  offset: 0, 0
-  index: -1
+bounds:146,59,42,27
 Body_C
-  rotate: false
-  xy: 172, 10
-  size: 28, 25
-  orig: 28, 25
-  offset: 0, 0
-  index: -1
+bounds:172,10,28,25
 Body_D
-  rotate: true
-  xy: 31, 166
-  size: 12, 24
-  orig: 12, 24
-  offset: 0, 0
-  index: -1
+bounds:31,166,12,24
+rotate:90
 Body_E
-  rotate: true
-  xy: 42, 30
-  size: 26, 55
-  orig: 26, 55
-  offset: 0, 0
-  index: -1
+bounds:42,30,26,55
+rotate:90
 Body_F
-  rotate: true
-  xy: 209, 35
-  size: 15, 49
-  orig: 15, 49
-  offset: 0, 0
-  index: -1
+bounds:209,35,15,49
+rotate:90
 Body_G
-  rotate: false
-  xy: 155, 87
-  size: 32, 43
-  orig: 32, 43
-  offset: 0, 0
-  index: -1
+bounds:155,87,32,43
 Body_H
-  rotate: 270
-  xy: 109, 128
-  size: 44, 105
-  orig: 46, 105
-  offset: 2, 0
-  index: -1
+bounds:109,128,44,105
+offsets:2,0,46,105
+rotate:270
 Body_I
-  rotate: false
-  xy: 97, 172
-  size: 52, 72
-  orig: 52, 72
-  offset: 0, 0
-  index: -1
+bounds:97,172,52,72
 Body_J
-  rotate: true
-  xy: 201, 8
-  size: 25, 28
-  orig: 25, 28
-  offset: 0, 0
-  index: -1
+bounds:201,8,25,28
+rotate:90
 Body_K
-  rotate: 270
-  xy: 190, 51
-  size: 27, 81
-  orig: 27, 81
-  offset: 0, 0
-  index: -1
+bounds:190,51,27,81
+rotate:270
 Body_L
-  rotate: true
-  xy: 131, 34
-  size: 23, 39
-  orig: 23, 39
-  offset: 0, 0
-  index: -1
+bounds:131,34,23,39
+rotate:90
 Body_M
-  rotate: true
-  xy: 151, 172
-  size: 73, 60
-  orig: 73, 60
-  offset: 0, 0
-  index: -1
+bounds:151,172,73,60
+rotate:90
 Body_N
-  rotate: 270
-  xy: 50, 50
-  size: 46, 65
-  orig: 46, 65
-  offset: 0, 0
-  index: -1
+bounds:50,50,46,65
+rotate:270
 Foot_A
-  rotate: false
-  xy: 2, 29
-  size: 35, 21
-  orig: 35, 21
-  offset: 0, 0
-  index: -1
+bounds:2,29,35,21
 Foot_B
-  rotate: true
-  xy: 2, 51
-  size: 29, 38
-  orig: 29, 38
-  offset: 0, 0
-  index: -1
+bounds:2,51,29,38
+rotate:90
 Foot_C
-  rotate: false
-  xy: 213, 193
-  size: 46, 52
-  orig: 46, 52
-  offset: 0, 0
-  index: -1
+bounds:213,193,46,52
 Foot_D
-  rotate: false
-  xy: 42, 83
-  size: 52, 28
-  orig: 52, 28
-  offset: 0, 0
-  index: -1
+bounds:42,83,52,28
 Foot_E
-  rotate: false
-  xy: 2, 89
-  size: 38, 41
-  orig: 38, 41
-  offset: 0, 0
-  index: -1
+bounds:2,89,38,41
 Foot_F
-  rotate: false
-  xy: 172, 36
-  size: 36, 21
-  orig: 36, 21
-  offset: 0, 0
-  index: -1
+bounds:172,36,36,21
 Foot_G
-  rotate: true
-  xy: 189, 74
-  size: 32, 51
-  orig: 32, 51
-  offset: 0, 0
-  index: -1
+bounds:189,74,32,51
+rotate:90
 Head_A
-  rotate: false
-  xy: 123, 6
-  size: 47, 19
-  orig: 47, 19
-  offset: 0, 0
-  index: -1
+bounds:123,6,47,19
 Head_B
-  rotate: false
-  xy: 189, 107
-  size: 66, 32
-  orig: 66, 32
-  offset: 0, 0
-  index: -1
+bounds:189,107,66,32
 Head_C
-  rotate: 270
-  xy: 37, 4
-  size: 32, 37
-  orig: 32, 37
-  offset: 0, 0
-  index: -1
+bounds:37,4,32,37
+rotate:270
 Head_D
-  rotate: false
-  xy: 74, 125
-  size: 54, 52
-  orig: 54, 52
-  offset: 0, 0
-  index: -1
+bounds:74,125,54,52
 Head_E
-  rotate: false
-  xy: 215, 142
-  size: 46, 50
-  orig: 46, 50
-  offset: 0, 0
-  index: -1
+bounds:215,142,46,50
 Head_F
-  rotate: false
-  xy: 241, 65
-  size: 31, 41
-  orig: 31, 41
-  offset: 0, 0
-  index: -1
+bounds:241,65,31,41
 Head_G
-  rotate: true
-  xy: 100, 45
-  size: 42, 34
-  orig: 42, 34
-  offset: 0, 0
-  index: -1
+bounds:100,45,42,34
+rotate:90
 Head_H
-  rotate: false
-  xy: 2, 138
-  size: 27, 18
-  orig: 27, 18
-  offset: 0, 0
-  index: -1
+bounds:2,138,27,18
 crabstick
-  rotate: false
-  xy: 2, 179
-  size: 94, 65
-  orig: 94, 65
-  offset: 0, 0
-  index: -1
+bounds:2,179,94,65
 sword
-  rotate: false
-  xy: 2, 86
-  size: 142, 91
-  orig: 142, 91
-  offset: 0, 0
-  index: -1
+bounds:2,86,142,91

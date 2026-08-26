@@ -1,125 +1,48 @@
-
 enemy_7020_xbtor.png
-size: 288,288
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:288,288
+filter:Linear,Linear
 C_Back
-  rotate: false
-  xy: 2, 119
-  size: 206, 155
-  orig: 206, 155
-  offset: 0, 0
-  index: -1
+bounds:2,119,206,155
 C_Body
-  rotate: 180
-  xy: 2, 26
-  size: 159, 92
-  orig: 160, 92
-  offset: 0, 0
-  index: -1
+bounds:2,26,159,92
+offsets:0,0,160,92
+rotate:180
 C_Head
-  rotate: false
-  xy: 162, 12
-  size: 96, 106
-  orig: 96, 106
-  offset: 0, 0
-  index: -1
+bounds:162,12,96,106
 C_Leg_01
-  rotate: false
-  xy: 49, 6
-  size: 46, 19
-  orig: 46, 19
-  offset: 0, 0
-  index: -1
+bounds:49,6,46,19
 C_Leg_02
-  rotate: false
-  xy: 242, 184
-  size: 44, 49
-  orig: 44, 49
-  offset: 0, 0
-  index: -1
+bounds:242,184,44,49
 C_Leg_03
-  rotate: true
-  xy: 254, 236
-  size: 38, 29
-  orig: 38, 29
-  offset: 0, 0
-  index: -1
+bounds:254,236,38,29
+rotate:90
 C_Leg_06
-  rotate: true
-  xy: 254, 236
-  size: 38, 29
-  orig: 38, 29
-  offset: 0, 0
-  index: -1
+bounds:254,236,38,29
+rotate:90
 C_Leg_04
-  rotate: true
-  xy: 267, 87
-  size: 46, 19
-  orig: 46, 19
-  offset: 0, 0
-  index: -1
+bounds:267,87,46,19
+rotate:90
 C_Leg_05
-  rotate: true
-  xy: 209, 214
-  size: 60, 43
-  orig: 60, 43
-  offset: 0, 0
-  index: -1
+bounds:209,214,60,43
+rotate:90
 C_Leg_07
-  rotate: false
-  xy: 95, 6
-  size: 46, 19
-  orig: 46, 19
-  offset: 0, 0
-  index: -1
+bounds:95,6,46,19
 C_Leg_08
-  rotate: false
-  xy: 209, 153
-  size: 37, 49
-  orig: 40, 49
-  offset: 0, 0
-  index: -1
+bounds:209,153,37,49
+offsets:0,0,40,49
 C_Leg_09
-  rotate: false
-  xy: 210, 121
-  size: 37, 31
-  orig: 37, 31
-  offset: 0, 0
-  index: -1
+bounds:210,121,37,31
 C_Leg_10
-  rotate: true
-  xy: 260, 48
-  size: 45, 18
-  orig: 45, 18
-  offset: 0, 0
-  index: -1
+bounds:260,48,45,18
+rotate:90
 C_Leg_11
-  rotate: false
-  xy: 248, 135
-  size: 38, 47
-  orig: 41, 47
-  offset: 0, 0
-  index: -1
+bounds:248,135,38,47
+offsets:0,0,41,47
 C_Leg_12
-  rotate: false
-  xy: 144, 13
-  size: 37, 29
-  orig: 37, 29
-  offset: 0, 0
-  index: -1
+bounds:144,13,37,29
 C_Mouth
-  rotate: true
-  xy: 260, 14
-  size: 32, 17
-  orig: 32, 17
-  offset: 0, 0
-  index: -1
+bounds:260,14,32,17
+rotate:90
 C_Tail
-  rotate: 180
-  xy: 2, 3
-  size: 46, 34
-  orig: 46, 34
-  offset: 0, 0
-  index: -1
+bounds:2,3,46,34
+rotate:180

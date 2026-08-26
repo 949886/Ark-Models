@@ -1,321 +1,120 @@
-
 enemy_10091_hlsttu_3.png
-size: 344,344
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:344,344
+filter:Linear,Linear
 C_Ahoge
-  rotate: true
-  xy: 114, 78
-  size: 28, 25
-  orig: 28, 25
-  offset: 0, 0
-  index: -1
+bounds:114,78,28,25
+rotate:90
 C_B_HeadCloth
-  rotate: false
-  xy: 130, 21
-  size: 92, 74
-  orig: 92, 74
-  offset: 0, 0
-  index: -1
+bounds:130,21,92,74
 C_Chest
-  rotate: true
-  xy: 204, 21
-  size: 48, 66
-  orig: 48, 66
-  offset: 0, 0
-  index: -1
+bounds:204,21,48,66
+rotate:90
 C_F_L_Arm_Ex
-  rotate: false
-  xy: 128, 173
-  size: 32, 46
-  orig: 32, 47
-  offset: 0, 0
-  index: -1
+bounds:128,173,32,46
+offsets:0,0,32,47
 C_L_Arm
-  rotate: true
-  xy: 78, 6
-  size: 32, 40
-  orig: 32, 40
-  offset: 0, 0
-  index: -1
+bounds:78,6,32,40
+rotate:90
 C_L_ArmCloth_A
-  rotate: 180
-  xy: 117, 221
-  size: 169, 119
-  orig: 169, 119
-  offset: 0, 0
-  index: -1
+bounds:117,221,169,119
+rotate:180
 C_L_ArmCloth_B
-  rotate: 180
-  xy: 248, 102
-  size: 89, 108
-  orig: 89, 108
-  offset: 0, 0
-  index: -1
+bounds:248,102,89,108
+rotate:180
 C_L_ArmCloth_ExA
-  rotate: 270
-  xy: 223, 64
-  size: 51, 118
-  orig: 51, 118
-  offset: 0, 0
-  index: -1
+bounds:223,64,51,118
+rotate:270
 C_L_ArmCloth_ExB
-  rotate: true
-  xy: 90, 40
-  size: 37, 69
-  orig: 37, 69
-  offset: 0, 0
-  index: -1
+bounds:90,40,37,69
+rotate:90
 C_L_Face
-  rotate: false
-  xy: 124, 89
-  size: 73, 69
-  orig: 73, 69
-  offset: 0, 0
-  index: -1
+bounds:124,89,73,69
 C_L_Fin_Ba
-  rotate: false
-  xy: 144, 163
-  size: 13, 9
-  orig: 13, 9
-  offset: 0, 0
-  index: -1
+bounds:144,163,13,9
 C_L_Fin_Bb
-  rotate: false
-  xy: 191, 310
-  size: 18, 10
-  orig: 18, 10
-  offset: 0, 0
-  index: -1
+bounds:191,310,18,10
 C_L_Fin_Bc
-  rotate: false
-  xy: 221, 329
-  size: 20, 10
-  orig: 20, 10
-  offset: 0, 0
-  index: -1
+bounds:221,329,20,10
 C_L_Fin_a
-  rotate: false
-  xy: 153, 286
-  size: 20, 12
-  orig: 20, 12
-  offset: 0, 0
-  index: -1
+bounds:153,286,20,12
 C_L_Fin_b
-  rotate: false
-  xy: 268, 195
-  size: 21, 15
-  orig: 22, 15
-  offset: 1, 0
-  index: -1
+bounds:268,195,21,15
+offsets:1,0,22,15
 C_L_Fin_c
-  rotate: false
-  xy: 243, 136
-  size: 14, 15
-  orig: 14, 15
-  offset: 0, 0
-  index: -1
+bounds:243,136,14,15
 C_L_Forearm
-  rotate: false
-  xy: 310, 25
-  size: 32, 43
-  orig: 32, 43
-  offset: 0, 0
-  index: -1
+bounds:310,25,32,43
 C_L_Forearm_B
-  rotate: true
-  xy: 2, 8
-  size: 34, 37
-  orig: 34, 37
-  offset: 0, 0
-  index: -1
+bounds:2,8,34,37
+rotate:90
 C_L_Hair
-  rotate: 270
-  xy: 180, 6
-  size: 27, 67
-  orig: 28, 67
-  offset: 0, 0
-  index: -1
+bounds:180,6,27,67
+offsets:0,0,28,67
+rotate:270
 C_L_Hand
-  rotate: false
-  xy: 301, 3
-  size: 24, 20
-  orig: 24, 20
-  offset: 0, 0
-  index: -1
+bounds:301,3,24,20
 C_L_Hand_B
-  rotate: true
-  xy: 90, 225
-  size: 18, 25
-  orig: 19, 26
-  offset: 1, 1
-  index: -1
+bounds:90,225,18,25
+offsets:1,1,19,26
+rotate:90
 C_L_Horn
-  rotate: false
-  xy: 268, 212
-  size: 74, 86
-  orig: 74, 86
-  offset: 0, 0
-  index: -1
+bounds:268,212,74,86
 C_L_Wing_A
-  rotate: false
-  xy: 132, 300
-  size: 57, 39
-  orig: 57, 39
-  offset: 0, 0
-  index: -1
+bounds:132,300,57,39
 C_L_Wing_B
-  rotate: false
-  xy: 63, 74
-  size: 49, 65
-  orig: 49, 65
-  offset: 0, 0
-  index: -1
+bounds:63,74,49,65
 C_Leg
-  rotate: true
-  xy: 162, 151
-  size: 69, 103
-  orig: 69, 103
-  offset: 0, 0
-  index: -1
+bounds:162,151,69,103
+rotate:90
 C_R_Arm
-  rotate: true
-  xy: 288, 306
-  size: 33, 48
-  orig: 33, 48
-  offset: 0, 0
-  index: -1
+bounds:288,306,33,48
+rotate:90
 C_R_Fin_Ba
-  rotate: false
-  xy: 270, 303
-  size: 16, 9
-  orig: 16, 9
-  offset: 0, 0
-  index: -1
+bounds:270,303,16,9
 C_R_Fin_Bb
-  rotate: false
-  xy: 268, 184
-  size: 16, 9
-  orig: 16, 9
-  offset: 0, 0
-  index: -1
+bounds:268,184,16,9
 C_R_Fin_Bc
-  rotate: false
-  xy: 153, 277
-  size: 18, 8
-  orig: 18, 8
-  offset: 0, 0
-  index: -1
+bounds:153,277,18,8
 C_R_Fin_a
-  rotate: false
-  xy: 253, 227
-  size: 12, 14
-  orig: 12, 14
-  offset: 0, 0
-  index: -1
+bounds:253,227,12,14
 C_R_Fin_b
-  rotate: false
-  xy: 102, 210
-  size: 16, 13
-  orig: 16, 13
-  offset: 0, 0
-  index: -1
+bounds:102,210,16,13
 C_R_Fin_c
-  rotate: false
-  xy: 125, 162
-  size: 16, 9
-  orig: 16, 9
-  offset: 0, 0
-  index: -1
+bounds:125,162,16,9
 C_R_Fin_d
-  rotate: false
-  xy: 132, 261
-  size: 17, 9
-  orig: 17, 9
-  offset: 0, 0
-  index: -1
+bounds:132,261,17,9
 C_R_Fin_e
-  rotate: false
-  xy: 62, 231
-  size: 22, 12
-  orig: 22, 12
-  offset: 0, 0
-  index: -1
+bounds:62,231,22,12
 C_R_Forearm
-  rotate: true
-  xy: 41, 9
-  size: 33, 35
-  orig: 33, 36
-  offset: 0, 1
-  index: -1
+bounds:41,9,33,35
+offsets:0,1,33,36
+rotate:90
 C_R_Forearm_B
-  rotate: true
-  xy: 2, 77
-  size: 25, 41
-  orig: 26, 41
-  offset: 0, 0
-  index: -1
+bounds:2,77,25,41
+offsets:0,0,26,41
+rotate:90
 C_R_Hair
-  rotate: true
-  xy: 2, 141
-  size: 103, 125
-  orig: 103, 125
-  offset: 0, 0
-  index: -1
+bounds:2,141,103,125
+rotate:90
 C_R_Hand
-  rotate: false
-  xy: 191, 321
-  size: 28, 18
-  orig: 29, 18
-  offset: 1, 0
-  index: -1
+bounds:191,321,28,18
+offsets:1,0,29,18
 C_R_Hand_B
-  rotate: false
-  xy: 132, 272
-  size: 19, 26
-  orig: 20, 27
-  offset: 0, 1
-  index: -1
+bounds:132,272,19,26
+offsets:0,1,20,27
 C_R_Horn
-  rotate: true
-  xy: 2, 44
-  size: 28, 85
-  orig: 28, 86
-  offset: 0, 1
-  index: -1
+bounds:2,44,28,85
+offsets:0,1,28,86
+rotate:90
 C_R_Wing_A
-  rotate: true
-  xy: 271, 15
-  size: 46, 28
-  orig: 47, 29
-  offset: 1, 0
-  index: -1
+bounds:271,15,46,28
+offsets:1,0,47,29
+rotate:90
 C_R_Wing_Aa
-  rotate: false
-  xy: 153, 9
-  size: 25, 12
-  orig: 25, 12
-  offset: 0, 0
-  index: -1
+bounds:153,9,25,12
 C_R_Wing_B
-  rotate: false
-  xy: 2, 104
-  size: 59, 61
-  orig: 59, 61
-  offset: 0, 0
-  index: -1
+bounds:2,104,59,61
 C_Ring
-  rotate: false
-  xy: 2, 245
-  size: 128, 94
-  orig: 128, 94
-  offset: 0, 0
-  index: -1
+bounds:2,245,128,94
 C_Waist
-  rotate: false
-  xy: 199, 109
-  size: 42, 49
-  orig: 42, 49
-  offset: 0, 0
-  index: -1
+bounds:199,109,42,49

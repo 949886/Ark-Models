@@ -1,419 +1,160 @@
-
 enemy_1557_trcerb.png
-size: 452,452
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:452,452
+filter:Linear,Linear
 Body_A
-  rotate: false
-  xy: 2, 286
-  size: 189, 135
-  orig: 189, 135
-  offset: 0, 0
-  index: -1
+bounds:2,286,189,135
 Body_BL_Leg_A
-  rotate: false
-  xy: 366, 265
-  size: 38, 20
-  orig: 38, 20
-  offset: 0, 0
-  index: -1
+bounds:366,265,38,20
 Body_BL_Leg_B
-  rotate: false
-  xy: 298, 19
-  size: 82, 60
-  orig: 82, 60
-  offset: 0, 0
-  index: -1
+bounds:298,19,82,60
 Body_BL_Leg_C
-  rotate: 270
-  xy: 50, 65
-  size: 75, 82
-  orig: 75, 82
-  offset: 0, 0
-  index: -1
+bounds:50,65,75,82
+rotate:270
 Body_BL_Leg_D
-  rotate: false
-  xy: 178, 374
-  size: 39, 47
-  orig: 39, 47
-  offset: 0, 0
-  index: -1
+bounds:178,374,39,47
 Body_BR_Leg_A
-  rotate: false
-  xy: 229, 10
-  size: 41, 19
-  orig: 41, 19
-  offset: 0, 0
-  index: -1
+bounds:229,10,41,19
 Body_BR_Leg_B
-  rotate: false
-  xy: 406, 24
-  size: 44, 33
-  orig: 44, 33
-  offset: 0, 0
-  index: -1
+bounds:406,24,44,33
 Body_BR_Leg_C
-  rotate: 270
-  xy: 282, 60
-  size: 68, 79
-  orig: 68, 79
-  offset: 0, 0
-  index: -1
+bounds:282,60,68,79
+rotate:270
 Body_BR_Leg_D
-  rotate: false
-  xy: 269, 22
-  size: 41, 38
-  orig: 41, 38
-  offset: 0, 0
-  index: -1
+bounds:269,22,41,38
 Body_FL_Leg_A
-  rotate: true
-  xy: 66, 254
-  size: 44, 23
-  orig: 44, 23
-  offset: 0, 0
-  index: -1
+bounds:66,254,44,23
+rotate:90
 Body_FL_Leg_B
-  rotate: true
-  xy: 406, 362
-  size: 58, 44
-  orig: 58, 44
-  offset: 0, 0
-  index: -1
+bounds:406,362,58,44
+rotate:90
 Body_FL_Leg_C
-  rotate: false
-  xy: 2, 28
-  size: 55, 74
-  orig: 55, 74
-  offset: 0, 0
-  index: -1
+bounds:2,28,55,74
 Body_FL_Leg_D
-  rotate: false
-  xy: 56, 21
-  size: 40, 46
-  orig: 40, 46
-  offset: 0, 0
-  index: -1
+bounds:56,21,40,46
 Body_FR_Leg_A
-  rotate: false
-  xy: 270, 198
-  size: 42, 21
-  orig: 42, 21
-  offset: 0, 0
-  index: -1
+bounds:270,198,42,21
 Body_FR_Leg_B
-  rotate: 180
-  xy: 2, 390
-  size: 49, 30
-  orig: 49, 30
-  offset: 0, 0
-  index: -1
+bounds:2,390,49,30
+rotate:180
 Body_FR_Leg_C
-  rotate: true
-  xy: 98, 36
-  size: 44, 80
-  orig: 44, 80
-  offset: 0, 0
-  index: -1
+bounds:98,36,44,80
+rotate:90
 Body_FR_Leg_D
-  rotate: false
-  xy: 204, 96
-  size: 38, 45
-  orig: 38, 45
-  offset: 0, 0
-  index: -1
+bounds:204,96,38,45
 Body_Tail_A
-  rotate: false
-  xy: 420, 405
-  size: 28, 17
-  orig: 28, 18
-  offset: 0, 0
-  index: -1
+bounds:420,405,28,17
+offsets:0,0,28,18
 Body_Tail_B
-  rotate: false
-  xy: 284, 155
-  size: 166, 96
-  orig: 166, 97
-  offset: 0, 0
-  index: -1
+bounds:284,155,166,96
+offsets:0,0,166,97
 L_Dog_F
-  rotate: false
-  xy: 383, 249
-  size: 66, 59
-  orig: 66, 59
-  offset: 0, 0
-  index: -1
+bounds:383,249,66,59
 L_Dog_Head_A
-  rotate: true
-  xy: 341, 5
-  size: 25, 33
-  orig: 25, 33
-  offset: 0, 0
-  index: -1
+bounds:341,5,25,33
+rotate:90
 L_Dog_Head_B
-  rotate: false
-  xy: 2, 410
-  size: 18, 10
-  orig: 18, 10
-  offset: 0, 0
-  index: -1
+bounds:2,410,18,10
 L_Dog_Head_C
-  rotate: false
-  xy: 131, 75
-  size: 82, 70
-  orig: 82, 70
-  offset: 0, 0
-  index: -1
+bounds:131,75,82,70
 L_Dog_Head_D
-  rotate: false
-  xy: 154, 15
-  size: 46, 29
-  orig: 46, 29
-  offset: 0, 0
-  index: -1
+bounds:154,15,46,29
 L_Dog_Head_E
-  rotate: true
-  xy: 177, 142
-  size: 84, 109
-  orig: 84, 109
-  offset: 0, 0
-  index: -1
+bounds:177,142,84,109
+rotate:90
 L_Dog_Head_F
-  rotate: false
-  xy: 378, 8
-  size: 37, 28
-  orig: 37, 28
-  offset: 0, 0
-  index: -1
+bounds:378,8,37,28
 L_U_Head_A
-  rotate: true
-  xy: 234, 215
-  size: 108, 130
-  orig: 108, 130
-  offset: 0, 0
-  index: -1
+bounds:234,215,108,130
+rotate:90
 L_U_Head_B
-  rotate: true
-  xy: 80, 130
-  size: 76, 97
-  orig: 76, 98
-  offset: 0, 0
-  index: -1
+bounds:80,130,76,97
+offsets:0,0,76,98
+rotate:90
 L_U_Head_C
-  rotate: false
-  xy: 397, 381
-  size: 15, 17
-  orig: 16, 18
-  offset: 0, 1
-  index: -1
+bounds:397,381,15,17
+offsets:0,1,16,18
 L_U_Head_D
-  rotate: false
-  xy: 299, 388
-  size: 42, 33
-  orig: 42, 34
-  offset: 0, 1
-  index: -1
+bounds:299,388,42,33
+offsets:0,1,42,34
 L_U_Head_E
-  rotate: true
-  xy: 19, 10
-  size: 21, 42
-  orig: 21, 42
-  offset: 0, 0
-  index: -1
+bounds:19,10,21,42
+rotate:90
 L_U_Head_F
-  rotate: false
-  xy: 47, 413
-  size: 9, 9
-  orig: 9, 9
-  offset: 0, 0
-  index: -1
+bounds:47,413,9,9
 M_Dog_F_A
-  rotate: true
-  xy: 424, 312
-  size: 50, 24
-  orig: 51, 24
-  offset: 0, 0
-  index: -1
+bounds:424,312,50,24
+offsets:0,0,51,24
+rotate:90
 M_Dog_F_B
-  rotate: false
-  xy: 168, 409
-  size: 17, 12
-  orig: 17, 12
-  offset: 0, 0
-  index: -1
+bounds:168,409,17,12
 M_Dog_F_C
-  rotate: false
-  xy: 217, 82
-  size: 116, 92
-  orig: 116, 95
-  offset: 0, 0
-  index: -1
+bounds:217,82,116,92
+offsets:0,0,116,95
 M_Dog_Head_A
-  rotate: false
-  xy: 243, 52
-  size: 40, 36
-  orig: 40, 36
-  offset: 0, 0
-  index: -1
+bounds:243,52,40,36
 M_Dog_Head_B
-  rotate: false
-  xy: 52, 406
-  size: 20, 14
-  orig: 20, 14
-  offset: 0, 0
-  index: -1
+bounds:52,406,20,14
 M_Dog_Head_C
-  rotate: false
-  xy: 10, 101
-  size: 80, 75
-  orig: 85, 75
-  offset: 0, 0
-  index: -1
+bounds:10,101,80,75
+offsets:0,0,85,75
 M_Dog_Head_D
-  rotate: false
-  xy: 63, 395
-  size: 47, 26
-  orig: 47, 26
-  offset: 0, 0
-  index: -1
+bounds:63,395,47,26
 M_Dog_Head_E
-  rotate: 270
-  xy: 90, 199
-  size: 101, 129
-  orig: 101, 133
-  offset: 0, 0
-  index: -1
+bounds:90,199,101,129
+offsets:0,0,101,133
+rotate:270
 M_Dog_Head_F
-  rotate: 180
-  xy: 89, 10
-  size: 38, 30
-  orig: 39, 30
-  offset: 0, 0
-  index: -1
+bounds:89,10,38,30
+offsets:0,0,39,30
+rotate:180
 M_U_Head_A
-  rotate: false
-  xy: 314, 285
-  size: 114, 137
-  orig: 131, 137
-  offset: 17, 0
-  index: -1
+bounds:314,285,114,137
+offsets:17,0,131,137
 M_U_Head_B
-  rotate: true
-  xy: 362, 99
-  size: 89, 88
-  orig: 89, 88
-  offset: 0, 0
-  index: -1
+bounds:362,99,89,88
+rotate:90
 M_U_Head_C
-  rotate: false
-  xy: 334, 408
-  size: 19, 13
-  orig: 20, 15
-  offset: 0, 1
-  index: -1
+bounds:334,408,19,13
+offsets:0,1,20,15
 M_U_Head_D
-  rotate: true
-  xy: 342, 131
-  size: 30, 47
-  orig: 30, 47
-  offset: 0, 0
-  index: -1
+bounds:342,131,30,47
+rotate:90
 M_U_Head_E
-  rotate: false
-  xy: 441, 389
-  size: 9, 13
-  orig: 10, 13
-  offset: 0, 0
-  index: -1
+bounds:441,389,9,13
+offsets:0,0,10,13
 M_U_Head_F
-  rotate: false
-  xy: 12, 267
-  size: 55, 37
-  orig: 55, 37
-  offset: 0, 0
-  index: -1
+bounds:12,267,55,37
 R_Dog_Head_A
-  rotate: 270
-  xy: 127, 8
-  size: 30, 29
-  orig: 30, 29
-  offset: 0, 0
-  index: -1
+bounds:127,8,30,29
+rotate:270
 R_Dog_Head_B
-  rotate: false
-  xy: 434, 400
-  size: 16, 11
-  orig: 16, 11
-  offset: 0, 0
-  index: -1
+bounds:434,400,16,11
 R_Dog_Head_C
-  rotate: false
-  xy: 370, 39
-  size: 80, 68
-  orig: 80, 68
-  offset: 0, 0
-  index: -1
+bounds:370,39,80,68
 R_Dog_Head_D
-  rotate: false
-  xy: 2, 173
-  size: 109, 98
-  orig: 109, 98
-  offset: 0, 0
-  index: -1
+bounds:2,173,109,98
 R_Dog_Head_F
-  rotate: 180
-  xy: 187, 4
-  size: 42, 21
-  orig: 44, 21
-  offset: 2, 0
-  index: -1
+bounds:187,4,42,21
+offsets:2,0,44,21
+rotate:180
 R_Dog_Head_G
-  rotate: false
-  xy: 76, 6
-  size: 32, 21
-  orig: 32, 21
-  offset: 0, 0
-  index: -1
+bounds:76,6,32,21
 R_U_Head_A
-  rotate: true
-  xy: 183, 292
-  size: 129, 136
-  orig: 129, 136
-  offset: 0, 0
-  index: -1
+bounds:183,292,129,136
+rotate:90
 R_U_Head_B
-  rotate: 180
-  xy: 190, 23
-  size: 72, 71
-  orig: 72, 72
-  offset: 0, 0
-  index: -1
+bounds:190,23,72,71
+offsets:0,0,72,72
+rotate:180
 R_U_Head_C
-  rotate: false
-  xy: 426, 310
-  size: 15, 11
-  orig: 16, 12
-  offset: 0, 0
-  index: -1
+bounds:426,310,15,11
+offsets:0,0,16,12
 R_U_Head_D
-  rotate: false
-  xy: 294, 311
-  size: 25, 32
-  orig: 25, 32
-  offset: 0, 0
-  index: -1
+bounds:294,311,25,32
 R_U_Head_E
-  rotate: true
-  xy: 213, 227
-  size: 36, 23
-  orig: 37, 23
-  offset: 0, 0
-  index: -1
+bounds:213,227,36,23
+offsets:0,0,37,23
+rotate:90
 R_U_Head_F
-  rotate: false
-  xy: 111, 412
-  size: 7, 9
-  orig: 8, 9
-  offset: 0, 0
-  index: -1
+bounds:111,412,7,9
+offsets:0,0,8,9

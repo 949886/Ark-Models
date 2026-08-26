@@ -1,258 +1,88 @@
-
 enemy_10011_sgshot.png
-size: 340,340
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:340,340
+filter:Linear,Linear
 Chest_A
-  rotate: false
-  xy: 2, 32
-  size: 44, 22
-  orig: 44, 22
-  offset: 0, 0
-  index: -1
+bounds:2,32,44,22
 Chest_B
-  rotate: false
-  xy: 175, 293
-  size: 49, 32
-  orig: 49, 32
-  offset: 0, 0
-  index: -1
+bounds:175,293,49,32
 Chest_C
-  rotate: false
-  xy: 121, 322
-  size: 36, 17
-  orig: 36, 17
-  offset: 0, 0
-  index: -1
+bounds:121,322,36,17
 Chest_D
-  rotate: false
-  xy: 47, 32
-  size: 51, 18
-  orig: 51, 18
-  offset: 0, 0
-  index: -1
+bounds:47,32,51,18
 Chest_E
-  rotate: 270
-  xy: 143, 53
-  size: 55, 50
-  orig: 55, 50
-  offset: 0, 0
-  index: -1
+bounds:143,53,55,50
+rotate:270
 Chest_F
-  rotate: true
-  xy: 173, 32
-  size: 48, 45
-  orig: 49, 56
-  offset: 0, 11
-  index: -1
+bounds:173,32,48,45
+offsets:0,11,49,56
+rotate:90
 Chest_G
-  rotate: 180
-  xy: 195, 78
-  size: 41, 43
-  orig: 41, 43
-  offset: 0, 0
-  index: -1
+bounds:195,78,41,43
+rotate:180
 Chest_H
-  rotate: false
-  xy: 58, 53
-  size: 52, 37
-  orig: 52, 37
-  offset: 0, 0
-  index: -1
+bounds:58,53,52,37
 Chest_I
-  rotate: 270
-  xy: 152, 102
-  size: 53, 55
-  orig: 53, 55
-  offset: 0, 0
-  index: -1
+bounds:152,102,53,55
+rotate:270
 Coat_A
-  rotate: false
-  xy: 2, 236
-  size: 101, 103
-  orig: 101, 103
-  offset: 0, 0
-  index: -1
+bounds:2,236,101,103
 Foot_L_A
-  rotate: false
-  xy: 210, 254
-  size: 38, 7
-  orig: 38, 7
-  offset: 0, 0
-  index: -1
+bounds:210,254,38,7
 Foot_L_B
-  rotate: false
-  xy: 231, 31
-  size: 22, 32
-  orig: 22, 32
-  offset: 0, 0
-  index: -1
+bounds:231,31,22,32
 Foot_L_C
-  rotate: true
-  xy: 2, 56
-  size: 35, 55
-  orig: 35, 55
-  offset: 0, 0
-  index: -1
+bounds:2,56,35,55
+rotate:90
 Foot_R_A
-  rotate: false
-  xy: 159, 331
-  size: 37, 7
-  orig: 37, 7
-  offset: 0, 0
-  index: -1
+bounds:159,331,37,7
 Foot_R_B
-  rotate: false
-  xy: 117, 213
-  size: 24, 36
-  orig: 24, 36
-  offset: 0, 0
-  index: -1
+bounds:117,213,24,36
 Foot_R_C
-  rotate: false
-  xy: 104, 91
-  size: 38, 54
-  orig: 38, 54
-  offset: 0, 0
-  index: -1
+bounds:104,91,38,54
 Hand_L_A
-  rotate: true
-  xy: 210, 212
-  size: 39, 39
-  orig: 39, 39
-  offset: 0, 0
-  index: -1
+bounds:210,212,39,39
+rotate:90
 Hand_L_B
-  rotate: false
-  xy: 207, 3
-  size: 27, 27
-  orig: 27, 27
-  offset: 0, 0
-  index: -1
+bounds:207,3,27,27
 Hand_L_C
-  rotate: true
-  xy: 208, 131
-  size: 35, 31
-  orig: 72, 31
-  offset: 37, 0
-  index: -1
+bounds:208,131,35,31
+offsets:37,0,72,31
+rotate:90
 Hand_L_D
-  rotate: false
-  xy: 235, 197
-  size: 19, 19
-  orig: 19, 19
-  offset: 0, 0
-  index: -1
+bounds:235,197,19,19
 Hand_L_E
-  rotate: false
-  xy: 25, 311
-  size: 24, 8
-  orig: 24, 8
-  offset: 0, 0
-  index: -1
+bounds:25,311,24,8
 Hand_R_A
-  rotate: false
-  xy: 225, 311
-  size: 25, 27
-  orig: 25, 27
-  offset: 0, 0
-  index: -1
+bounds:225,311,25,27
 Hand_R_B
-  rotate: false
-  xy: 208, 170
-  size: 25, 41
-  orig: 25, 41
-  offset: 0, 0
-  index: -1
+bounds:208,170,25,41
 Hand_R_C
-  rotate: false
-  xy: 2, 250
-  size: 27, 27
-  orig: 27, 27
-  offset: 0, 0
-  index: -1
+bounds:2,250,27,27
 Hand_R_D
-  rotate: false
-  xy: 210, 262
-  size: 24, 29
-  orig: 24, 29
-  offset: 0, 0
-  index: -1
+bounds:210,262,24,29
 Head_A
-  rotate: false
-  xy: 92, 146
-  size: 61, 64
-  orig: 61, 64
-  offset: 0, 0
-  index: -1
+bounds:92,146,61,64
 Head_B
-  rotate: false
-  xy: 2, 186
-  size: 56, 56
-  orig: 56, 56
-  offset: 0, 0
-  index: -1
+bounds:2,186,56,56
 Head_C
-  rotate: false
-  xy: 155, 156
-  size: 51, 54
-  orig: 51, 54
-  offset: 0, 0
-  index: -1
+bounds:155,156,51,54
 Weapon_A
-  rotate: true
-  xy: 2, 142
-  size: 178, 141
-  orig: 178, 141
-  offset: 0, 0
-  index: -1
+bounds:2,142,178,141
+rotate:90
 Weapon_B
-  rotate: 270
-  xy: 182, 2
-  size: 143, 108
-  orig: 143, 108
-  offset: 0, 0
-  index: -1
+bounds:182,2,143,108
+rotate:270
 Weapon_C
-  rotate: false
-  xy: 2, 117
-  size: 101, 22
-  orig: 101, 22
-  offset: 0, 0
-  index: -1
+bounds:2,117,101,22
 Weapon_D
-  rotate: false
-  xy: 175, 212
-  size: 33, 79
-  orig: 33, 79
-  offset: 0, 0
-  index: -1
+bounds:175,212,33,79
 Weapon_E
-  rotate: false
-  xy: 144, 212
-  size: 29, 100
-  orig: 29, 100
-  offset: 0, 0
-  index: -1
+bounds:144,212,29,100
 Weapon_F
-  rotate: true
-  xy: 2, 93
-  size: 22, 101
-  orig: 22, 101
-  offset: 0, 0
-  index: -1
+bounds:2,93,22,101
+rotate:90
 Weapon_G
-  rotate: true
-  xy: 19, 320
-  size: 18, 101
-  orig: 18, 101
-  offset: 0, 0
-  index: -1
+bounds:19,320,18,101
+rotate:90
 Weapon_H
-  rotate: false
-  xy: 60, 153
-  size: 27, 13
-  orig: 27, 13
-  offset: 0, 0
-  index: -1
+bounds:60,153,27,13

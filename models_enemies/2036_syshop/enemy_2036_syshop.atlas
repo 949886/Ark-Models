@@ -1,342 +1,119 @@
-
 enemy_2036_syshop.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 C_Bag_Close_1
-  rotate: false
-  xy: 332, 377
-  size: 33, 11
-  orig: 33, 11
-  offset: 0, 0
-  index: -1
+bounds:332,377,33,11
 C_Bag_Close_2
-  rotate: false
-  xy: 467, 285
-  size: 35, 9
-  orig: 35, 9
-  offset: 0, 0
-  index: -1
+bounds:467,285,35,9
 C_Bag_Close_3
-  rotate: false
-  xy: 157, 409
-  size: 70, 99
-  orig: 70, 99
-  offset: 0, 0
-  index: -1
+bounds:157,409,70,99
 C_Bag_Open_1
-  rotate: false
-  xy: 272, 419
-  size: 70, 89
-  orig: 70, 89
-  offset: 0, 0
-  index: -1
+bounds:272,419,70,89
 C_Bag_Open_2
-  rotate: false
-  xy: 272, 397
-  size: 50, 22
-  orig: 50, 22
-  offset: 0, 0
-  index: -1
+bounds:272,397,50,22
 C_Belt_1
-  rotate: false
-  xy: 331, 295
-  size: 43, 18
-  orig: 43, 18
-  offset: 0, 0
-  index: -1
+bounds:331,295,43,18
 C_Belt_2
-  rotate: 180
-  xy: 34, 291
-  size: 68, 42
-  orig: 68, 42
-  offset: 0, 0
-  index: -1
+bounds:34,291,68,42
+rotate:180
 C_Belt_3
-  rotate: false
-  xy: 463, 295
-  size: 39, 13
-  orig: 39, 13
-  offset: 0, 0
-  index: -1
+bounds:463,295,39,13
 C_Belt_4
-  rotate: false
-  xy: 268, 366
-  size: 62, 29
-  orig: 62, 29
-  offset: 0, 0
-  index: -1
+bounds:268,366,62,29
 C_Chest
-  rotate: true
-  xy: 460, 457
-  size: 50, 46
-  orig: 50, 46
-  offset: 0, 0
-  index: -1
+bounds:460,457,50,46
+rotate:90
 C_Dress
-  rotate: 180
-  xy: 337, 432
-  size: 73, 75
-  orig: 73, 75
-  offset: 0, 0
-  index: -1
+bounds:337,432,73,75
+rotate:180
 C_Hand_Sp
-  rotate: false
-  xy: 182, 383
-  size: 38, 24
-  orig: 38, 24
-  offset: 0, 0
-  index: -1
+bounds:182,383,38,24
 C_Hand_Sp_3
-  rotate: false
-  xy: 244, 288
-  size: 38, 23
-  orig: 38, 23
-  offset: 0, 0
-  index: -1
+bounds:244,288,38,23
 C_Head
-  rotate: 180
-  xy: 407, 441
-  size: 51, 66
-  orig: 53, 66
-  offset: 0, 0
-  index: -1
+bounds:407,441,51,66
+offsets:0,0,53,66
+rotate:180
 C_L_Calf
-  rotate: false
-  xy: 417, 370
-  size: 36, 70
-  orig: 36, 70
-  offset: 0, 0
-  index: -1
+bounds:417,370,36,70
 C_L_Coat
-  rotate: false
-  xy: 2, 331
-  size: 82, 177
-  orig: 82, 177
-  offset: 0, 0
-  index: -1
+bounds:2,331,82,177
 C_L_Foot
-  rotate: false
-  xy: 14, 313
-  size: 39, 21
-  orig: 39, 21
-  offset: 0, 0
-  index: -1
+bounds:14,313,39,21
 C_L_Hand_Close
-  rotate: true
-  xy: 215, 310
-  size: 31, 33
-  orig: 31, 33
-  offset: 0, 0
-  index: -1
+bounds:215,310,31,33
+rotate:90
 C_L_Sleeve
-  rotate: 180
-  xy: 2, 335
-  size: 38, 60
-  orig: 38, 60
-  offset: 0, 0
-  index: -1
+bounds:2,335,38,60
+rotate:180
 C_Money
-  rotate: true
-  xy: 301, 308
-  size: 31, 28
-  orig: 31, 28
-  offset: 0, 0
-  index: -1
+bounds:301,308,31,28
+rotate:90
 C_R_Arm
-  rotate: true
-  xy: 331, 318
-  size: 32, 38
-  orig: 32, 38
-  offset: 0, 0
-  index: -1
+bounds:331,318,32,38
+rotate:90
 C_R_Arm_Sp
-  rotate: true
-  xy: 127, 337
-  size: 36, 45
-  orig: 36, 45
-  offset: 0, 0
-  index: -1
+bounds:127,337,36,45
+rotate:90
 C_R_Calf
-  rotate: false
-  xy: 454, 388
-  size: 29, 67
-  orig: 29, 67
-  offset: 0, 0
-  index: -1
+bounds:454,388,29,67
 C_R_Coat
-  rotate: 180
-  xy: 222, 369
-  size: 49, 139
-  orig: 49, 139
-  offset: 0, 0
-  index: -1
+bounds:222,369,49,139
+rotate:180
 C_R_Coat_Sp
-  rotate: false
-  xy: 85, 372
-  size: 73, 136
-  orig: 73, 136
-  offset: 0, 0
-  index: -1
+bounds:85,372,73,136
 C_R_Coat_b
-  rotate: false
-  xy: 128, 292
-  size: 33, 15
-  orig: 33, 15
-  offset: 0, 0
-  index: -1
+bounds:128,292,33,15
 C_R_Finger
-  rotate: false
-  xy: 97, 292
-  size: 29, 26
-  orig: 29, 26
-  offset: 0, 0
-  index: -1
+bounds:97,292,29,26
 C_R_Foot
-  rotate: false
-  xy: 371, 314
-  size: 39, 23
-  orig: 39, 23
-  offset: 0, 0
-  index: -1
+bounds:371,314,39,23
 C_R_Forearm
-  rotate: false
-  xy: 455, 343
-  size: 38, 44
-  orig: 38, 44
-  offset: 0, 0
-  index: -1
+bounds:455,343,38,44
 C_R_Forearm_2
-  rotate: false
-  xy: 174, 314
-  size: 39, 30
-  orig: 39, 30
-  offset: 0, 0
-  index: -1
+bounds:174,314,39,30
 C_R_Hand
-  rotate: false
-  xy: 141, 309
-  size: 30, 27
-  orig: 30, 27
-  offset: 0, 0
-  index: -1
+bounds:141,309,30,27
 C_R_Hand_Sp
-  rotate: true
-  xy: 475, 310
-  size: 31, 30
-  orig: 31, 30
-  offset: 0, 0
-  index: -1
+bounds:475,310,31,30
+rotate:90
 C_R_Shoulder
-  rotate: true
-  xy: 388, 339
-  size: 29, 49
-  orig: 29, 49
-  offset: 0, 0
-  index: -1
+bounds:388,339,29,49
+rotate:90
 C_R_Shoulder_2
-  rotate: true
-  xy: 82, 319
-  size: 46, 57
-  orig: 46, 57
-  offset: 0, 0
-  index: -1
+bounds:82,319,46,57
+rotate:90
 C_R_Shoulder_3
-  rotate: false
-  xy: 264, 311
-  size: 35, 31
-  orig: 35, 31
-  offset: 0, 0
-  index: -1
+bounds:264,311,35,31
 C_R_Shoulder_b
-  rotate: false
-  xy: 439, 311
-  size: 35, 31
-  orig: 35, 31
-  offset: 0, 0
-  index: -1
+bounds:439,311,35,31
 C_Tentacle_1
-  rotate: false
-  xy: 283, 281
-  size: 28, 29
-  orig: 28, 29
-  offset: 0, 0
-  index: -1
+bounds:283,281,28,29
 C_Tentacle_10
-  rotate: true
-  xy: 160, 347
-  size: 66, 79
-  orig: 66, 79
-  offset: 0, 0
-  index: -1
+bounds:160,347,66,79
+rotate:90
 C_Tentacle_2
-  rotate: true
-  xy: 172, 278
-  size: 34, 57
-  orig: 34, 57
-  offset: 0, 0
-  index: -1
+bounds:172,278,34,57
+rotate:90
 C_Tentacle_3
-  rotate: false
-  xy: 485, 407
-  size: 15, 48
-  orig: 15, 48
-  offset: 0, 0
-  index: -1
+bounds:485,407,15,48
 C_Tentacle_4
-  rotate: false
-  xy: 345, 351
-  size: 66, 79
-  orig: 66, 79
-  offset: 0, 0
-  index: -1
+bounds:345,351,66,79
 C_Tentacle_5
-  rotate: false
-  xy: 85, 482
-  size: 18, 26
-  orig: 18, 26
-  offset: 0, 0
-  index: -1
+bounds:85,482,18,26
 C_Tentacle_6
-  rotate: false
-  xy: 376, 281
-  size: 25, 32
-  orig: 25, 32
-  offset: 0, 0
-  index: -1
+bounds:376,281,25,32
 C_Tentacle_7
-  rotate: 270
-  xy: 410, 284
-  size: 36, 55
-  orig: 36, 55
-  offset: 0, 0
-  index: -1
+bounds:410,284,36,55
+rotate:270
 C_Tentacle_8
-  rotate: true
-  xy: 313, 283
-  size: 12, 45
-  orig: 12, 45
-  offset: 0, 0
-  index: -1
+bounds:313,283,12,45
+rotate:90
 C_Tentacle_9
-  rotate: true
-  xy: 2, 280
-  size: 19, 70
-  orig: 19, 70
-  offset: 0, 0
-  index: -1
+bounds:2,280,19,70
+rotate:90
 C_Tentacle_Sp
-  rotate: true
-  xy: 241, 341
-  size: 23, 88
-  orig: 23, 88
-  offset: 0, 0
-  index: -1
+bounds:241,341,23,88
+rotate:90
 C_Waist
-  rotate: false
-  xy: 332, 390
-  size: 48, 40
-  orig: 48, 40
-  offset: 0, 0
-  index: -1
+bounds:332,390,48,40

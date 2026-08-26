@@ -1,405 +1,167 @@
-
 build_char_459_tachak_rainbow6#1.png
-size: 940,940
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:940,940
+filter:Linear,Linear
 C_Body
-  rotate: false
-  xy: 741, 252
-  size: 112, 37
-  orig: 114, 39
-  offset: 1, 1
-  index: -1
+bounds:741,252,112,37
+offsets:1,1,114,39
 C_L_Wheel
-  rotate: false
-  xy: 205, 346
-  size: 90, 87
-  orig: 90, 87
-  offset: 0, 0
-  index: -1
+bounds:205,346,90,87
 C_L_Wheel_2
-  rotate: false
-  xy: 855, 175
-  size: 81, 80
-  orig: 83, 82
-  offset: 1, 1
-  index: -1
+bounds:855,175,81,80
+offsets:1,1,83,82
 C_L_Wheel_Mid
-  rotate: true
-  xy: 897, 426
-  size: 37, 41
-  orig: 39, 43
-  offset: 1, 1
-  index: -1
+bounds:897,426,37,41
+offsets:1,1,39,43
+rotate:90
 C_Light
-  rotate: false
-  xy: 2, 571
-  size: 385, 358
-  orig: 387, 360
-  offset: 1, 1
-  index: -1
+bounds:2,571,385,358
+offsets:1,1,387,360
 C_Lighting_1
-  rotate: false
-  xy: 389, 665
-  size: 374, 264
-  orig: 377, 267
-  offset: 1, 1
-  index: -1
+bounds:389,665,374,264
+offsets:1,1,377,267
 C_Lighting_2
-  rotate: true
-  xy: 474, 4
-  size: 358, 265
-  orig: 366, 267
-  offset: 1, 1
-  index: -1
+bounds:474,4,358,265
+offsets:1,1,366,267
+rotate:90
 C_Lighting_3
-  rotate: true
-  xy: 2, 2
-  size: 340, 265
-  orig: 348, 267
-  offset: 1, 1
-  index: -1
+bounds:2,2,340,265
+offsets:1,1,348,267
+rotate:90
 C_Lighting_4
-  rotate: false
-  xy: 389, 435
-  size: 370, 228
-  orig: 384, 237
-  offset: 1, 1
-  index: -1
+bounds:389,435,370,228
+offsets:1,1,384,237
 C_R_Wheel
-  rotate: true
-  xy: 94, 345
-  size: 88, 85
-  orig: 90, 87
-  offset: 1, 1
-  index: -1
+bounds:94,345,88,85
+offsets:1,1,90,87
+rotate:90
 C_R_Wheel_2
-  rotate: false
-  xy: 741, 98
-  size: 81, 80
-  orig: 83, 82
-  offset: 1, 1
-  index: -1
+bounds:741,98,81,80
+offsets:1,1,83,82
 C_R_Wheel_Mid
-  rotate: true
-  xy: 248, 452
-  size: 38, 45
-  orig: 40, 47
-  offset: 1, 1
-  index: -1
+bounds:248,452,38,45
+offsets:1,1,40,47
+rotate:90
 C_Red
-  rotate: true
-  xy: 765, 514
-  size: 230, 135
-  orig: 232, 137
-  offset: 1, 1
-  index: -1
+bounds:765,514,230,135
+offsets:1,1,232,137
+rotate:90
 F_Armor
-  rotate: false
-  xy: 526, 373
-  size: 85, 60
-  orig: 85, 60
-  offset: 0, 0
-  index: -1
+bounds:526,373,85,60
 F_Belt
-  rotate: true
-  xy: 181, 345
-  size: 88, 22
-  orig: 88, 27
-  offset: 0, 5
-  index: -1
+bounds:181,345,88,22
+offsets:0,5,88,27
+rotate:90
 F_Belt_2
-  rotate: true
-  xy: 915, 699
-  size: 119, 23
-  orig: 119, 23
-  offset: 0, 0
-  index: -1
+bounds:915,699,119,23
+rotate:90
 F_Belt_3
-  rotate: false
-  xy: 77, 496
-  size: 92, 73
-  orig: 92, 73
-  offset: 0, 0
-  index: -1
+bounds:77,496,92,73
 F_Chest
-  rotate: false
-  xy: 269, 16
-  size: 114, 85
-  orig: 114, 85
-  offset: 0, 0
-  index: -1
+bounds:269,16,114,85
 F_Clip
-  rotate: true
-  xy: 902, 537
-  size: 90, 34
-  orig: 92, 36
-  offset: 1, 1
-  index: -1
+bounds:902,537,90,34
+offsets:1,1,92,36
+rotate:90
 F_FX_f
-  rotate: false
-  xy: 205, 492
-  size: 180, 77
-  orig: 180, 77
-  offset: 0, 0
-  index: -1
+bounds:205,492,180,77
 F_Head
-  rotate: false
-  xy: 761, 448
-  size: 134, 64
-  orig: 136, 66
-  offset: 1, 1
-  index: -1
+bounds:761,448,134,64
+offsets:1,1,136,66
 F_Helmet
-  rotate: false
-  xy: 765, 824
-  size: 155, 105
-  orig: 155, 105
-  offset: 0, 0
-  index: -1
+bounds:765,824,155,105
 F_Helmet_Annex
-  rotate: false
-  xy: 765, 746
-  size: 146, 17
-  orig: 148, 19
-  offset: 1, 1
-  index: -1
+bounds:765,746,146,17
+offsets:1,1,148,19
 F_L_Arm
-  rotate: false
-  xy: 389, 366
-  size: 62, 67
-  orig: 62, 67
-  offset: 0, 0
-  index: -1
+bounds:389,366,62,67
 F_L_Bag
-  rotate: true
-  xy: 715, 391
-  size: 42, 43
-  orig: 42, 43
-  offset: 0, 0
-  index: -1
+bounds:715,391,42,43
+rotate:90
 F_L_Bag_2
-  rotate: false
-  xy: 613, 373
-  size: 49, 60
-  orig: 49, 60
-  offset: 0, 0
-  index: -1
+bounds:613,373,49,60
 F_L_Calf
-  rotate: false
-  xy: 294, 103
-  size: 92, 115
-  orig: 92, 115
-  offset: 0, 0
-  index: -1
+bounds:294,103,92,115
 F_L_Eye
-  rotate: true
-  xy: 171, 498
-  size: 22, 19
-  orig: 24, 21
-  offset: 1, 1
-  index: -1
+bounds:171,498,22,19
+offsets:1,1,24,21
+rotate:90
 F_L_Foot
-  rotate: false
-  xy: 131, 455
-  size: 69, 39
-  orig: 71, 41
-  offset: 1, 1
-  index: -1
+bounds:131,455,69,39
+offsets:1,1,71,41
 F_L_Forearm
-  rotate: false
-  xy: 741, 23
-  size: 72, 73
-  orig: 72, 73
-  offset: 0, 0
-  index: -1
+bounds:741,23,72,73
 F_L_Hand
-  rotate: false
-  xy: 46, 439
-  size: 48, 51
-  orig: 48, 51
-  offset: 0, 0
-  index: -1
+bounds:46,439,48,51
 F_L_Hand_A
-  rotate: false
-  xy: 882, 344
-  size: 54, 52
-  orig: 54, 52
-  offset: 0, 0
-  index: -1
+bounds:882,344,54,52
 F_L_Leg
-  rotate: true
-  xy: 741, 180
-  size: 70, 91
-  orig: 70, 91
-  offset: 0, 0
-  index: -1
+bounds:741,180,70,91
+rotate:90
 F_L_Waist_Annex
-  rotate: false
-  xy: 96, 436
-  size: 33, 58
-  orig: 35, 59
-  offset: 1, 1
-  index: -1
+bounds:96,436,33,58
+offsets:1,1,35,59
 F_Phone
-  rotate: true
-  xy: 902, 465
-  size: 70, 33
-  orig: 70, 33
-  offset: 0, 0
-  index: -1
+bounds:902,465,70,33
+rotate:90
 F_Protection
-  rotate: false
-  xy: 765, 765
-  size: 148, 57
-  orig: 148, 57
-  offset: 0, 0
-  index: -1
+bounds:765,765,148,57
 F_R_Arm
-  rotate: true
-  xy: 453, 371
-  size: 62, 71
-  orig: 62, 71
-  offset: 0, 0
-  index: -1
+bounds:453,371,62,71
+rotate:90
 F_R_Bag
-  rotate: false
-  xy: 815, 53
-  size: 37, 43
-  orig: 37, 43
-  offset: 0, 0
-  index: -1
+bounds:815,53,37,43
 F_R_Calf
-  rotate: true
-  xy: 761, 364
-  size: 82, 119
-  orig: 82, 119
-  offset: 0, 0
-  index: -1
+bounds:761,364,82,119
+rotate:90
 F_R_Eye
-  rotate: false
-  xy: 269, 178
-  size: 20, 19
-  orig: 22, 21
-  offset: 1, 1
-  index: -1
+bounds:269,178,20,19
+offsets:1,1,22,21
 F_R_Foot
-  rotate: true
-  xy: 902, 629
-  size: 68, 35
-  orig: 70, 37
-  offset: 1, 1
-  index: -1
+bounds:902,629,68,35
+offsets:1,1,70,37
+rotate:90
 F_R_Forearm
-  rotate: false
-  xy: 2, 493
-  size: 73, 76
-  orig: 73, 76
-  offset: 0, 0
-  index: -1
+bounds:2,493,73,76
 F_R_Gun
-  rotate: false
-  xy: 2, 436
-  size: 42, 54
-  orig: 42, 54
-  offset: 0, 0
-  index: -1
+bounds:2,436,42,54
 F_R_Hand
-  rotate: true
-  xy: 664, 383
-  size: 50, 49
-  orig: 50, 49
-  offset: 0, 0
-  index: -1
+bounds:664,383,50,49
+rotate:90
 F_R_Hand_A_b
-  rotate: true
-  xy: 269, 222
-  size: 48, 24
-  orig: 48, 24
-  offset: 0, 0
-  index: -1
+bounds:269,222,48,24
+rotate:90
 F_R_Hand_A_d
-  rotate: false
-  xy: 815, 8
-  size: 37, 43
-  orig: 37, 43
-  offset: 0, 0
-  index: -1
+bounds:815,8,37,43
 F_R_Hand_A_e
-  rotate: false
-  xy: 171, 522
-  size: 28, 47
-  orig: 28, 47
-  offset: 0, 0
-  index: -1
+bounds:171,522,28,47
 F_R_Hand_B_b
-  rotate: true
-  xy: 202, 439
-  size: 51, 44
-  orig: 51, 44
-  offset: 0, 0
-  index: -1
+bounds:202,439,51,44
+rotate:90
 F_R_Leg
-  rotate: false
-  xy: 862, 257
-  size: 73, 85
-  orig: 73, 85
-  offset: 0, 0
-  index: -1
+bounds:862,257,73,85
 F_R_Radio
-  rotate: false
-  xy: 269, 272
-  size: 26, 72
-  orig: 28, 73
-  offset: 1, 1
-  index: -1
+bounds:269,272,26,72
+offsets:1,1,28,73
 F_R_Waist_Annex
-  rotate: true
-  xy: 882, 398
-  size: 26, 55
-  orig: 28, 56
-  offset: 1, 1
-  index: -1
+bounds:882,398,26,55
+offsets:1,1,28,56
+rotate:90
 F_Waist
-  rotate: false
-  xy: 741, 291
-  size: 119, 71
-  orig: 119, 71
-  offset: 0, 0
-  index: -1
+bounds:741,291,119,71
 F_Weapon
-  rotate: true
-  xy: 389, 3
-  size: 359, 83
-  orig: 361, 85
-  offset: 1, 1
-  index: -1
+bounds:389,3,359,83
+offsets:1,1,361,85
+rotate:90
 F_Weapon_2
-  rotate: true
-  xy: 297, 220
-  size: 270, 90
-  orig: 272, 92
-  offset: 1, 1
-  index: -1
+bounds:297,220,270,90
+offsets:1,1,272,92
+rotate:90
 F_Weapon_Annex
-  rotate: true
-  xy: 922, 820
-  size: 109, 15
-  orig: 111, 17
-  offset: 1, 1
-  index: -1
+bounds:922,820,109,15
+offsets:1,1,111,17
+rotate:90
 F_Weapon_e
-  rotate: false
-  xy: 269, 199
-  size: 23, 21
-  orig: 23, 21
-  offset: 0, 0
-  index: -1
+bounds:269,199,23,21
 F_Weapon_f
-  rotate: true
-  xy: 2, 344
-  size: 89, 90
-  orig: 89, 90
-  offset: 0, 0
-  index: -1
+bounds:2,344,89,90
+rotate:90

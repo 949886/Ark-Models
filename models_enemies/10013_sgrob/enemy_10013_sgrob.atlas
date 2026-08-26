@@ -1,153 +1,46 @@
-
 enemy_10013_sgrob.png
-size: 240,240
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:240,240
+filter:Linear,Linear
 C_Base
-  rotate: false
-  xy: 2, 145
-  size: 188, 91
-  orig: 188, 91
-  offset: 0, 0
-  index: -1
+bounds:2,145,188,91
 C_Bottom
-  rotate: false
-  xy: 2, 36
-  size: 106, 16
-  orig: 106, 16
-  offset: 0, 0
-  index: -1
+bounds:2,36,106,16
 C_LB_Pillar
-  rotate: false
-  xy: 192, 194
-  size: 25, 42
-  orig: 25, 42
-  offset: 0, 0
-  index: -1
+bounds:192,194,25,42
 C_LB_Tire
-  rotate: false
-  xy: 118, 30
-  size: 56, 56
-  orig: 56, 56
-  offset: 0, 0
-  index: -1
+bounds:118,30,56,56
 C_LF_Pillar
-  rotate: false
-  xy: 192, 151
-  size: 25, 42
-  orig: 25, 42
-  offset: 0, 0
-  index: -1
+bounds:192,151,25,42
 C_LF_Tire
-  rotate: false
-  xy: 135, 88
-  size: 56, 56
-  orig: 56, 56
-  offset: 0, 0
-  index: -1
+bounds:135,88,56,56
 C_RF_Tire
-  rotate: false
-  xy: 135, 88
-  size: 56, 56
-  orig: 56, 56
-  offset: 0, 0
-  index: -1
+bounds:135,88,56,56
 C_L_Stone
-  rotate: false
-  xy: 45, 7
-  size: 31, 27
-  orig: 31, 27
-  offset: 0, 0
-  index: -1
+bounds:45,7,31,27
 C_L_Tire
-  rotate: false
-  xy: 2, 227
-  size: 18, 9
-  orig: 18, 9
-  offset: 0, 0
-  index: -1
+bounds:2,227,18,9
 C_R_Tire
-  rotate: false
-  xy: 2, 227
-  size: 18, 9
-  orig: 18, 9
-  offset: 0, 0
-  index: -1
+bounds:2,227,18,9
 C_RB_Pillar
-  rotate: false
-  xy: 193, 107
-  size: 25, 42
-  orig: 25, 42
-  offset: 0, 0
-  index: -1
+bounds:193,107,25,42
 C_RB_Tire
-  rotate: false
-  xy: 175, 30
-  size: 56, 56
-  orig: 56, 56
-  offset: 0, 0
-  index: -1
+bounds:175,30,56,56
 C_RF_Pillar
-  rotate: true
-  xy: 2, 10
-  size: 25, 42
-  orig: 25, 42
-  offset: 0, 0
-  index: -1
+bounds:2,10,25,42
+rotate:90
 C_R_Stone
-  rotate: false
-  xy: 110, 3
-  size: 29, 25
-  orig: 29, 25
-  offset: 0, 0
-  index: -1
+bounds:110,3,29,25
 C_Rock_A
-  rotate: false
-  xy: 86, 152
-  size: 33, 33
-  orig: 33, 33
-  offset: 0, 0
-  index: -1
+bounds:86,152,33,33
 C_Rock_B
-  rotate: false
-  xy: 120, 154
-  size: 29, 29
-  orig: 29, 29
-  offset: 0, 0
-  index: -1
+bounds:120,154,29,29
 C_Rock_C
-  rotate: false
-  xy: 78, 7
-  size: 31, 27
-  orig: 31, 27
-  offset: 0, 0
-  index: -1
+bounds:78,7,31,27
 C_Rock_D
-  rotate: false
-  xy: 41, 152
-  size: 43, 32
-  orig: 43, 32
-  offset: 0, 0
-  index: -1
+bounds:41,152,43,32
 C_Tire_EX
-  rotate: false
-  xy: 2, 54
-  size: 56, 56
-  orig: 56, 56
-  offset: 0, 0
-  index: -1
+bounds:2,54,56,56
 C_Tire_EX2
-  rotate: false
-  xy: 60, 54
-  size: 56, 56
-  orig: 56, 56
-  offset: 0, 0
-  index: -1
+bounds:60,54,56,56
 C_Top
-  rotate: false
-  xy: 2, 111
-  size: 131, 32
-  orig: 131, 32
-  offset: 0, 0
-  index: -1
+bounds:2,111,131,32

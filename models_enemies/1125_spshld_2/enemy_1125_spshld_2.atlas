@@ -1,76 +1,24 @@
-
 enemy_1125_spshld_2.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 F_L_Foot
-  rotate: false
-  xy: 81, 131
-  size: 58, 34
-  orig: 58, 34
-  offset: 0, 0
-  index: -1
+bounds:81,131,58,34
 F_L_Leg
-  rotate: false
-  xy: 2, 19
-  size: 48, 53
-  orig: 48, 53
-  offset: 0, 0
-  index: -1
+bounds:2,19,48,53
 F_R_Foot
-  rotate: false
-  xy: 268, 305
-  size: 61, 45
-  orig: 61, 45
-  offset: 0, 0
-  index: -1
+bounds:268,305,61,45
 F_R_Leg
-  rotate: false
-  xy: 347, 400
-  size: 82, 74
-  orig: 82, 74
-  offset: 0, 0
-  index: -1
+bounds:347,400,82,74
 F_Shell
-  rotate: false
-  xy: 2, 285
-  size: 264, 189
-  orig: 264, 189
-  offset: 0, 0
-  index: -1
+bounds:2,285,264,189
 F_Tail
-  rotate: false
-  xy: 2, 167
-  size: 244, 116
-  orig: 244, 116
-  offset: 0, 0
-  index: -1
+bounds:2,167,244,116
 F_head
-  rotate: false
-  xy: 268, 352
-  size: 77, 122
-  orig: 77, 122
-  offset: 0, 0
-  index: -1
+bounds:268,352,77,122
 head
-  rotate: false
-  xy: 2, 74
-  size: 77, 91
-  orig: 77, 91
-  offset: 0, 0
-  index: -1
+bounds:2,74,77,91
 head_1
-  rotate: true
-  xy: 347, 361
-  size: 37, 48
-  orig: 37, 48
-  offset: 0, 0
-  index: -1
+bounds:347,361,37,48
+rotate:90
 head_2_1
-  rotate: false
-  xy: 431, 450
-  size: 43, 24
-  orig: 43, 24
-  offset: 0, 0
-  index: -1
+bounds:431,450,43,24

@@ -1,524 +1,185 @@
-
 enemy_6023_crane.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 Ball_A
-  rotate: false
-  xy: 322, 151
-  size: 38, 38
-  orig: 38, 38
-  offset: 0, 0
-  index: -1
+bounds:322,151,38,38
 Ball_B
-  rotate: false
-  xy: 158, 151
-  size: 38, 38
-  orig: 38, 38
-  offset: 0, 0
-  index: -1
+bounds:158,151,38,38
 Ball_C
-  rotate: false
-  xy: 2, 145
-  size: 38, 38
-  orig: 38, 38
-  offset: 0, 0
-  index: -1
+bounds:2,145,38,38
 Ball_D
-  rotate: false
-  xy: 472, 141
-  size: 38, 38
-  orig: 38, 38
-  offset: 0, 0
-  index: -1
+bounds:472,141,38,38
 Ball_E
-  rotate: false
-  xy: 432, 172
-  size: 38, 38
-  orig: 38, 38
-  offset: 0, 0
-  index: -1
+bounds:432,172,38,38
 Ball_F
-  rotate: false
-  xy: 227, 137
-  size: 38, 38
-  orig: 38, 38
-  offset: 0, 0
-  index: -1
+bounds:227,137,38,38
 Ball_G
-  rotate: false
-  xy: 472, 180
-  size: 38, 38
-  orig: 38, 38
-  offset: 0, 0
-  index: -1
+bounds:472,180,38,38
 Ball_H
-  rotate: false
-  xy: 112, 136
-  size: 38, 38
-  orig: 38, 38
-  offset: 0, 0
-  index: -1
+bounds:112,136,38,38
 Ball_I
-  rotate: false
-  xy: 361, 135
-  size: 38, 38
-  orig: 38, 38
-  offset: 0, 0
-  index: -1
+bounds:361,135,38,38
 Box
-  rotate: false
-  xy: 2, 330
-  size: 168, 181
-  orig: 168, 181
-  offset: 0, 0
-  index: -1
+bounds:2,330,168,181
 Box_B
-  rotate: false
-  xy: 323, 380
-  size: 106, 130
-  orig: 106, 130
-  offset: 0, 0
-  index: -1
+bounds:323,380,106,130
 Box_C
-  rotate: false
-  xy: 485, 302
-  size: 25, 125
-  orig: 25, 125
-  offset: 0, 0
-  index: -1
+bounds:485,302,25,125
 Box_D
-  rotate: false
-  xy: 207, 215
-  size: 114, 42
-  orig: 114, 42
-  offset: 0, 0
-  index: -1
+bounds:207,215,114,42
 Box_E
-  rotate: false
-  xy: 2, 268
-  size: 132, 60
-  orig: 132, 60
-  offset: 0, 0
-  index: -1
+bounds:2,268,132,60
 Bullet_A
-  rotate: false
-  xy: 282, 134
-  size: 38, 38
-  orig: 38, 38
-  offset: 0, 0
-  index: -1
+bounds:282,134,38,38
 Button_A
-  rotate: false
-  xy: 459, 351
-  size: 24, 32
-  orig: 24, 32
-  offset: 0, 0
-  index: -1
+bounds:459,351,24,32
 Button_B
-  rotate: false
-  xy: 473, 497
-  size: 25, 14
-  orig: 25, 14
-  offset: 0, 0
-  index: -1
+bounds:473,497,25,14
 Button_C
-  rotate: false
-  xy: 215, 415
-  size: 20, 6
-  orig: 20, 6
-  offset: 0, 0
-  index: -1
+bounds:215,415,20,6
 Eye_L_A
-  rotate: false
-  xy: 431, 470
-  size: 40, 40
-  orig: 40, 40
-  offset: 0, 0
-  index: -1
+bounds:431,470,40,40
 Eye_L_B
-  rotate: false
-  xy: 397, 350
-  size: 25, 28
-  orig: 25, 28
-  offset: 0, 0
-  index: -1
+bounds:397,350,25,28
 Eye_L_C
-  rotate: false
-  xy: 356, 268
-  size: 33, 19
-  orig: 33, 19
-  offset: 0, 0
-  index: -1
+bounds:356,268,33,19
 Eye_L_D
-  rotate: false
-  xy: 494, 430
-  size: 16, 16
-  orig: 16, 16
-  offset: 0, 0
-  index: -1
+bounds:494,430,16,16
 Eye_R_D
-  rotate: false
-  xy: 494, 430
-  size: 16, 16
-  orig: 16, 16
-  offset: 0, 0
-  index: -1
+bounds:494,430,16,16
 Eye_L_E
-  rotate: false
-  xy: 46, 95
-  size: 30, 30
-  orig: 30, 30
-  offset: 0, 0
-  index: -1
+bounds:46,95,30,30
 Eye_R_A
-  rotate: false
-  xy: 443, 295
-  size: 40, 40
-  orig: 40, 40
-  offset: 0, 0
-  index: -1
+bounds:443,295,40,40
 Eye_R_B
-  rotate: false
-  xy: 238, 189
-  size: 22, 25
-  orig: 22, 25
-  offset: 0, 0
-  index: -1
+bounds:238,189,22,25
 Eye_R_C
-  rotate: false
-  xy: 416, 269
-  size: 34, 24
-  orig: 34, 24
-  offset: 0, 0
-  index: -1
+bounds:416,269,34,24
 Eye_R_E
-  rotate: false
-  xy: 205, 79
-  size: 30, 30
-  orig: 30, 30
-  offset: 0, 0
-  index: -1
+bounds:205,79,30,30
 Hand_A
-  rotate: false
-  xy: 172, 312
-  size: 74, 35
-  orig: 74, 35
-  offset: 0, 0
-  index: -1
+bounds:172,312,74,35
 Hand_A_B
-  rotate: 270
-  xy: 109, 175
-  size: 65, 127
-  orig: 65, 127
-  offset: 0, 0
-  index: -1
+bounds:109,175,65,127
+rotate:270
 Hand_A_Bb
-  rotate: false
-  xy: 237, 364
-  size: 30, 41
-  orig: 30, 41
-  offset: 0, 0
-  index: -1
+bounds:237,364,30,41
 Hand_A_Bc
-  rotate: false
-  xy: 130, 75
-  size: 39, 36
-  orig: 39, 36
-  offset: 0, 0
-  index: -1
+bounds:130,75,39,36
 Hand_Ab
-  rotate: false
-  xy: 136, 243
-  size: 257, 86
-  orig: 257, 86
-  offset: 0, 0
-  index: -1
+bounds:136,243,257,86
 Hand_Ac
-  rotate: false
-  xy: 41, 127
-  size: 45, 30
-  orig: 45, 30
-  offset: 0, 0
-  index: -1
+bounds:41,127,45,30
 Hand_Ad
-  rotate: false
-  xy: 362, 88
-  size: 59, 49
-  orig: 60, 50
-  offset: 1, 0
-  index: -1
+bounds:362,88,59,49
+offsets:1,0,60,50
 Hand_Ae
-  rotate: 180
-  xy: 144, 98
-  size: 60, 53
-  orig: 60, 53
-  offset: 0, 0
-  index: -1
+bounds:144,98,60,53
+rotate:180
 Hand_Af
-  rotate: 180
-  xy: 72, 72
-  size: 68, 32
-  orig: 68, 33
-  offset: 0, 0
-  index: -1
+bounds:72,72,68,32
+offsets:0,0,68,33
+rotate:180
 Hand_Ag
-  rotate: false
-  xy: 431, 422
-  size: 25, 46
-  orig: 25, 46
-  offset: 0, 0
-  index: -1
+bounds:431,422,25,46
 Hand_Dg
-  rotate: false
-  xy: 431, 422
-  size: 25, 46
-  orig: 25, 46
-  offset: 0, 0
-  index: -1
+bounds:431,422,25,46
 Hand_Ah
-  rotate: true
-  xy: 305, 74
-  size: 38, 57
-  orig: 38, 57
-  offset: 0, 0
-  index: -1
+bounds:305,74,38,57
+rotate:90
 Hand_Dh
-  rotate: true
-  xy: 305, 74
-  size: 38, 57
-  orig: 38, 57
-  offset: 0, 0
-  index: -1
+bounds:305,74,38,57
+rotate:90
 Hand_Ai
-  rotate: 270
-  xy: 189, 62
-  size: 38, 57
-  orig: 38, 57
-  offset: 0, 0
-  index: -1
+bounds:189,62,38,57
+rotate:270
 Hand_Di
-  rotate: 270
-  xy: 189, 62
-  size: 38, 57
-  orig: 38, 57
-  offset: 0, 0
-  index: -1
+bounds:189,62,38,57
+rotate:270
 Hand_Aj
-  rotate: true
-  xy: 318, 51
-  size: 25, 61
-  orig: 25, 62
-  offset: 0, 0
-  index: -1
+bounds:318,51,25,61
+offsets:0,0,25,62
+rotate:90
 Hand_Dj
-  rotate: true
-  xy: 318, 51
-  size: 25, 61
-  orig: 25, 62
-  offset: 0, 0
-  index: -1
+bounds:318,51,25,61
+offsets:0,0,25,62
+rotate:90
 Hand_B
-  rotate: false
-  xy: 35, 184
-  size: 74, 46
-  orig: 74, 46
-  offset: 0, 0
-  index: -1
+bounds:35,184,74,46
 Hand_Bc
-  rotate: false
-  xy: 267, 171
-  size: 243, 123
-  orig: 243, 123
-  offset: 0, 0
-  index: -1
+bounds:267,171,243,123
 Hand_Bd
-  rotate: false
-  xy: 361, 174
-  size: 43, 33
-  orig: 43, 33
-  offset: 0, 0
-  index: -1
+bounds:361,174,43,33
 Hand_Be
-  rotate: 270
-  xy: 276, 74
-  size: 58, 44
-  orig: 59, 44
-  offset: 1, 0
-  index: -1
+bounds:276,74,58,44
+offsets:1,0,59,44
+rotate:270
 Hand_Bf
-  rotate: true
-  xy: 88, 99
-  size: 50, 56
-  orig: 50, 56
-  offset: 0, 0
-  index: -1
+bounds:88,99,50,56
+rotate:90
 Hand_Bg
-  rotate: false
-  xy: 239, 302
-  size: 62, 42
-  orig: 62, 42
-  offset: 0, 0
-  index: -1
+bounds:239,302,62,42
 Hand_Bh
-  rotate: false
-  xy: 197, 128
-  size: 25, 46
-  orig: 25, 46
-  offset: 0, 0
-  index: -1
+bounds:197,128,25,46
 Hand_Bi
-  rotate: true
-  xy: 438, 70
-  size: 38, 57
-  orig: 38, 57
-  offset: 0, 0
-  index: -1
+bounds:438,70,38,57
+rotate:90
 Hand_Bj
-  rotate: 270
-  xy: 259, 57
-  size: 38, 57
-  orig: 38, 57
-  offset: 0, 0
-  index: -1
+bounds:259,57,38,57
+rotate:270
 Hand_Bk
-  rotate: 270
-  xy: 136, 275
-  size: 25, 62
-  orig: 25, 62
-  offset: 0, 0
-  index: -1
+bounds:136,275,25,62
+rotate:270
 Hand_C
-  rotate: false
-  xy: 2, 209
-  size: 231, 75
-  orig: 231, 75
-  offset: 0, 0
-  index: -1
+bounds:2,209,231,75
 Hand_Cb
-  rotate: false
-  xy: 402, 207
-  size: 108, 43
-  orig: 108, 43
-  offset: 0, 0
-  index: -1
+bounds:402,207,108,43
 Hand_Cc
-  rotate: false
-  xy: 401, 139
-  size: 45, 31
-  orig: 45, 31
-  offset: 0, 0
-  index: -1
+bounds:401,139,45,31
 Hand_Cd
-  rotate: 180
-  xy: 298, 96
-  size: 55, 54
-  orig: 55, 54
-  offset: 0, 0
-  index: -1
+bounds:298,96,55,54
+rotate:180
 Hand_Ce
-  rotate: false
-  xy: 422, 89
-  size: 59, 49
-  orig: 60, 49
-  offset: 0, 0
-  index: -1
+bounds:422,89,59,49
+offsets:0,0,60,49
 Hand_Cf
-  rotate: false
-  xy: 2, 231
-  size: 67, 36
-  orig: 67, 36
-  offset: 0, 0
-  index: -1
+bounds:2,231,67,36
 Hand_Cg
-  rotate: true
-  xy: 447, 114
-  size: 25, 46
-  orig: 25, 46
-  offset: 0, 0
-  index: -1
+bounds:447,114,25,46
+rotate:90
 Hand_Ch
-  rotate: true
-  xy: 4, 55
-  size: 38, 57
-  orig: 38, 57
-  offset: 0, 0
-  index: -1
+bounds:4,55,38,57
+rotate:90
 Hand_Ci
-  rotate: 270
-  xy: 92, 51
-  size: 38, 57
-  orig: 38, 57
-  offset: 0, 0
-  index: -1
+bounds:92,51,38,57
+rotate:270
 Hand_Cj
-  rotate: 270
-  xy: 424, 56
-  size: 24, 61
-  orig: 25, 61
-  offset: 1, 0
-  index: -1
+bounds:424,56,24,61
+offsets:1,0,25,61
+rotate:270
 Hand_D
-  rotate: false
-  xy: 172, 322
-  size: 103, 60
-  orig: 103, 60
-  offset: 0, 0
-  index: -1
+bounds:172,322,103,60
 Hand_Db
-  rotate: true
-  xy: 395, 271
-  size: 220, 115
-  orig: 220, 115
-  offset: 0, 0
-  index: -1
+bounds:395,271,220,115
+rotate:90
 Hand_Dc
-  rotate: false
-  xy: 67, 159
-  size: 43, 33
-  orig: 43, 33
-  offset: 0, 0
-  index: -1
+bounds:67,159,43,33
 Hand_Dd
-  rotate: 270
-  xy: 2, 85
-  size: 58, 44
-  orig: 59, 44
-  offset: 0, 0
-  index: -1
+bounds:2,85,58,44
+offsets:0,0,59,44
+rotate:270
 Hand_De
-  rotate: 270
-  xy: 224, 100
-  size: 50, 56
-  orig: 50, 56
-  offset: 0, 0
-  index: -1
+bounds:224,100,50,56
+rotate:270
 Hand_Df
-  rotate: 180
-  xy: 362, 59
-  size: 63, 42
-  orig: 64, 42
-  offset: 0, 0
-  index: -1
+bounds:362,59,63,42
+offsets:0,0,64,42
+rotate:180
 Sack_A
-  rotate: false
-  xy: 172, 386
-  size: 65, 53
-  orig: 65, 53
-  offset: 0, 0
-  index: -1
+bounds:172,386,65,53
 Sack_B
-  rotate: false
-  xy: 172, 344
-  size: 150, 167
-  orig: 151, 167
-  offset: 0, 0
-  index: -1
+bounds:172,344,150,167
+offsets:0,0,151,167
 Windows_A
-  rotate: true
-  xy: 303, 289
-  size: 89, 92
-  orig: 89, 92
-  offset: 0, 0
-  index: -1
+bounds:303,289,89,92
+rotate:90

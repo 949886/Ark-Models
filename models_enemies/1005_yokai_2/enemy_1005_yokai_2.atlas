@@ -1,111 +1,41 @@
-
 enemy_1005_yokai_2.png
-size: 256,256
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:256,256
+filter:Linear,Linear
 Body
-  rotate: false
-  xy: 2, 159
-  size: 169, 95
-  orig: 169, 95
-  offset: 0, 0
-  index: -1
+bounds:2,159,169,95
 Bullet_all
-  rotate: false
-  xy: 194, 16
-  size: 15, 16
-  orig: 15, 16
-  offset: 0, 0
-  index: -1
+bounds:194,16,15,16
 Bullet_single_01
-  rotate: true
-  xy: 241, 60
-  size: 8, 11
-  orig: 8, 11
-  offset: 0, 0
-  index: -1
+bounds:241,60,8,11
+rotate:90
 Bullet_single_02
-  rotate: true
-  xy: 247, 138
-  size: 12, 5
-  orig: 12, 5
-  offset: 0, 0
-  index: -1
+bounds:247,138,12,5
+rotate:90
 Eyes
-  rotate: false
-  xy: 168, 2
-  size: 24, 30
-  orig: 24, 30
-  offset: 0, 0
-  index: -1
+bounds:168,2,24,30
 Fan_Move
-  rotate: false
-  xy: 2, 34
-  size: 237, 25
-  orig: 237, 25
-  offset: 0, 0
-  index: -1
+bounds:2,34,237,25
 Fan_Stop_01
-  rotate: true
-  xy: 241, 70
-  size: 80, 4
-  orig: 80, 4
-  offset: 0, 0
-  index: -1
+bounds:241,70,80,4
+rotate:90
 Fan_Stop_02
-  rotate: true
-  xy: 241, 70
-  size: 80, 4
-  orig: 80, 4
-  offset: 0, 0
-  index: -1
+bounds:241,70,80,4
+rotate:90
 Fan_Stop_03
-  rotate: true
-  xy: 241, 70
-  size: 80, 4
-  orig: 80, 4
-  offset: 0, 0
-  index: -1
+bounds:241,70,80,4
+rotate:90
 Fan_Stop_04
-  rotate: true
-  xy: 241, 70
-  size: 80, 4
-  orig: 80, 4
-  offset: 0, 0
-  index: -1
+bounds:241,70,80,4
+rotate:90
 Light_GUN_01
-  rotate: true
-  xy: 173, 152
-  size: 102, 80
-  orig: 102, 80
-  offset: 0, 0
-  index: -1
+bounds:173,152,102,80
+rotate:90
 Light_GUN_02
-  rotate: true
-  xy: 2, 61
-  size: 96, 83
-  orig: 96, 83
-  offset: 0, 0
-  index: -1
+bounds:2,61,96,83
+rotate:90
 Light_Red
-  rotate: false
-  xy: 87, 120
-  size: 109, 30
-  orig: 109, 30
-  offset: 0, 0
-  index: -1
+bounds:87,120,109,30
 Light_Yellow
-  rotate: false
-  xy: 87, 88
-  size: 109, 30
-  orig: 109, 30
-  offset: 0, 0
-  index: -1
+bounds:87,88,109,30
 Top
-  rotate: false
-  xy: 2, 11
-  size: 164, 21
-  orig: 164, 21
-  offset: 0, 0
-  index: -1
+bounds:2,11,164,21

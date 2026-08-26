@@ -1,174 +1,61 @@
-
 enemy_10104_mjcbln.png
-size: 316,316
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:316,316
+filter:Linear,Linear
 C_Arm_L_Open
-  rotate: false
-  xy: 111, 20
-  size: 49, 30
-  orig: 49, 30
-  offset: 0, 0
-  index: -1
+bounds:111,20,49,30
 C_Ball
-  rotate: false
-  xy: 2, 103
-  size: 197, 197
-  orig: 197, 197
-  offset: 0, 0
-  index: -1
+bounds:2,103,197,197
 C_Ball_1
-  rotate: false
-  xy: 201, 276
-  size: 12, 12
-  orig: 12, 12
-  offset: 0, 0
-  index: -1
+bounds:201,276,12,12
 C_Ball_2
-  rotate: false
-  xy: 201, 140
-  size: 12, 12
-  orig: 12, 12
-  offset: 0, 0
-  index: -1
+bounds:201,140,12,12
 C_Ball_3
-  rotate: 180
-  xy: 203, 4
-  size: 22, 25
-  orig: 22, 25
-  offset: 0, 0
-  index: -1
+bounds:203,4,22,25
+rotate:180
 C_Ball_6
-  rotate: 180
-  xy: 203, 4
-  size: 22, 25
-  orig: 22, 25
-  offset: 0, 0
-  index: -1
+bounds:203,4,22,25
+rotate:180
 C_Ball_4
-  rotate: true
-  xy: 149, 7
-  size: 18, 29
-  orig: 18, 29
-  offset: 0, 0
-  index: -1
+bounds:149,7,18,29
+rotate:90
 C_Ball_5
-  rotate: true
-  xy: 283, 7
-  size: 18, 28
-  orig: 18, 28
-  offset: 0, 0
-  index: -1
+bounds:283,7,18,28
+rotate:90
 C_Balloon
-  rotate: true
-  xy: 201, 46
-  size: 136, 107
-  orig: 136, 107
-  offset: 0, 0
-  index: -1
+bounds:201,46,136,107
+rotate:90
 C_Body
-  rotate: false
-  xy: 79, 52
-  size: 88, 50
-  orig: 88, 50
-  offset: 0, 0
-  index: -1
+bounds:79,52,88,50
 C_Clothes_1
-  rotate: 180
-  xy: 31, 8
-  size: 68, 49
-  orig: 68, 49
-  offset: 0, 0
-  index: -1
+bounds:31,8,68,49
+rotate:180
 C_Clothes_2
-  rotate: false
-  xy: 2, 52
-  size: 76, 50
-  orig: 76, 50
-  offset: 0, 0
-  index: -1
+bounds:2,52,76,50
 C_Clothes_Open
-  rotate: false
-  xy: 209, 21
-  size: 37, 27
-  orig: 37, 27
-  offset: 0, 0
-  index: -1
+bounds:209,21,37,27
 C_Face_1
-  rotate: false
-  xy: 297, 291
-  size: 16, 9
-  orig: 16, 9
-  offset: 0, 0
-  index: -1
+bounds:297,291,16,9
 C_Face_2
-  rotate: false
-  xy: 201, 211
-  size: 10, 11
-  orig: 10, 11
-  offset: 0, 0
-  index: -1
+bounds:201,211,10,11
 C_Face_3
-  rotate: false
-  xy: 250, 289
-  size: 20, 11
-  orig: 20, 11
-  offset: 0, 0
-  index: -1
+bounds:250,289,20,11
 C_Hand_L
-  rotate: 270
-  xy: 2, 14
-  size: 42, 24
-  orig: 42, 24
-  offset: 0, 0
-  index: -1
+bounds:2,14,42,24
+rotate:270
 C_Hand_R
-  rotate: false
-  xy: 247, 14
-  size: 34, 27
-  orig: 34, 27
-  offset: 0, 0
-  index: -1
+bounds:247,14,34,27
 C_Head
-  rotate: true
-  xy: 155, 26
-  size: 58, 53
-  orig: 58, 53
-  offset: 0, 0
-  index: -1
+bounds:155,26,58,53
+rotate:90
 C_Hip
-  rotate: true
-  xy: 201, 224
-  size: 46, 21
-  orig: 46, 21
-  offset: 0, 0
-  index: -1
+bounds:201,224,46,21
+rotate:90
 C_Leg_L
-  rotate: false
-  xy: 201, 152
-  size: 34, 31
-  orig: 34, 31
-  offset: 0, 0
-  index: -1
+bounds:201,152,34,31
 C_Leg_Open
-  rotate: false
-  xy: 279, 26
-  size: 35, 22
-  orig: 35, 22
-  offset: 0, 0
-  index: -1
+bounds:279,26,35,22
 C_Leg_R
-  rotate: false
-  xy: 280, 147
-  size: 34, 23
-  orig: 34, 23
-  offset: 0, 0
-  index: -1
+bounds:280,147,34,23
 C_Star
-  rotate: true
-  xy: 201, 159
-  size: 142, 113
-  orig: 142, 113
-  offset: 0, 0
-  index: -1
+bounds:201,159,142,113
+rotate:90

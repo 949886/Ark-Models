@@ -1,181 +1,66 @@
-
 enemy_1372_ltntpt_2.png
-size: 264,264
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:264,264
+filter:Linear,Linear
 C_Annex_1
-  rotate: 180
-  xy: 38, 26
-  size: 80, 29
-  orig: 80, 29
-  offset: 0, 0
-  index: -1
+bounds:38,26,80,29
+rotate:180
 C_Annex_2
-  rotate: false
-  xy: 237, 127
-  size: 22, 55
-  orig: 22, 55
-  offset: 0, 0
-  index: -1
+bounds:237,127,22,55
 C_Annex_3
-  rotate: true
-  xy: 89, 118
-  size: 38, 99
-  orig: 38, 99
-  offset: 0, 0
-  index: -1
+bounds:89,118,38,99
+rotate:90
 C_Annex_4
-  rotate: false
-  xy: 241, 183
-  size: 20, 65
-  orig: 20, 65
-  offset: 0, 0
-  index: -1
+bounds:241,183,20,65
 C_Annex_5
-  rotate: true
-  xy: 2, 97
-  size: 73, 90
-  orig: 73, 90
-  offset: 0, 0
-  index: -1
+bounds:2,97,73,90
+rotate:90
 C_Chest
-  rotate: false
-  xy: 185, 83
-  size: 52, 73
-  orig: 52, 73
-  offset: 0, 0
-  index: -1
+bounds:185,83,52,73
 C_Head
-  rotate: true
-  xy: 138, 157
-  size: 91, 101
-  orig: 91, 101
-  offset: 0, 0
-  index: -1
+bounds:138,157,91,101
+rotate:90
 C_Hip
-  rotate: true
-  xy: 233, 73
-  size: 53, 28
-  orig: 53, 28
-  offset: 0, 0
-  index: -1
+bounds:233,73,53,28
+rotate:90
 C_L_Arm
-  rotate: true
-  xy: 176, 49
-  size: 31, 41
-  orig: 31, 41
-  offset: 0, 0
-  index: -1
+bounds:176,49,31,41
+rotate:90
 C_L_Calf
-  rotate: true
-  xy: 93, 81
-  size: 35, 46
-  orig: 35, 46
-  offset: 0, 0
-  index: -1
+bounds:93,81,35,46
+rotate:90
 C_L_Ear
-  rotate: false
-  xy: 2, 11
-  size: 27, 27
-  orig: 27, 27
-  offset: 0, 0
-  index: -1
+bounds:2,11,27,27
 C_L_Foot
-  rotate: false
-  xy: 218, 44
-  size: 40, 26
-  orig: 40, 26
-  offset: 0, 0
-  index: -1
+bounds:218,44,40,26
 C_L_Forearm
-  rotate: true
-  xy: 2, 39
-  size: 33, 35
-  orig: 33, 35
-  offset: 0, 0
-  index: -1
+bounds:2,39,33,35
+rotate:90
 C_L_Hand
-  rotate: false
-  xy: 213, 15
-  size: 28, 27
-  orig: 28, 27
-  offset: 0, 0
-  index: -1
+bounds:213,15,28,27
 C_L_Leg
-  rotate: false
-  xy: 141, 69
-  size: 33, 46
-  orig: 33, 46
-  offset: 0, 0
-  index: -1
+bounds:141,69,33,46
 C_R_Arm
-  rotate: false
-  xy: 89, 47
-  size: 36, 32
-  orig: 36, 32
-  offset: 0, 0
-  index: -1
+bounds:89,47,36,32
 C_R_Calf
-  rotate: true
-  xy: 2, 74
-  size: 32, 48
-  orig: 32, 48
-  offset: 0, 0
-  index: -1
+bounds:2,74,32,48
+rotate:90
 C_R_Ear
-  rotate: true
-  xy: 120, 15
-  size: 25, 29
-  orig: 25, 29
-  offset: 0, 0
-  index: -1
+bounds:120,15,25,29
+rotate:90
 C_R_Foot
-  rotate: false
-  xy: 171, 21
-  size: 40, 26
-  orig: 40, 26
-  offset: 0, 0
-  index: -1
+bounds:171,21,40,26
 C_R_Forearm
-  rotate: true
-  xy: 126, 42
-  size: 25, 43
-  orig: 25, 43
-  offset: 0, 0
-  index: -1
+bounds:126,42,25,43
+rotate:90
 C_R_Hand
-  rotate: false
-  xy: 42, 7
-  size: 25, 24
-  orig: 25, 24
-  offset: 0, 0
-  index: -1
+bounds:42,7,25,24
 C_R_Hand_2
-  rotate: false
-  xy: 69, 3
-  size: 25, 23
-  orig: 25, 23
-  offset: 0, 0
-  index: -1
+bounds:69,3,25,23
 C_R_Leg
-  rotate: false
-  xy: 51, 55
-  size: 36, 42
-  orig: 36, 44
-  offset: 0, 1
-  index: -1
+bounds:51,55,36,42
+offsets:0,1,36,44
 C_Weapon
-  rotate: false
-  xy: 2, 172
-  size: 135, 75
-  orig: 135, 75
-  offset: 0, 0
-  index: -1
+bounds:2,172,135,75
 C_Weapon_1
-  rotate: true
-  xy: 82, 156
-  size: 14, 32
-  orig: 14, 32
-  offset: 0, 0
-  index: -1
+bounds:82,156,14,32
+rotate:90

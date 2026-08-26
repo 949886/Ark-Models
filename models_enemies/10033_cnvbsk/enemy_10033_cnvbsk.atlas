@@ -1,209 +1,83 @@
-
 enemy_10033_cnvbsk.png
-size: 264,264
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:264,264
+filter:Linear,Linear
 Chest
-  rotate: false
-  xy: 161, 65
-  size: 44, 42
-  orig: 44, 42
-  offset: 0, 0
-  index: -1
+bounds:161,65,44,42
 Ear_D
-  rotate: false
-  xy: 2, 8
-  size: 17, 18
-  orig: 17, 19
-  offset: 0, 0
-  index: -1
+bounds:2,8,17,18
+offsets:0,0,17,19
 Ear_L
-  rotate: 180
-  xy: 26, 3
-  size: 25, 27
-  orig: 26, 28
-  offset: 0, 1
-  index: -1
+bounds:26,3,25,27
+offsets:0,1,26,28
+rotate:180
 Ear_R
-  rotate: true
-  xy: 138, 5
-  size: 19, 31
-  orig: 30, 31
-  offset: 11, 0
-  index: -1
+bounds:138,5,19,31
+offsets:11,0,30,31
+rotate:90
 Face
-  rotate: true
-  xy: 2, 107
-  size: 53, 55
-  orig: 53, 55
-  offset: 0, 0
-  index: -1
+bounds:2,107,53,55
+rotate:90
 HairB
-  rotate: false
-  xy: 162, 108
-  size: 76, 66
-  orig: 78, 66
-  offset: 1, 0
-  index: -1
+bounds:162,108,76,66
+offsets:1,0,78,66
 HairF
-  rotate: false
-  xy: 59, 122
-  size: 62, 38
-  orig: 62, 38
-  offset: 0, 0
-  index: -1
+bounds:59,122,62,38
 HairL
-  rotate: 270
-  xy: 202, 8
-  size: 23, 31
-  orig: 23, 31
-  offset: 0, 0
-  index: -1
+bounds:202,8,23,31
+rotate:270
 Hair_D
-  rotate: true
-  xy: 193, 21
-  size: 42, 61
-  orig: 42, 64
-  offset: 0, 3
-  index: -1
+bounds:193,21,42,61
+offsets:0,3,42,64
+rotate:90
 Hip
-  rotate: false
-  xy: 2, 28
-  size: 49, 33
-  orig: 49, 35
-  offset: 0, 2
-  index: -1
+bounds:2,28,49,33
+offsets:0,2,49,35
 L_Foot
-  rotate: true
-  xy: 240, 144
-  size: 36, 20
-  orig: 36, 20
-  offset: 0, 0
-  index: -1
+bounds:240,144,36,20
+rotate:90
 L_Forearm
-  rotate: false
-  xy: 230, 182
-  size: 23, 36
-  orig: 23, 36
-  offset: 0, 0
-  index: -1
+bounds:230,182,23,36
 L_Hand
-  rotate: false
-  xy: 89, 10
-  size: 27, 27
-  orig: 27, 27
-  offset: 0, 0
-  index: -1
+bounds:89,10,27,27
 L_Shank
-  rotate: true
-  xy: 207, 75
-  size: 31, 53
-  orig: 31, 53
-  offset: 0, 0
-  index: -1
+bounds:207,75,31,53
+rotate:90
 L_ShankB
-  rotate: true
-  xy: 59, 81
-  size: 39, 50
-  orig: 39, 50
-  offset: 0, 0
-  index: -1
+bounds:59,81,39,50
+rotate:90
 L_Thigh
-  rotate: true
-  xy: 121, 21
-  size: 30, 44
-  orig: 30, 44
-  offset: 0, 0
-  index: -1
+bounds:121,21,30,44
+rotate:90
 L_Upperarm
-  rotate: false
-  xy: 240, 111
-  size: 20, 31
-  orig: 20, 34
-  offset: 0, 3
-  index: -1
+bounds:240,111,20,31
+offsets:0,3,20,34
 Mask
-  rotate: true
-  xy: 162, 176
-  size: 79, 66
-  orig: 79, 66
-  offset: 0, 0
-  index: -1
+bounds:162,176,79,66
+rotate:90
 R_Foot
-  rotate: false
-  xy: 51, 25
-  size: 36, 21
-  orig: 36, 21
-  offset: 0, 0
-  index: -1
+bounds:51,25,36,21
 R_Forearm
-  rotate: false
-  xy: 230, 220
-  size: 25, 35
-  orig: 25, 36
-  offset: 0, 0
-  index: -1
+bounds:230,220,25,35
+offsets:0,0,25,36
 R_Hand
-  rotate: true
-  xy: 235, 10
-  size: 28, 27
-  orig: 28, 27
-  offset: 0, 0
-  index: -1
+bounds:235,10,28,27
+rotate:90
 R_Shank
-  rotate: false
-  xy: 123, 107
-  size: 36, 53
-  orig: 37, 54
-  offset: 1, 1
-  index: -1
+bounds:123,107,36,53
+offsets:1,1,37,54
 R_Thigh
-  rotate: true
-  xy: 69, 39
-  size: 41, 50
-  orig: 41, 50
-  offset: 0, 0
-  index: -1
+bounds:69,39,41,50
+rotate:90
 R_Upperarm
-  rotate: false
-  xy: 167, 22
-  size: 19, 29
-  orig: 20, 32
-  offset: 1, 3
-  index: -1
+bounds:167,22,19,29
+offsets:1,3,20,32
 Tail
-  rotate: false
-  xy: 2, 55
-  size: 66, 51
-  orig: 66, 51
-  offset: 0, 0
-  index: -1
+bounds:2,55,66,51
 Waist
-  rotate: false
-  xy: 111, 69
-  size: 44, 36
-  orig: 44, 36
-  offset: 0, 0
-  index: -1
+bounds:111,69,44,36
 Weapon_L
-  rotate: false
-  xy: 2, 162
-  size: 78, 93
-  orig: 78, 93
-  offset: 0, 0
-  index: -1
+bounds:2,162,78,93
 Weapon_M
-  rotate: false
-  xy: 121, 53
-  size: 114, 10
-  orig: 114, 10
-  offset: 0, 0
-  index: -1
+bounds:121,53,114,10
 Weapon_R
-  rotate: false
-  xy: 82, 162
-  size: 78, 93
-  orig: 78, 93
-  offset: 0, 0
-  index: -1
+bounds:82,162,78,93

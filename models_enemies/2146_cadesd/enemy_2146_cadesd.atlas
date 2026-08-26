@@ -1,335 +1,117 @@
-
 enemy_2146_cadesd.png
-size: 488,488
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:488,488
+filter:Linear,Linear
 ArmL_FingerA
-  rotate: false
-  xy: 356, 4
-  size: 30, 29
-  orig: 30, 29
-  offset: 0, 0
-  index: -1
+bounds:356,4,30,29
 ArmL_FingerB
-  rotate: true
-  xy: 425, 103
-  size: 27, 36
-  orig: 27, 36
-  offset: 0, 0
-  index: -1
+bounds:425,103,27,36
+rotate:90
 ArmL_FingerC
-  rotate: true
-  xy: 83, 464
-  size: 20, 31
-  orig: 20, 31
-  offset: 0, 0
-  index: -1
+bounds:83,464,20,31
+rotate:90
 ArmL_Fore
-  rotate: true
-  xy: 75, 72
-  size: 69, 93
-  orig: 69, 93
-  offset: 0, 0
-  index: -1
+bounds:75,72,69,93
+rotate:90
 ArmL_Hand
-  rotate: true
-  xy: 431, 285
-  size: 52, 30
-  orig: 52, 30
-  offset: 0, 0
-  index: -1
+bounds:431,285,52,30
+rotate:90
 ArmL_Upper
-  rotate: true
-  xy: 277, 14
-  size: 105, 103
-  orig: 105, 103
-  offset: 0, 0
-  index: -1
+bounds:277,14,105,103
+rotate:90
 ArmR_FingerA
-  rotate: false
-  xy: 421, 132
-  size: 37, 27
-  orig: 37, 27
-  offset: 0, 0
-  index: -1
+bounds:421,132,37,27
 ArmR_FingerB
-  rotate: false
-  xy: 266, 268
-  size: 38, 34
-  orig: 38, 34
-  offset: 0, 0
-  index: -1
+bounds:266,268,38,34
 ArmR_FingerC
-  rotate: false
-  xy: 2, 150
-  size: 29, 39
-  orig: 29, 39
-  offset: 0, 0
-  index: -1
+bounds:2,150,29,39
 ArmR_Fore
-  rotate: false
-  xy: 170, 7
-  size: 82, 79
-  orig: 82, 79
-  offset: 0, 0
-  index: -1
+bounds:170,7,82,79
 ArmR_Hand
-  rotate: false
-  xy: 327, 453
-  size: 54, 30
-  orig: 54, 30
-  offset: 0, 0
-  index: -1
+bounds:327,453,54,30
 ArmR_Upper
-  rotate: false
-  xy: 324, 121
-  size: 95, 105
-  orig: 95, 105
-  offset: 0, 0
-  index: -1
+bounds:324,121,95,105
 Body
-  rotate: false
-  xy: 2, 274
-  size: 272, 210
-  orig: 272, 210
-  offset: 0, 0
-  index: -1
+bounds:2,274,272,210
 EarR
-  rotate: false
-  xy: 416, 355
-  size: 41, 68
-  orig: 41, 68
-  offset: 0, 0
-  index: -1
+bounds:416,355,41,68
 Ear_L
-  rotate: true
-  xy: 59, 20
-  size: 48, 70
-  orig: 48, 70
-  offset: 0, 0
-  index: -1
+bounds:59,20,48,70
+rotate:90
 Eye
-  rotate: false
-  xy: 2, 466
-  size: 13, 18
-  orig: 13, 18
-  offset: 0, 0
-  index: -1
+bounds:2,466,13,18
 EyeBrowA
-  rotate: false
-  xy: 296, 164
-  size: 24, 48
-  orig: 24, 48
-  offset: 0, 0
-  index: -1
+bounds:296,164,24,48
 EyeBrowB
-  rotate: false
-  xy: 445, 39
-  size: 34, 41
-  orig: 34, 41
-  offset: 0, 0
-  index: -1
+bounds:445,39,34,41
 HairA
-  rotate: 180
-  xy: 122, 143
-  size: 220, 176
-  orig: 220, 176
-  offset: 0, 0
-  index: -1
+bounds:122,143,220,176
+rotate:180
 HairB
-  rotate: 270
-  xy: 251, 276
-  size: 175, 178
-  orig: 175, 178
-  offset: 0, 0
-  index: -1
+bounds:251,276,175,178
+rotate:270
 HandL_FA
-  rotate: true
-  xy: 199, 88
-  size: 26, 41
-  orig: 26, 41
-  offset: 0, 0
-  index: -1
+bounds:199,88,26,41
+rotate:90
 HandL_FB
-  rotate: false
-  xy: 417, 233
-  size: 42, 43
-  orig: 42, 43
-  offset: 0, 0
-  index: -1
+bounds:417,233,42,43
 HandL_FC
-  rotate: true
-  xy: 421, 190
-  size: 42, 36
-  orig: 42, 36
-  offset: 0, 0
-  index: -1
+bounds:421,190,42,36
+rotate:90
 HandL_FT
-  rotate: true
-  xy: 254, 4
-  size: 29, 34
-  orig: 29, 34
-  offset: 0, 0
-  index: -1
+bounds:254,4,29,34
+rotate:90
 HandL_Plam
-  rotate: true
-  xy: 408, 12
-  size: 55, 35
-  orig: 55, 35
-  offset: 0, 0
-  index: -1
+bounds:408,12,55,35
+rotate:90
 HandR_FA
-  rotate: true
-  xy: 170, 90
-  size: 41, 27
-  orig: 41, 27
-  offset: 0, 0
-  index: -1
+bounds:170,90,41,27
+rotate:90
 HandR_FB
-  rotate: true
-  xy: 450, 339
-  size: 33, 31
-  orig: 33, 31
-  offset: 0, 0
-  index: -1
+bounds:450,339,33,31
+rotate:90
 HandR_FC
-  rotate: false
-  xy: 123, 275
-  size: 26, 27
-  orig: 26, 27
-  offset: 0, 0
-  index: -1
+bounds:123,275,26,27
 HandR_FT
-  rotate: true
-  xy: 421, 160
-  size: 28, 36
-  orig: 28, 36
-  offset: 0, 0
-  index: -1
+bounds:421,160,28,36
+rotate:90
 HandR_Plam
-  rotate: true
-  xy: 131, 16
-  size: 54, 30
-  orig: 54, 30
-  offset: 0, 0
-  index: -1
+bounds:131,16,54,30
+rotate:90
 Head
-  rotate: 270
-  xy: 199, 69
-  size: 106, 134
-  orig: 106, 134
-  offset: 0, 0
-  index: -1
+bounds:199,69,106,134
+rotate:270
 Jaw
-  rotate: true
-  xy: 344, 238
-  size: 50, 71
-  orig: 50, 71
-  offset: 0, 0
-  index: -1
+bounds:344,238,50,71
+rotate:90
 LegL_Foot
-  rotate: false
-  xy: 81, 142
-  size: 34, 70
-  orig: 34, 70
-  offset: 0, 0
-  index: -1
+bounds:81,142,34,70
 LegL_Shank
-  rotate: false
-  xy: 2, 13
-  size: 60, 41
-  orig: 60, 41
-  offset: 0, 0
-  index: -1
+bounds:2,13,60,41
 LegL_Thigh
-  rotate: true
-  xy: 224, 425
-  size: 58, 101
-  orig: 58, 101
-  offset: 0, 0
-  index: -1
+bounds:224,425,58,101
+rotate:90
 LegL_ToeA
-  rotate: false
-  xy: 458, 373
-  size: 17, 30
-  orig: 17, 30
-  offset: 0, 0
-  index: -1
+bounds:458,373,17,30
 LegL_ToeB
-  rotate: false
-  xy: 2, 113
-  size: 16, 35
-  orig: 16, 35
-  offset: 0, 0
-  index: -1
+bounds:2,113,16,35
 LegL_ToeC
-  rotate: false
-  xy: 277, 406
-  size: 12, 33
-  orig: 12, 33
-  offset: 0, 0
-  index: -1
+bounds:277,406,12,33
 LegR_Foot
-  rotate: false
-  xy: 398, 424
-  size: 61, 60
-  orig: 61, 60
-  offset: 0, 0
-  index: -1
+bounds:398,424,61,60
 LegR_Shank
-  rotate: false
-  xy: 2, 305
-  size: 61, 41
-  orig: 61, 41
-  offset: 0, 0
-  index: -1
+bounds:2,305,61,41
 LegR_Thigh
-  rotate: false
-  xy: 2, 56
-  size: 59, 97
-  orig: 59, 97
-  offset: 0, 0
-  index: -1
+bounds:2,56,59,97
 LegR_ToeA
-  rotate: false
-  xy: 64, 5
-  size: 18, 30
-  orig: 18, 30
-  offset: 0, 0
-  index: -1
+bounds:64,5,18,30
 LegR_ToeB
-  rotate: false
-  xy: 461, 451
-  size: 16, 32
-  orig: 16, 32
-  offset: 0, 0
-  index: -1
+bounds:461,451,16,32
 LegR_ToeC
-  rotate: false
-  xy: 2, 382
-  size: 13, 33
-  orig: 13, 33
-  offset: 0, 0
-  index: -1
+bounds:2,382,13,33
 Pipul
-  rotate: false
-  xy: 61, 469
-  size: 10, 14
-  orig: 10, 14
-  offset: 0, 0
-  index: -1
+bounds:61,469,10,14
 Scarf
-  rotate: false
-  xy: 376, 12
-  size: 72, 108
-  orig: 72, 108
-  offset: 0, 0
-  index: -1
+bounds:376,12,72,108
 Tail
-  rotate: false
-  xy: 2, 115
-  size: 150, 182
-  orig: 150, 187
-  offset: 0, 0
-  index: -1
+bounds:2,115,150,182
+offsets:0,0,150,187

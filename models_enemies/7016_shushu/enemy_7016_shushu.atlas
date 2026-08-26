@@ -1,76 +1,32 @@
-
 enemy_7016_shushu.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 C_Body
-  rotate: false
-  xy: 2, 20
-  size: 122, 63
-  orig: 123, 63
-  offset: 1, 0
-  index: -1
+bounds:2,20,122,63
+offsets:1,0,123,63
 C_Ear_L
-  rotate: 180
-  xy: 113, 12
-  size: 30, 31
-  orig: 30, 31
-  offset: 0, 0
-  index: -1
+bounds:113,12,30,31
+rotate:180
 C_Ear_R
-  rotate: 270
-  xy: 2, 11
-  size: 26, 28
-  orig: 26, 28
-  offset: 0, 0
-  index: -1
+bounds:2,11,26,28
+rotate:270
 C_Horn
-  rotate: true
-  xy: 86, 9
-  size: 5, 29
-  orig: 5, 29
-  offset: 0, 0
-  index: -1
+bounds:86,9,5,29
+rotate:90
 C_Leg_01
-  rotate: true
-  xy: 168, 8
-  size: 34, 45
-  orig: 34, 45
-  offset: 0, 0
-  index: -1
+bounds:168,8,34,45
+rotate:90
 C_Leg_02
-  rotate: 180
-  xy: 159, 57
-  size: 25, 25
-  orig: 25, 25
-  offset: 0, 0
-  index: -1
+bounds:159,57,25,25
+rotate:180
 C_Leg_03
-  rotate: true
-  xy: 109, 46
-  size: 36, 48
-  orig: 36, 48
-  offset: 0, 0
-  index: -1
+bounds:109,46,36,48
+rotate:90
 C_Leg_04
-  rotate: false
-  xy: 142, 6
-  size: 25, 27
-  orig: 25, 27
-  offset: 0, 0
-  index: -1
+bounds:142,6,25,27
 C_Line_01
-  rotate: 270
-  xy: 50, 3
-  size: 19, 35
-  orig: 19, 35
-  offset: 0, 0
-  index: -1
+bounds:50,3,19,35
+rotate:270
 C_Tail
-  rotate: 180
-  xy: 145, 34
-  size: 69, 49
-  orig: 69, 49
-  offset: 0, 0
-  index: -1
+bounds:145,34,69,49
+rotate:180

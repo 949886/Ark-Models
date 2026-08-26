@@ -1,286 +1,98 @@
-
 enemy_1340_bthtbw_2.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 Arm_L
-  rotate: true
-  xy: 2, 258
-  size: 40, 46
-  orig: 40, 46
-  offset: 0, 0
-  index: -1
+bounds:2,258,40,46
+rotate:90
 Arm_R
-  rotate: true
-  xy: 361, 376
-  size: 33, 52
-  orig: 33, 52
-  offset: 0, 0
-  index: -1
+bounds:361,376,33,52
+rotate:90
 Belf_Acc
-  rotate: false
-  xy: 178, 350
-  size: 18, 39
-  orig: 18, 39
-  offset: 0, 0
-  index: -1
+bounds:178,350,18,39
 Belf_Acc_B
-  rotate: false
-  xy: 198, 280
-  size: 29, 29
-  orig: 29, 29
-  offset: 0, 0
-  index: -1
+bounds:198,280,29,29
 Belf_Acc_C
-  rotate: true
-  xy: 285, 351
-  size: 41, 51
-  orig: 41, 51
-  offset: 0, 0
-  index: -1
+bounds:285,351,41,51
+rotate:90
 Belf_Acc_Ca
-  rotate: false
-  xy: 462, 326
-  size: 44, 40
-  orig: 44, 40
-  offset: 0, 0
-  index: -1
+bounds:462,326,44,40
 Belf_Acc_Cb
-  rotate: true
-  xy: 109, 305
-  size: 42, 48
-  orig: 42, 48
-  offset: 0, 0
-  index: -1
+bounds:109,305,42,48
+rotate:90
 Belf_Acc_Cc
-  rotate: true
-  xy: 198, 311
-  size: 42, 49
-  orig: 42, 49
-  offset: 0, 0
-  index: -1
+bounds:198,311,42,49
+rotate:90
 Belf_R
-  rotate: false
-  xy: 353, 306
-  size: 35, 24
-  orig: 35, 24
-  offset: 0, 0
-  index: -1
+bounds:353,306,35,24
 C_sheng
-  rotate: false
-  xy: 2, 501
-  size: 358, 8
-  orig: 358, 8
-  offset: 0, 0
-  index: -1
+bounds:2,501,358,8
 Calf_L
-  rotate: true
-  xy: 415, 367
-  size: 42, 45
-  orig: 42, 45
-  offset: 0, 0
-  index: -1
+bounds:415,367,42,45
+rotate:90
 Calf_R
-  rotate: false
-  xy: 68, 274
-  size: 38, 46
-  orig: 38, 46
-  offset: 0, 0
-  index: -1
+bounds:68,274,38,46
 Chest
-  rotate: false
-  xy: 299, 434
-  size: 60, 65
-  orig: 60, 65
-  offset: 0, 0
-  index: -1
+bounds:299,434,60,65
 Coat_L
-  rotate: false
-  xy: 2, 412
-  size: 106, 87
-  orig: 106, 87
-  offset: 0, 0
-  index: -1
+bounds:2,412,106,87
 Coat_M
-  rotate: false
-  xy: 362, 411
-  size: 137, 98
-  orig: 137, 98
-  offset: 0, 0
-  index: -1
+bounds:362,411,137,98
 Coat_R
-  rotate: false
-  xy: 178, 391
-  size: 19, 24
-  orig: 19, 24
-  offset: 0, 0
-  index: -1
+bounds:178,391,19,24
 Fingers_R
-  rotate: false
-  xy: 325, 320
-  size: 26, 29
-  orig: 26, 29
-  offset: 0, 0
-  index: -1
+bounds:325,320,26,29
 Foot_L
-  rotate: true
-  xy: 174, 310
-  size: 38, 22
-  orig: 38, 22
-  offset: 0, 0
-  index: -1
+bounds:174,310,38,22
+rotate:90
 Foot_Lb
-  rotate: true
-  xy: 338, 352
-  size: 23, 15
-  orig: 23, 15
-  offset: 0, 0
-  index: -1
+bounds:338,352,23,15
+rotate:90
 Foot_R
-  rotate: false
-  xy: 69, 388
-  size: 39, 22
-  orig: 39, 22
-  offset: 0, 0
-  index: -1
+bounds:69,388,39,22
 Foot_Rb
-  rotate: false
-  xy: 338, 377
-  size: 21, 15
-  orig: 21, 15
-  offset: 0, 0
-  index: -1
+bounds:338,377,21,15
 Forearm_L
-  rotate: false
-  xy: 250, 339
-  size: 33, 49
-  orig: 33, 49
-  offset: 0, 0
-  index: -1
+bounds:250,339,33,49
 Forearm_R
-  rotate: false
-  xy: 400, 331
-  size: 41, 34
-  orig: 41, 34
-  offset: 0, 0
-  index: -1
+bounds:400,331,41,34
 Hand_L
-  rotate: false
-  xy: 249, 308
-  size: 31, 29
-  orig: 31, 29
-  offset: 0, 0
-  index: -1
+bounds:249,308,31,29
 Hand_R
-  rotate: false
-  xy: 285, 320
-  size: 38, 29
-  orig: 38, 29
-  offset: 0, 0
-  index: -1
+bounds:285,320,38,29
 Hat
-  rotate: true
-  xy: 200, 390
-  size: 75, 83
-  orig: 75, 83
-  offset: 0, 0
-  index: -1
+bounds:200,390,75,83
+rotate:90
 Hat_B
-  rotate: false
-  xy: 285, 394
-  size: 74, 38
-  orig: 74, 38
-  offset: 0, 0
-  index: -1
+bounds:285,394,74,38
 Hat_C
-  rotate: true
-  xy: 198, 355
-  size: 33, 50
-  orig: 33, 50
-  offset: 0, 0
-  index: -1
+bounds:198,355,33,50
+rotate:90
 Hat_Tape
-  rotate: true
-  xy: 206, 481
-  size: 18, 91
-  orig: 18, 91
-  offset: 0, 0
-  index: -1
+bounds:206,481,18,91
+rotate:90
 Hat_Tape_B
-  rotate: true
-  xy: 200, 467
-  size: 12, 87
-  orig: 12, 87
-  offset: 0, 0
-  index: -1
+bounds:200,467,12,87
+rotate:90
 Head
-  rotate: true
-  xy: 2, 361
-  size: 49, 65
-  orig: 49, 65
-  offset: 0, 0
-  index: -1
+bounds:2,361,49,65
+rotate:90
 Hip
-  rotate: false
-  xy: 110, 384
-  size: 66, 31
-  orig: 66, 31
-  offset: 0, 0
-  index: -1
+bounds:110,384,66,31
 Scarf
-  rotate: true
-  xy: 69, 322
-  size: 64, 38
-  orig: 64, 38
-  offset: 0, 0
-  index: -1
+bounds:69,322,64,38
+rotate:90
 Scarf_B
-  rotate: false
-  xy: 109, 349
-  size: 63, 33
-  orig: 63, 33
-  offset: 0, 0
-  index: -1
+bounds:109,349,63,33
 Tail
-  rotate: false
-  xy: 2, 300
-  size: 64, 59
-  orig: 64, 59
-  offset: 0, 0
-  index: -1
+bounds:2,300,64,59
 Thigh_L
-  rotate: false
-  xy: 355, 332
-  size: 43, 42
-  orig: 43, 42
-  offset: 0, 0
-  index: -1
+bounds:355,332,43,42
 Thigh_R
-  rotate: true
-  xy: 462, 368
-  size: 41, 44
-  orig: 41, 44
-  offset: 0, 0
-  index: -1
+bounds:462,368,41,44
+rotate:90
 Weapon
-  rotate: false
-  xy: 110, 417
-  size: 88, 65
-  orig: 88, 65
-  offset: 0, 0
-  index: -1
+bounds:110,417,88,65
 Weapon_B
-  rotate: false
-  xy: 501, 460
-  size: 8, 49
-  orig: 8, 49
-  offset: 0, 0
-  index: -1
+bounds:501,460,8,49
 Weapon_C
-  rotate: false
-  xy: 110, 484
-  size: 94, 15
-  orig: 94, 15
-  offset: 0, 0
-  index: -1
+bounds:110,484,94,15

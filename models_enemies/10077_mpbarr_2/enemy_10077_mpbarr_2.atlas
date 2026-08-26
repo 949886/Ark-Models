@@ -1,48 +1,15 @@
-
 enemy_10077_mpbarr_2.png
-size: 264,264
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:264,264
+filter:Linear,Linear
 A
-  rotate: false
-  xy: 95, 17
-  size: 43, 39
-  orig: 43, 39
-  offset: 0, 0
-  index: -1
+bounds:95,17,43,39
 D
-  rotate: false
-  xy: 95, 17
-  size: 43, 39
-  orig: 43, 39
-  offset: 0, 0
-  index: -1
+bounds:95,17,43,39
 Ab
-  rotate: false
-  xy: 140, 17
-  size: 43, 39
-  orig: 43, 39
-  offset: 0, 0
-  index: -1
+bounds:140,17,43,39
 Db
-  rotate: false
-  xy: 140, 17
-  size: 43, 39
-  orig: 43, 39
-  offset: 0, 0
-  index: -1
+bounds:140,17,43,39
 B
-  rotate: false
-  xy: 2, 2
-  size: 91, 54
-  orig: 91, 54
-  offset: 0, 0
-  index: -1
+bounds:2,2,91,54
 C
-  rotate: false
-  xy: 2, 58
-  size: 197, 198
-  orig: 197, 198
-  offset: 0, 0
-  index: -1
+bounds:2,58,197,198

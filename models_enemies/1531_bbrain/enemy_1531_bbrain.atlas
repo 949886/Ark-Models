@@ -1,118 +1,53 @@
-
 enemy_1531_bbrain.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 C_Highlight
-  rotate: false
-  xy: 2, 251
-  size: 200, 154
-  orig: 200, 154
-  offset: 0, 0
-  index: -1
+bounds:2,251,200,154
 C_Metal_1
-  rotate: false
-  xy: 79, 67
-  size: 35, 44
-  orig: 35, 44
-  offset: 0, 0
-  index: -1
+bounds:79,67,35,44
 C_Metal_10
-  rotate: true
-  xy: 245, 163
-  size: 127, 159
-  orig: 127, 165
-  offset: 0, 0
-  index: -1
+bounds:245,163,127,159
+offsets:0,0,127,165
+rotate:90
 C_Metal_11
-  rotate: false
-  xy: 244, 87
-  size: 100, 97
-  orig: 100, 102
-  offset: 0, 5
-  index: -1
+bounds:244,87,100,97
+offsets:0,5,100,102
 C_Metal_12
-  rotate: true
-  xy: 2, 336
-  size: 69, 142
-  orig: 69, 142
-  offset: 0, 0
-  index: -1
+bounds:2,336,69,142
+rotate:90
 C_Metal_14
-  rotate: false
-  xy: 2, 112
-  size: 121, 67
-  orig: 140, 114
-  offset: 15, 3
-  index: -1
+bounds:2,112,121,67
+offsets:15,3,140,114
 C_Metal_15
-  rotate: 270
-  xy: 2, 162
-  size: 69, 189
-  orig: 185, 192
-  offset: 116, 3
-  index: -1
+bounds:2,162,69,189
+offsets:116,3,185,192
+rotate:270
 C_Metal_2
-  rotate: true
-  xy: 120, 113
-  size: 116, 182
-  orig: 116, 182
-  offset: 0, 0
-  index: -1
+bounds:120,113,116,182
+rotate:90
 C_Metal_2(2)
-  rotate: true
-  xy: 158, 83
-  size: 99, 144
-  orig: 109, 173
-  offset: 10, 29
-  index: -1
+bounds:158,83,99,144
+offsets:10,29,109,173
+rotate:90
 C_Metal_3
-  rotate: false
-  xy: 241, 330
-  size: 64, 64
-  orig: 64, 64
-  offset: 0, 0
-  index: -1
+bounds:241,330,64,64
 C_Metal_4
-  rotate: 270
-  xy: 225, 201
-  size: 132, 159
-  orig: 135, 159
-  offset: 3, 0
-  index: -1
+bounds:225,201,132,159
+offsets:3,0,135,159
+rotate:270
 C_Metal_5
-  rotate: false
-  xy: 188, 201
-  size: 120, 127
-  orig: 120, 127
-  offset: 0, 0
-  index: -1
+bounds:188,201,120,127
 C_Metal_6
-  rotate: 270
-  xy: 2, 20
-  size: 126, 216
-  orig: 126, 216
-  offset: 0, 0
-  index: -1
+bounds:2,20,126,216
+rotate:270
 C_Metal_7
-  rotate: 270
-  xy: 280, 41
-  size: 122, 105
-  orig: 123, 105
-  offset: 1, 0
-  index: -1
+bounds:280,41,122,105
+offsets:1,0,123,105
+rotate:270
 C_Metal_8
-  rotate: true
-  xy: 169, 226
-  size: 179, 74
-  orig: 213, 239
-  offset: 17, 18
-  index: -1
+bounds:169,226,179,74
+offsets:17,18,213,239
+rotate:90
 C_Metal_9
-  rotate: 270
-  xy: 50, 210
-  size: 124, 123
-  orig: 124, 123
-  offset: 0, 0
-  index: -1
+bounds:50,210,124,123
+rotate:270

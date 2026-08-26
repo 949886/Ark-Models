@@ -1,111 +1,45 @@
-
 enemy_10008_trbbox_2.png
-size: 316,316
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:316,316
+filter:Linear,Linear
 Close_Base
-  rotate: false
-  xy: 113, 134
-  size: 111, 39
-  orig: 111, 40
-  offset: 0, 1
-  index: -1
+bounds:113,134,111,39
+offsets:0,1,111,40
 Close_DcrtA
-  rotate: true
-  xy: 251, 123
-  size: 60, 54
-  orig: 60, 54
-  offset: 0, 0
-  index: -1
+bounds:251,123,60,54
+rotate:90
 Close_DcrtB
-  rotate: false
-  xy: 126, 104
-  size: 123, 28
-  orig: 124, 28
-  offset: 0, 0
-  index: -1
+bounds:126,104,123,28
+offsets:0,0,124,28
 Close_DcrtC
-  rotate: false
-  xy: 2, 219
-  size: 137, 75
-  orig: 137, 75
-  offset: 0, 0
-  index: -1
+bounds:2,219,137,75
 Close_Lid
-  rotate: 180
-  xy: 127, 175
-  size: 112, 50
-  orig: 112, 50
-  offset: 0, 0
-  index: -1
+bounds:127,175,112,50
+rotate:180
 CoreA
-  rotate: false
-  xy: 2, 37
-  size: 41, 43
-  orig: 41, 44
-  offset: 0, 0
-  index: -1
+bounds:2,37,41,43
+offsets:0,0,41,44
 CoreB
-  rotate: false
-  xy: 45, 35
-  size: 34, 38
-  orig: 34, 38
-  offset: 0, 0
-  index: -1
+bounds:45,35,34,38
 HandA
-  rotate: false
-  xy: 2, 113
-  size: 123, 59
-  orig: 123, 59
-  offset: 0, 0
-  index: -1
+bounds:2,113,123,59
 HandB
-  rotate: 180
-  xy: 182, 4
-  size: 98, 66
-  orig: 98, 66
-  offset: 0, 0
-  index: -1
+bounds:182,4,98,66
+rotate:180
 HandC
-  rotate: true
-  xy: 31, 45
-  size: 80, 111
-  orig: 80, 111
-  offset: 0, 0
-  index: -1
+bounds:31,45,80,111
+rotate:90
 HandD
-  rotate: false
-  xy: 124, 41
-  size: 92, 62
-  orig: 93, 62
-  offset: 0, 0
-  index: -1
+bounds:124,41,92,62
+offsets:0,0,93,62
 Open_BaseA
-  rotate: true
-  xy: 252, 185
-  size: 109, 42
-  orig: 110, 42
-  offset: 0, 0
-  index: -1
+bounds:252,185,109,42
+offsets:0,0,110,42
+rotate:90
 Open_BaseB
-  rotate: false
-  xy: 2, 173
-  size: 109, 44
-  orig: 109, 65
-  offset: 0, 21
-  index: -1
+bounds:2,173,109,44
+offsets:0,21,109,65
 Open_Gold
-  rotate: false
-  xy: 215, 71
-  size: 85, 31
-  orig: 87, 31
-  offset: 1, 0
-  index: -1
+bounds:215,71,85,31
+offsets:1,0,87,31
 Open_Lid
-  rotate: false
-  xy: 141, 227
-  size: 109, 68
-  orig: 109, 68
-  offset: 0, 0
-  index: -1
+bounds:141,227,109,68

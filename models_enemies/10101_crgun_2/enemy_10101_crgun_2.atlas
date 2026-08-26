@@ -1,342 +1,130 @@
-
 enemy_10101_crgun_2.png
-size: 300,300
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:300,300
+filter:Linear,Linear
 C_Belt
-  rotate: true
-  xy: 235, 158
-  size: 59, 14
-  orig: 59, 14
-  offset: 0, 0
-  index: -1
+bounds:235,158,59,14
+rotate:90
 C_Body
-  rotate: true
-  xy: 2, 57
-  size: 61, 72
-  orig: 61, 72
-  offset: 0, 0
-  index: -1
+bounds:2,57,61,72
+rotate:90
 C_Camera
-  rotate: false
-  xy: 2, 175
-  size: 95, 123
-  orig: 95, 123
-  offset: 0, 0
-  index: -1
+bounds:2,175,95,123
 C_Camera_Key
-  rotate: false
-  xy: 182, 150
-  size: 16, 6
-  orig: 16, 6
-  offset: 0, 0
-  index: -1
+bounds:182,150,16,6
 C_Camera_Key_Rope
-  rotate: true
-  xy: 264, 158
-  size: 14, 23
-  orig: 14, 23
-  offset: 0, 0
-  index: -1
+bounds:264,158,14,23
+rotate:90
 C_Camera_L
-  rotate: false
-  xy: 202, 120
-  size: 30, 36
-  orig: 30, 36
-  offset: 0, 0
-  index: -1
+bounds:202,120,30,36
 C_Camera_R
-  rotate: false
-  xy: 154, 85
-  size: 16, 13
-  orig: 16, 13
-  offset: 0, 0
-  index: -1
+bounds:154,85,16,13
 C_Camera_R2
-  rotate: false
-  xy: 142, 7
-  size: 41, 37
-  orig: 42, 37
-  offset: 1, 0
-  index: -1
+bounds:142,7,41,37
+offsets:1,0,42,37
 C_Camera_Rope
-  rotate: false
-  xy: 160, 119
-  size: 14, 9
-  orig: 14, 9
-  offset: 0, 0
-  index: -1
+bounds:160,119,14,9
 C_Camera_Rope2
-  rotate: true
-  xy: 256, 223
-  size: 28, 28
-  orig: 28, 28
-  offset: 0, 0
-  index: -1
+bounds:256,223,28,28
+rotate:90
 C_Camera_Top
-  rotate: true
-  xy: 143, 227
-  size: 71, 25
-  orig: 71, 25
-  offset: 0, 0
-  index: -1
+bounds:143,227,71,25
+rotate:90
 C_Camera_Top2
-  rotate: false
-  xy: 65, 4
-  size: 75, 37
-  orig: 75, 37
-  offset: 0, 0
-  index: -1
+bounds:65,4,75,37
 C_Chest_Tape
-  rotate: true
-  xy: 157, 105
-  size: 65, 44
-  orig: 65, 44
-  offset: 0, 0
-  index: -1
+bounds:157,105,65,44
+rotate:90
 C_Face
-  rotate: true
-  xy: 266, 254
-  size: 14, 20
-  orig: 14, 20
-  offset: 0, 0
-  index: -1
+bounds:266,254,14,20
+rotate:90
 C_Hat
-  rotate: false
-  xy: 2, 120
-  size: 77, 53
-  orig: 77, 53
-  offset: 0, 0
-  index: -1
+bounds:2,120,77,53
 C_Hat_B
-  rotate: true
-  xy: 251, 171
-  size: 27, 14
-  orig: 27, 14
-  offset: 0, 0
-  index: -1
+bounds:251,171,27,14
+rotate:90
 C_Hat_Tape
-  rotate: false
-  xy: 81, 162
-  size: 14, 11
-  orig: 14, 11
-  offset: 0, 0
-  index: -1
+bounds:81,162,14,11
 C_Head
-  rotate: true
-  xy: 2, 2
-  size: 53, 61
-  orig: 53, 61
-  offset: 0, 0
-  index: -1
+bounds:2,2,53,61
+rotate:90
 C_Hip
-  rotate: true
-  xy: 119, 86
-  size: 70, 39
-  orig: 70, 39
-  offset: 0, 0
-  index: -1
+bounds:119,86,70,39
+rotate:90
 C_L_Arm_1
-  rotate: true
-  xy: 120, 46
-  size: 37, 51
-  orig: 37, 51
-  offset: 0, 0
-  index: -1
+bounds:120,46,37,51
+rotate:90
 C_L_Arm_2
-  rotate: true
-  xy: 81, 123
-  size: 31, 37
-  orig: 31, 37
-  offset: 0, 0
-  index: -1
+bounds:81,123,31,37
+rotate:90
 C_L_BagTape
-  rotate: true
-  xy: 255, 68
-  size: 23, 15
-  orig: 23, 15
-  offset: 0, 0
-  index: -1
+bounds:255,68,23,15
+rotate:90
 C_L_Collar
-  rotate: 270
-  xy: 240, 10
-  size: 32, 27
-  orig: 32, 27
-  offset: 0, 0
-  index: -1
+bounds:240,10,32,27
+rotate:270
 C_L_EarPhone
-  rotate: true
-  xy: 185, 24
-  size: 37, 32
-  orig: 37, 32
-  offset: 0, 0
-  index: -1
+bounds:185,24,37,32
+rotate:90
 C_L_EarPhone_B
-  rotate: false
-  xy: 206, 159
-  size: 23, 12
-  orig: 23, 12
-  offset: 0, 0
-  index: -1
+bounds:206,159,23,12
 C_L_EarPhone_Line
-  rotate: false
-  xy: 262, 32
-  size: 21, 34
-  orig: 21, 34
-  offset: 0, 0
-  index: -1
+bounds:262,32,21,34
 C_L_Foot
-  rotate: true
-  xy: 208, 257
-  size: 41, 24
-  orig: 41, 24
-  offset: 0, 0
-  index: -1
+bounds:208,257,41,24
+rotate:90
 C_R_Foot
-  rotate: true
-  xy: 208, 257
-  size: 41, 24
-  orig: 41, 24
-  offset: 0, 0
-  index: -1
+bounds:208,257,41,24
+rotate:90
 C_L_HandHold
-  rotate: true
-  xy: 234, 126
-  size: 30, 29
-  orig: 30, 29
-  offset: 0, 0
-  index: -1
+bounds:234,126,30,29
+rotate:90
 C_L_Hand_Camera
-  rotate: true
-  xy: 173, 63
-  size: 40, 31
-  orig: 40, 31
-  offset: 0, 0
-  index: -1
+bounds:173,63,40,31
+rotate:90
 C_L_Horn
-  rotate: true
-  xy: 99, 155
-  size: 66, 37
-  orig: 66, 37
-  offset: 0, 0
-  index: -1
+bounds:99,155,66,37
+rotate:90
 C_L_Leg_1
-  rotate: false
-  xy: 234, 262
-  size: 27, 36
-  orig: 27, 36
-  offset: 0, 0
-  index: -1
+bounds:234,262,27,36
 C_L_Leg_2
-  rotate: false
-  xy: 173, 159
-  size: 31, 47
-  orig: 31, 47
-  offset: 0, 0
-  index: -1
+bounds:173,159,31,47
 C_L_Leg_Bag
-  rotate: true
-  xy: 251, 200
-  size: 21, 19
-  orig: 21, 19
-  offset: 0, 0
-  index: -1
+bounds:251,200,21,19
+rotate:90
 C_L_Leg_Sleeve
-  rotate: true
-  xy: 204, 174
-  size: 44, 29
-  orig: 44, 29
-  offset: 0, 0
-  index: -1
+bounds:204,174,44,29
+rotate:90
 C_R_Arm_1
-  rotate: false
-  xy: 173, 207
-  size: 31, 48
-  orig: 31, 48
-  offset: 0, 0
-  index: -1
+bounds:173,207,31,48
 C_R_Arm_2
-  rotate: true
-  xy: 205, 219
-  size: 36, 30
-  orig: 36, 30
-  offset: 0, 0
-  index: -1
+bounds:205,219,36,30
+rotate:90
 C_R_Collar
-  rotate: false
-  xy: 262, 268
-  size: 17, 30
-  orig: 17, 30
-  offset: 0, 0
-  index: -1
+bounds:262,268,17,30
 C_R_Finger
-  rotate: false
-  xy: 138, 170
-  size: 33, 51
-  orig: 33, 51
-  offset: 0, 0
-  index: -1
+bounds:138,170,33,51
 C_R_Finger_B
-  rotate: false
-  xy: 138, 158
-  size: 17, 10
-  orig: 17, 10
-  offset: 0, 0
-  index: -1
+bounds:138,158,17,10
 C_R_Hand_Camera
-  rotate: true
-  xy: 237, 93
-  size: 31, 27
-  orig: 31, 27
-  offset: 0, 0
-  index: -1
+bounds:237,93,31,27
+rotate:90
 C_R_Horn
-  rotate: true
-  xy: 170, 256
-  size: 42, 36
-  orig: 42, 36
-  offset: 0, 0
-  index: -1
+bounds:170,256,42,36
+rotate:90
 C_R_Leg_1
-  rotate: false
-  xy: 227, 43
-  size: 26, 38
-  orig: 26, 38
-  offset: 0, 0
-  index: -1
+bounds:227,43,26,38
 C_R_Leg_2
-  rotate: false
-  xy: 205, 74
-  size: 30, 44
-  orig: 30, 44
-  offset: 0, 0
-  index: -1
+bounds:205,74,30,44
 C_R_Leg_Sleeve
-  rotate: 270
-  xy: 215, 3
-  size: 39, 33
-  orig: 39, 34
-  offset: 0, 0
-  index: -1
+bounds:215,3,39,33
+offsets:0,0,39,34
+rotate:270
 C_Tail
-  rotate: true
-  xy: 237, 222
-  size: 40, 27
-  orig: 40, 27
-  offset: 0, 0
-  index: -1
+bounds:237,222,40,27
+rotate:90
 C_Weapon
-  rotate: true
-  xy: 76, 43
-  size: 75, 42
-  orig: 75, 42
-  offset: 0, 0
-  index: -1
+bounds:76,43,75,42
+rotate:90
 C_Weapon2
-  rotate: true
-  xy: 99, 223
-  size: 75, 42
-  orig: 75, 42
-  offset: 0, 0
-  index: -1
+bounds:99,223,75,42
+rotate:90

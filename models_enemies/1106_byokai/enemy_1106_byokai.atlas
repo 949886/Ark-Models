@@ -1,230 +1,78 @@
-
 enemy_1106_byokai.png
-size: 256,256
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:256,256
+filter:Linear,Linear
 F_Bracket01
-  rotate: true
-  xy: 89, 159
-  size: 52, 47
-  orig: 52, 47
-  offset: 0, 0
-  index: -1
+bounds:89,159,52,47
+rotate:90
 F_Bracket02
-  rotate: false
-  xy: 2, 160
-  size: 85, 51
-  orig: 85, 51
-  offset: 0, 0
-  index: -1
+bounds:2,160,85,51
 F_Bracket03
-  rotate: false
-  xy: 20, 73
-  size: 53, 48
-  orig: 53, 48
-  offset: 0, 0
-  index: -1
+bounds:20,73,53,48
 F_Bracket04
-  rotate: false
-  xy: 80, 113
-  size: 50, 44
-  orig: 50, 44
-  offset: 0, 0
-  index: -1
+bounds:80,113,50,44
 F_Bracket05
-  rotate: true
-  xy: 75, 27
-  size: 18, 42
-  orig: 18, 42
-  offset: 0, 0
-  index: -1
+bounds:75,27,18,42
+rotate:90
 F_Bracket06
-  rotate: false
-  xy: 20, 26
-  size: 53, 45
-  orig: 53, 45
-  offset: 0, 0
-  index: -1
+bounds:20,26,53,45
 F_Screw
-  rotate: false
-  xy: 2, 2
-  size: 14, 8
-  orig: 14, 8
-  offset: 0, 0
-  index: -1
+bounds:2,2,14,8
 F_Screw02
-  rotate: false
-  xy: 2, 2
-  size: 14, 8
-  orig: 14, 8
-  offset: 0, 0
-  index: -1
+bounds:2,2,14,8
 F_Screw03
-  rotate: false
-  xy: 2, 2
-  size: 14, 8
-  orig: 14, 8
-  offset: 0, 0
-  index: -1
+bounds:2,2,14,8
 F_Screw05
-  rotate: false
-  xy: 2, 2
-  size: 14, 8
-  orig: 14, 8
-  offset: 0, 0
-  index: -1
+bounds:2,2,14,8
 F_Screw06
-  rotate: false
-  xy: 2, 2
-  size: 14, 8
-  orig: 14, 8
-  offset: 0, 0
-  index: -1
+bounds:2,2,14,8
 F_Screw04
-  rotate: false
-  xy: 18, 2
-  size: 14, 8
-  orig: 14, 8
-  offset: 0, 0
-  index: -1
+bounds:18,2,14,8
 F_body
-  rotate: true
-  xy: 75, 47
-  size: 64, 20
-  orig: 64, 20
-  offset: 0, 0
-  index: -1
+bounds:75,47,64,20
+rotate:90
 F_box
-  rotate: false
-  xy: 113, 230
-  size: 111, 24
-  orig: 111, 24
-  offset: 0, 0
-  index: -1
+bounds:113,230,111,24
 F_box02
-  rotate: false
-  xy: 2, 213
-  size: 109, 41
-  orig: 109, 41
-  offset: 0, 0
-  index: -1
+bounds:2,213,109,41
 F_box03
-  rotate: true
-  xy: 2, 28
-  size: 93, 16
-  orig: 93, 16
-  offset: 0, 0
-  index: -1
+bounds:2,28,93,16
+rotate:90
 F_clip
-  rotate: false
-  xy: 2, 123
-  size: 76, 35
-  orig: 76, 35
-  offset: 0, 0
-  index: -1
+bounds:2,123,76,35
 F_clip02
-  rotate: false
-  xy: 162, 127
-  size: 22, 27
-  orig: 22, 27
-  offset: 0, 0
-  index: -1
+bounds:162,127,22,27
 F_head
-  rotate: true
-  xy: 138, 156
-  size: 57, 42
-  orig: 57, 42
-  offset: 0, 0
-  index: -1
+bounds:138,156,57,42
+rotate:90
 F_light01
-  rotate: false
-  xy: 226, 227
-  size: 28, 27
-  orig: 28, 27
-  offset: 0, 0
-  index: -1
+bounds:226,227,28,27
 F_light02
-  rotate: false
-  xy: 132, 127
-  size: 28, 27
-  orig: 28, 27
-  offset: 0, 0
-  index: -1
+bounds:132,127,28,27
 F_light03
-  rotate: false
-  xy: 182, 178
-  size: 28, 27
-  orig: 28, 27
-  offset: 0, 0
-  index: -1
+bounds:182,178,28,27
 F_on
-  rotate: true
-  xy: 186, 130
-  size: 28, 21
-  orig: 28, 21
-  offset: 0, 0
-  index: -1
+bounds:186,130,28,21
+rotate:90
 F_on02
-  rotate: false
-  xy: 73, 2
-  size: 16, 22
-  orig: 16, 22
-  offset: 0, 0
-  index: -1
+bounds:73,2,16,22
 F_on03
-  rotate: true
-  xy: 182, 160
-  size: 16, 23
-  orig: 16, 23
-  offset: 0, 0
-  index: -1
+bounds:182,160,16,23
+rotate:90
 F_on04
-  rotate: false
-  xy: 187, 207
-  size: 29, 21
-  orig: 29, 21
-  offset: 0, 0
-  index: -1
+bounds:187,207,29,21
 F_wing01
-  rotate: false
-  xy: 113, 215
-  size: 72, 13
-  orig: 72, 13
-  offset: 0, 0
-  index: -1
+bounds:113,215,72,13
 F_wing02
-  rotate: true
-  xy: 97, 47
-  size: 64, 13
-  orig: 64, 13
-  offset: 0, 0
-  index: -1
+bounds:97,47,64,13
+rotate:90
 F_wing04
-  rotate: true
-  xy: 97, 47
-  size: 64, 13
-  orig: 64, 13
-  offset: 0, 0
-  index: -1
+bounds:97,47,64,13
+rotate:90
 F_wing03
-  rotate: true
-  xy: 112, 47
-  size: 64, 13
-  orig: 64, 13
-  offset: 0, 0
-  index: -1
+bounds:112,47,64,13
+rotate:90
 F_wing05
-  rotate: true
-  xy: 127, 42
-  size: 69, 12
-  orig: 69, 12
-  offset: 0, 0
-  index: -1
+bounds:127,42,69,12
+rotate:90
 F_wing06
-  rotate: false
-  xy: 2, 12
-  size: 69, 12
-  orig: 69, 12
-  offset: 0, 0
-  index: -1
+bounds:2,12,69,12

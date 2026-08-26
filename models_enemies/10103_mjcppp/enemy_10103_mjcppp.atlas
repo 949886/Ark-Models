@@ -1,27 +1,10 @@
-
 enemy_10103_mjcppp.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 C_Clothes_1
-  rotate: false
-  xy: 58, 31
-  size: 47, 24
-  orig: 47, 24
-  offset: 0, 0
-  index: -1
+bounds:58,31,47,24
 C_Hat
-  rotate: true
-  xy: 2, 3
-  size: 51, 55
-  orig: 51, 55
-  offset: 0, 0
-  index: -1
+bounds:2,3,51,55
+rotate:90
 C_Leg_L
-  rotate: false
-  xy: 2, 55
-  size: 114, 133
-  orig: 114, 133
-  offset: 0, 0
-  index: -1
+bounds:2,55,114,133

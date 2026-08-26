@@ -1,104 +1,41 @@
-
 enemy_10046_pshark.png
-size: 228,228
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:228,228
+filter:Linear,Linear
 S_Body
-  rotate: false
-  xy: 2, 116
-  size: 151, 105
-  orig: 151, 106
-  offset: 0, 0
-  index: -1
+bounds:2,116,151,105
+offsets:0,0,151,106
 S_Eye
-  rotate: false
-  xy: 2, 166
-  size: 6, 7
-  orig: 6, 7
-  offset: 0, 0
-  index: -1
+bounds:2,166,6,7
 S_EyeB
-  rotate: false
-  xy: 2, 175
-  size: 9, 5
-  orig: 9, 5
-  offset: 0, 0
-  index: -1
+bounds:2,175,9,5
 S_Head
-  rotate: false
-  xy: 95, 64
-  size: 79, 62
-  orig: 79, 62
-  offset: 0, 0
-  index: -1
+bounds:95,64,79,62
 S_HornB
-  rotate: false
-  xy: 154, 125
-  size: 55, 60
-  orig: 55, 60
-  offset: 0, 0
-  index: -1
+bounds:154,125,55,60
 S_HornL
-  rotate: false
-  xy: 64, 8
-  size: 21, 28
-  orig: 21, 28
-  offset: 0, 0
-  index: -1
+bounds:64,8,21,28
 S_HornM
-  rotate: false
-  xy: 87, 8
-  size: 62, 47
-  orig: 63, 47
-  offset: 0, 0
-  index: -1
+bounds:87,8,62,47
+offsets:0,0,63,47
 S_HornR
-  rotate: false
-  xy: 2, 138
-  size: 20, 20
-  orig: 20, 20
-  offset: 0, 0
-  index: -1
+bounds:2,138,20,20
 S_LegL
-  rotate: 180
-  xy: 2, 54
-  size: 101, 81
-  orig: 101, 83
-  offset: 0, 0
-  index: -1
+bounds:2,54,101,81
+offsets:0,0,101,83
+rotate:180
 S_LegR
-  rotate: 180
-  xy: 162, 56
-  size: 64, 67
-  orig: 64, 67
-  offset: 0, 0
-  index: -1
+bounds:162,56,64,67
+rotate:180
 S_Tail
-  rotate: false
-  xy: 2, 10
-  size: 63, 47
-  orig: 65, 47
-  offset: 0, 0
-  index: -1
+bounds:2,10,63,47
+offsets:0,0,65,47
 S_TailB
-  rotate: false
-  xy: 151, 11
-  size: 34, 42
-  orig: 34, 44
-  offset: 0, 2
-  index: -1
+bounds:151,11,34,42
+offsets:0,2,34,44
 S_ToothL
-  rotate: true
-  xy: 153, 194
-  size: 26, 54
-  orig: 27, 54
-  offset: 1, 0
-  index: -1
+bounds:153,194,26,54
+offsets:1,0,27,54
+rotate:90
 S_ToothR
-  rotate: false
-  xy: 206, 3
-  size: 20, 53
-  orig: 21, 54
-  offset: 1, 1
-  index: -1
+bounds:206,3,20,53
+offsets:1,1,21,54

@@ -1,13 +1,5 @@
-
 enemy_1202_msfzhi.png
-size: 128,128
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:128,128
+filter:Linear,Linear
 1
-  rotate: false
-  xy: 2, 21
-  size: 63, 44
-  orig: 63, 44
-  offset: 0, 0
-  index: -1
+bounds:2,21,63,44

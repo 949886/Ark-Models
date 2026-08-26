@@ -1,69 +1,26 @@
-
 enemy_1133_harchn.png
-size: 256,256
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:256,256
+filter:Linear,Linear
 Body
-  rotate: false
-  xy: 2, 100
-  size: 147, 151
-  orig: 147, 151
-  offset: 0, 0
-  index: -1
+bounds:2,100,147,151
 Leg_A
-  rotate: true
-  xy: 139, 28
-  size: 27, 64
-  orig: 27, 64
-  offset: 0, 0
-  index: -1
+bounds:139,28,27,64
+rotate:90
 Leg_Aa
-  rotate: true
-  xy: 71, 17
-  size: 28, 65
-  orig: 28, 65
-  offset: 0, 0
-  index: -1
+bounds:71,17,28,65
+rotate:90
 Leg_B
-  rotate: true
-  xy: 151, 95
-  size: 40, 71
-  orig: 40, 71
-  offset: 0, 0
-  index: -1
+bounds:151,95,40,71
+rotate:90
 Leg_Bb
-  rotate: true
-  xy: 139, 57
-  size: 36, 69
-  orig: 36, 69
-  offset: 0, 0
-  index: -1
+bounds:139,57,36,69
+rotate:90
 Mouth
-  rotate: false
-  xy: 2, 53
-  size: 79, 45
-  orig: 79, 45
-  offset: 0, 0
-  index: -1
+bounds:2,53,79,45
 Rock_a
-  rotate: false
-  xy: 151, 137
-  size: 100, 114
-  orig: 100, 114
-  offset: 0, 0
-  index: -1
+bounds:151,137,100,114
 Rock_b
-  rotate: false
-  xy: 2, 5
-  size: 67, 46
-  orig: 67, 46
-  offset: 0, 0
-  index: -1
+bounds:2,5,67,46
 Rock_c
-  rotate: true
-  xy: 83, 47
-  size: 51, 54
-  orig: 51, 54
-  offset: 0, 0
-  index: -1
+bounds:83,47,51,54
+rotate:90

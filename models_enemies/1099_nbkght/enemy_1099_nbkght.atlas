@@ -1,258 +1,86 @@
-
 enemy_1099_nbkght.png
-size: 256,256
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:256,256
+filter:Linear,Linear
 C_Armor_01
-  rotate: false
-  xy: 64, 96
-  size: 37, 38
-  orig: 37, 38
-  offset: 0, 0
-  index: -1
+bounds:64,96,37,38
 C_Armor_02
-  rotate: false
-  xy: 217, 95
-  size: 36, 36
-  orig: 36, 36
-  offset: 0, 0
-  index: -1
+bounds:217,95,36,36
 C_Armor_03
-  rotate: false
-  xy: 101, 64
-  size: 31, 29
-  orig: 31, 29
-  offset: 0, 0
-  index: -1
+bounds:101,64,31,29
 C_Armor_04
-  rotate: false
-  xy: 74, 15
-  size: 26, 25
-  orig: 26, 25
-  offset: 0, 0
-  index: -1
+bounds:74,15,26,25
 C_Badge_01
-  rotate: true
-  xy: 127, 15
-  size: 25, 21
-  orig: 25, 21
-  offset: 0, 0
-  index: -1
+bounds:127,15,25,21
+rotate:90
 C_Bag_01
-  rotate: false
-  xy: 134, 67
-  size: 18, 26
-  orig: 18, 26
-  offset: 0, 0
-  index: -1
+bounds:134,67,18,26
 C_Bag_02
-  rotate: true
-  xy: 110, 2
-  size: 11, 18
-  orig: 11, 18
-  offset: 0, 0
-  index: -1
+bounds:110,2,11,18
+rotate:90
 C_Bag_03
-  rotate: true
-  xy: 52, 32
-  size: 8, 16
-  orig: 8, 16
-  offset: 0, 0
-  index: -1
+bounds:52,32,8,16
+rotate:90
 C_Belt_01
-  rotate: false
-  xy: 180, 77
-  size: 25, 18
-  orig: 25, 18
-  offset: 0, 0
-  index: -1
+bounds:180,77,25,18
 C_Belt_02
-  rotate: false
-  xy: 74, 2
-  size: 34, 11
-  orig: 34, 11
-  offset: 0, 0
-  index: -1
+bounds:74,2,34,11
 C_Belt_03
-  rotate: true
-  xy: 52, 48
-  size: 40, 9
-  orig: 40, 9
-  offset: 0, 0
-  index: -1
+bounds:52,48,40,9
+rotate:90
 C_Belt_04
-  rotate: false
-  xy: 120, 136
-  size: 7, 11
-  orig: 7, 11
-  offset: 0, 0
-  index: -1
+bounds:120,136,7,11
 C_Chest_01
-  rotate: false
-  xy: 2, 32
-  size: 48, 56
-  orig: 48, 56
-  offset: 0, 0
-  index: -1
+bounds:2,32,48,56
 C_Cloak_01
-  rotate: false
-  xy: 145, 205
-  size: 57, 49
-  orig: 57, 49
-  offset: 0, 0
-  index: -1
+bounds:145,205,57,49
 C_Collar_01
-  rotate: false
-  xy: 145, 163
-  size: 60, 40
-  orig: 60, 40
-  offset: 0, 0
-  index: -1
+bounds:145,163,60,40
 C_Head_01
-  rotate: false
-  xy: 67, 178
-  size: 76, 76
-  orig: 76, 76
-  offset: 0, 0
-  index: -1
+bounds:67,178,76,76
 C_L_Arm_01
-  rotate: false
-  xy: 120, 149
-  size: 23, 27
-  orig: 23, 27
-  offset: 0, 0
-  index: -1
+bounds:120,149,23,27
 C_L_Calf_01
-  rotate: false
-  xy: 103, 95
-  size: 34, 39
-  orig: 34, 39
-  offset: 0, 0
-  index: -1
+bounds:103,95,34,39
 C_L_Finger_01
-  rotate: false
-  xy: 102, 15
-  size: 23, 25
-  orig: 23, 25
-  offset: 0, 0
-  index: -1
+bounds:102,15,23,25
 C_L_Foot_01
-  rotate: false
-  xy: 63, 42
-  size: 32, 20
-  orig: 32, 20
-  offset: 0, 0
-  index: -1
+bounds:63,42,32,20
 C_L_Foot_02
-  rotate: false
-  xy: 2, 2
-  size: 35, 28
-  orig: 35, 28
-  offset: 0, 0
-  index: -1
+bounds:2,2,35,28
 C_L_Forearm_01
-  rotate: false
-  xy: 195, 140
-  size: 19, 21
-  orig: 19, 21
-  offset: 0, 0
-  index: -1
+bounds:195,140,19,21
 C_L_Hand_01
-  rotate: false
-  xy: 139, 97
-  size: 37, 38
-  orig: 37, 38
-  offset: 0, 0
-  index: -1
+bounds:139,97,37,38
 C_L_Leg_01
-  rotate: true
-  xy: 39, 2
-  size: 28, 33
-  orig: 28, 33
-  offset: 0, 0
-  index: -1
+bounds:39,2,28,33
+rotate:90
 C_R_Arm_01
-  rotate: false
-  xy: 154, 72
-  size: 24, 23
-  orig: 24, 23
-  offset: 0, 0
-  index: -1
+bounds:154,72,24,23
 C_R_Calf_01
-  rotate: true
-  xy: 178, 97
-  size: 38, 37
-  orig: 38, 37
-  offset: 0, 0
-  index: -1
+bounds:178,97,38,37
+rotate:90
 C_R_Foot_01
-  rotate: false
-  xy: 97, 42
-  size: 32, 20
-  orig: 32, 20
-  offset: 0, 0
-  index: -1
+bounds:97,42,32,20
 C_R_Foot_02
-  rotate: false
-  xy: 217, 133
-  size: 37, 29
-  orig: 37, 29
-  offset: 0, 0
-  index: -1
+bounds:217,133,37,29
 C_R_Forearm_01
-  rotate: true
-  xy: 207, 74
-  size: 19, 21
-  orig: 19, 21
-  offset: 0, 0
-  index: -1
+bounds:207,74,19,21
+rotate:90
 C_R_Hand_01
-  rotate: true
-  xy: 207, 164
-  size: 39, 42
-  orig: 39, 42
-  offset: 0, 0
-  index: -1
+bounds:207,164,39,42
+rotate:90
 C_R_Leg_01
-  rotate: true
-  xy: 64, 64
-  size: 30, 35
-  orig: 30, 35
-  offset: 0, 0
-  index: -1
+bounds:64,64,30,35
+rotate:90
 C_Robe_01
-  rotate: true
-  xy: 67, 136
-  size: 40, 51
-  orig: 40, 51
-  offset: 0, 0
-  index: -1
+bounds:67,136,40,51
+rotate:90
 C_Robe_02
-  rotate: false
-  xy: 2, 158
-  size: 63, 96
-  orig: 63, 96
-  offset: 0, 0
-  index: -1
+bounds:2,158,63,96
 C_Skirt_01
-  rotate: false
-  xy: 145, 137
-  size: 48, 24
-  orig: 48, 24
-  offset: 0, 0
-  index: -1
+bounds:145,137,48,24
 C_Tail_01
-  rotate: false
-  xy: 204, 205
-  size: 45, 49
-  orig: 45, 49
-  offset: 0, 0
-  index: -1
+bounds:204,205,45,49
 C_Weapon_01
-  rotate: true
-  xy: 2, 90
-  size: 66, 60
-  orig: 66, 60
-  offset: 0, 0
-  index: -1
+bounds:2,90,66,60
+rotate:90

@@ -1,139 +1,48 @@
-
 enemy_10134_pycspy.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 C_A
-  rotate: false
-  xy: 2, 42
-  size: 134, 134
-  orig: 134, 134
-  offset: 0, 0
-  index: -1
+bounds:2,42,134,134
 C_B
-  rotate: false
-  xy: 24, 167
-  size: 9, 9
-  orig: 9, 9
-  offset: 0, 0
-  index: -1
+bounds:24,167,9,9
 C_C
-  rotate: false
-  xy: 2, 46
-  size: 19, 13
-  orig: 19, 13
-  offset: 0, 0
-  index: -1
+bounds:2,46,19,13
 C_D
-  rotate: true
-  xy: 117, 120
-  size: 49, 47
-  orig: 49, 47
-  offset: 0, 0
-  index: -1
+bounds:117,120,49,47
+rotate:90
 C_E
-  rotate: false
-  xy: 169, 120
-  size: 21, 35
-  orig: 21, 35
-  offset: 0, 0
-  index: -1
+bounds:169,120,21,35
 C_F
-  rotate: true
-  xy: 139, 11
-  size: 22, 34
-  orig: 23, 34
-  offset: 0, 0
-  index: -1
+bounds:139,11,22,34
+offsets:0,0,23,34
+rotate:90
 C_G
-  rotate: false
-  xy: 67, 6
-  size: 21, 28
-  orig: 21, 28
-  offset: 0, 0
-  index: -1
+bounds:67,6,21,28
 C_H
-  rotate: false
-  xy: 138, 100
-  size: 36, 18
-  orig: 36, 18
-  offset: 0, 0
-  index: -1
+bounds:138,100,36,18
 C_I
-  rotate: false
-  xy: 158, 42
-  size: 19, 38
-  orig: 19, 38
-  offset: 0, 0
-  index: -1
+bounds:158,42,19,38
 C_J
-  rotate: true
-  xy: 176, 83
-  size: 23, 17
-  orig: 23, 17
-  offset: 0, 0
-  index: -1
+bounds:176,83,23,17
+rotate:90
 C_K
-  rotate: false
-  xy: 2, 129
-  size: 20, 47
-  orig: 20, 47
-  offset: 0, 0
-  index: -1
+bounds:2,129,20,47
 C_L
-  rotate: false
-  xy: 166, 155
-  size: 19, 21
-  orig: 19, 21
-  offset: 0, 0
-  index: -1
+bounds:166,155,19,21
 C_Line
-  rotate: true
-  xy: 2, 36
-  size: 5, 189
-  orig: 5, 189
-  offset: 0, 0
-  index: -1
+bounds:2,36,5,189
+rotate:90
 C_M
-  rotate: false
-  xy: 135, 42
-  size: 21, 36
-  orig: 21, 36
-  offset: 0, 0
-  index: -1
+bounds:135,42,21,36
 C_N
-  rotate: false
-  xy: 138, 84
-  size: 26, 14
-  orig: 26, 14
-  offset: 0, 0
-  index: -1
+bounds:138,84,26,14
 C_O
-  rotate: false
-  xy: 33, 14
-  size: 32, 21
-  orig: 32, 21
-  offset: 0, 0
-  index: -1
+bounds:33,14,32,21
 C_P
-  rotate: true
-  xy: 172, 5
-  size: 30, 20
-  orig: 30, 20
-  offset: 0, 0
-  index: -1
+bounds:172,5,30,20
+rotate:90
 C_Q
-  rotate: false
-  xy: 2, 5
-  size: 30, 30
-  orig: 30, 30
-  offset: 0, 0
-  index: -1
+bounds:2,5,30,30
 C_R
-  rotate: true
-  xy: 90, 3
-  size: 31, 48
-  orig: 31, 48
-  offset: 0, 0
-  index: -1
+bounds:90,3,31,48
+rotate:90

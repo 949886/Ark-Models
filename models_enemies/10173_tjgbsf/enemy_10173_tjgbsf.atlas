@@ -1,216 +1,75 @@
-
 enemy_10173_tjgbsf.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 F_Belt_w
-  rotate: false
-  xy: 439, 442
-  size: 58, 17
-  orig: 58, 17
-  offset: 0, 0
-  index: -1
+bounds:439,442,58,17
 F_Chest_w
-  rotate: true
-  xy: 134, 443
-  size: 60, 78
-  orig: 60, 78
-  offset: 0, 0
-  index: -1
+bounds:134,443,60,78
+rotate:90
 F_Hair_A_w
-  rotate: false
-  xy: 22, 418
-  size: 14, 13
-  orig: 14, 13
-  offset: 0, 0
-  index: -1
+bounds:22,418,14,13
 F_Hair_B_w
-  rotate: true
-  xy: 236, 414
-  size: 20, 25
-  orig: 20, 25
-  offset: 0, 0
-  index: -1
+bounds:236,414,20,25
+rotate:90
 F_Hair_C_w
-  rotate: true
-  xy: 292, 418
-  size: 20, 25
-  orig: 20, 25
-  offset: 0, 0
-  index: -1
+bounds:292,418,20,25
+rotate:90
 F_Hair_D_w
-  rotate: false
-  xy: 476, 413
-  size: 25, 26
-  orig: 25, 26
-  offset: 0, 0
-  index: -1
+bounds:476,413,25,26
 F_Hair_F_w
-  rotate: true
-  xy: 59, 411
-  size: 27, 31
-  orig: 27, 31
-  offset: 0, 0
-  index: -1
+bounds:59,411,27,31
+rotate:90
 F_HeadBeard_B_w
-  rotate: false
-  xy: 37, 424
-  size: 20, 8
-  orig: 20, 8
-  offset: 0, 0
-  index: -1
+bounds:37,424,20,8
 F_Head_w
-  rotate: false
-  xy: 2, 433
-  size: 64, 69
-  orig: 64, 69
-  offset: 0, 0
-  index: -1
+bounds:2,433,64,69
 F_L_Arm_w
-  rotate: false
-  xy: 424, 460
-  size: 33, 43
-  orig: 33, 43
-  offset: 0, 0
-  index: -1
+bounds:424,460,33,43
 F_L_Calf_w
-  rotate: false
-  xy: 459, 463
-  size: 36, 39
-  orig: 36, 39
-  offset: 0, 0
-  index: -1
+bounds:459,463,36,39
 F_L_Ear_w
-  rotate: true
-  xy: 303, 421
-  size: 21, 51
-  orig: 21, 51
-  offset: 0, 0
-  index: -1
+bounds:303,421,21,51
+rotate:90
 F_L_Finger_A_w
-  rotate: false
-  xy: 386, 412
-  size: 25, 21
-  orig: 25, 21
-  offset: 0, 0
-  index: -1
+bounds:386,412,25,21
 F_L_Finger_B_w
-  rotate: true
-  xy: 2, 418
-  size: 13, 18
-  orig: 13, 18
-  offset: 0, 0
-  index: -1
+bounds:2,418,13,18
+rotate:90
 F_L_Foot_B_w
-  rotate: false
-  xy: 132, 447
-  size: 17, 12
-  orig: 17, 12
-  offset: 0, 0
-  index: -1
+bounds:132,447,17,12
 F_R_Foot_B_w
-  rotate: false
-  xy: 132, 447
-  size: 17, 12
-  orig: 17, 12
-  offset: 0, 0
-  index: -1
+bounds:132,447,17,12
 F_L_Foot_w
-  rotate: false
-  xy: 263, 417
-  size: 27, 21
-  orig: 27, 21
-  offset: 0, 0
-  index: -1
+bounds:263,417,27,21
 F_R_Foot_w
-  rotate: false
-  xy: 263, 417
-  size: 27, 21
-  orig: 27, 21
-  offset: 0, 0
-  index: -1
+bounds:263,417,27,21
 F_L_Forearm_A_w
-  rotate: false
-  xy: 341, 444
-  size: 41, 59
-  orig: 41, 59
-  offset: 0, 0
-  index: -1
+bounds:341,444,41,59
 F_L_Forearm_B_w
-  rotate: true
-  xy: 439, 419
-  size: 21, 35
-  orig: 21, 35
-  offset: 0, 0
-  index: -1
+bounds:439,419,21,35
+rotate:90
 F_L_Palm_w
-  rotate: false
-  xy: 355, 417
-  size: 29, 26
-  orig: 29, 26
-  offset: 0, 0
-  index: -1
+bounds:355,417,29,26
 F_R_Arm_w
-  rotate: false
-  xy: 266, 439
-  size: 35, 63
-  orig: 35, 63
-  offset: 0, 0
-  index: -1
+bounds:266,439,35,63
 F_R_Calf_w
-  rotate: false
-  xy: 384, 462
-  size: 39, 41
-  orig: 39, 41
-  offset: 0, 0
-  index: -1
+bounds:384,462,39,41
 F_R_Ear_w
-  rotate: true
-  xy: 382, 433
-  size: 27, 55
-  orig: 27, 55
-  offset: 0, 0
-  index: -1
+bounds:382,433,27,55
+rotate:90
 F_Skirt_A_w
-  rotate: false
-  xy: 213, 434
-  size: 51, 69
-  orig: 51, 71
-  offset: 0, 0
-  index: -1
+bounds:213,434,51,69
+offsets:0,0,51,71
 F_Skirt_B_w
-  rotate: 270
-  xy: 100, 425
-  size: 20, 65
-  orig: 20, 65
-  offset: 0, 0
-  index: -1
+bounds:100,425,20,65
+rotate:270
 F_Skirt_C_w
-  rotate: false
-  xy: 67, 438
-  size: 65, 65
-  orig: 65, 65
-  offset: 0, 0
-  index: -1
+bounds:67,438,65,65
 F_Tail_w
-  rotate: true
-  xy: 201, 412
-  size: 22, 23
-  orig: 22, 23
-  offset: 0, 0
-  index: -1
+bounds:201,412,22,23
+rotate:90
 F_Weapon_A_w
-  rotate: false
-  xy: 303, 444
-  size: 37, 59
-  orig: 37, 59
-  offset: 0, 0
-  index: -1
+bounds:303,444,37,59
 F_Weapon_B_w
-  rotate: 270
-  xy: 166, 413
-  size: 32, 33
-  orig: 32, 33
-  offset: 0, 0
-  index: -1
+bounds:166,413,32,33
+rotate:270

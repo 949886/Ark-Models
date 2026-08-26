@@ -1,195 +1,77 @@
-
 enemy_4030_mukfug.png
-size: 228,228
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:228,228
+filter:Linear,Linear
 C_Angry_Mark
-  rotate: false
-  xy: 114, 63
-  size: 39, 39
-  orig: 39, 39
-  offset: 0, 0
-  index: -1
+bounds:114,63,39,39
 C_Body_01
-  rotate: false
-  xy: 114, 130
-  size: 62, 91
-  orig: 67, 91
-  offset: 0, 0
-  index: -1
+bounds:114,130,62,91
+offsets:0,0,67,91
 C_Eye_01
-  rotate: false
-  xy: 30, 8
-  size: 27, 10
-  orig: 27, 12
-  offset: 0, 1
-  index: -1
+bounds:30,8,27,10
+offsets:0,1,27,12
 C_Eye_02
-  rotate: true
-  xy: 108, 10
-  size: 26, 13
-  orig: 30, 13
-  offset: 2, 0
-  index: -1
+bounds:108,10,26,13
+offsets:2,0,30,13
+rotate:90
 C_Eye_03
-  rotate: false
-  xy: 2, 6
-  size: 26, 12
-  orig: 27, 12
-  offset: 0, 0
-  index: -1
+bounds:2,6,26,12
+offsets:0,0,27,12
 C_Eye_04
-  rotate: false
-  xy: 86, 71
-  size: 25, 10
-  orig: 27, 12
-  offset: 1, 1
-  index: -1
+bounds:86,71,25,10
+offsets:1,1,27,12
 C_Hat_01
-  rotate: false
-  xy: 166, 70
-  size: 60, 33
-  orig: 60, 33
-  offset: 0, 0
-  index: -1
+bounds:166,70,60,33
 C_Head_01
-  rotate: true
-  xy: 177, 157
-  size: 63, 48
-  orig: 63, 49
-  offset: 0, 1
-  index: -1
+bounds:177,157,63,48
+offsets:0,1,63,49
+rotate:90
 C_L_Arm_01
-  rotate: false
-  xy: 193, 18
-  size: 24, 23
-  orig: 24, 23
-  offset: 0, 0
-  index: -1
+bounds:193,18,24,23
 C_L_Ear_01
-  rotate: 270
-  xy: 2, 21
-  size: 23, 31
-  orig: 23, 31
-  offset: 0, 0
-  index: -1
+bounds:2,21,23,31
+rotate:270
 C_L_Foot_01
-  rotate: 180
-  xy: 44, 20
-  size: 40, 25
-  orig: 40, 25
-  offset: 0, 0
-  index: -1
+bounds:44,20,40,25
+rotate:180
 C_L_Forearm_01
-  rotate: false
-  xy: 116, 41
-  size: 28, 20
-  orig: 28, 20
-  offset: 0, 0
-  index: -1
+bounds:116,41,28,20
 C_L_Hand_01
-  rotate: 270
-  xy: 62, 3
-  size: 19, 22
-  orig: 19, 22
-  offset: 0, 0
-  index: -1
+bounds:62,3,19,22
+rotate:270
 C_L_Leg_01
-  rotate: false
-  xy: 46, 43
-  size: 39, 40
-  orig: 39, 41
-  offset: 0, 0
-  index: -1
+bounds:46,43,39,40
+offsets:0,0,39,41
 C_L_Weapon_01
-  rotate: false
-  xy: 2, 83
-  size: 110, 137
-  orig: 113, 137
-  offset: 0, 0
-  index: -1
+bounds:2,83,110,137
+offsets:0,0,113,137
 C_Mouth_01
-  rotate: false
-  xy: 167, 216
-  size: 16, 4
-  orig: 16, 6
-  offset: 0, 1
-  index: -1
+bounds:167,216,16,4
+offsets:0,1,16,6
 C_Mouth_02
-  rotate: false
-  xy: 196, 4
-  size: 14, 12
-  orig: 14, 12
-  offset: 0, 0
-  index: -1
+bounds:196,4,14,12
 C_R_Arm_01
-  rotate: false
-  xy: 193, 43
-  size: 27, 25
-  orig: 27, 25
-  offset: 0, 0
-  index: -1
+bounds:193,43,27,25
 C_R_Arm_02
-  rotate: false
-  xy: 86, 38
-  size: 29, 23
-  orig: 29, 23
-  offset: 0, 0
-  index: -1
+bounds:86,38,29,23
 C_R_Ear_01
-  rotate: true
-  xy: 152, 16
-  size: 20, 27
-  orig: 20, 27
-  offset: 0, 0
-  index: -1
+bounds:152,16,20,27
+rotate:90
 C_R_Foot_01
-  rotate: 180
-  xy: 185, 107
-  size: 40, 25
-  orig: 40, 25
-  offset: 0, 0
-  index: -1
+bounds:185,107,40,25
+rotate:180
 C_R_Forearm_01
-  rotate: 180
-  xy: 125, 13
-  size: 29, 27
-  orig: 29, 27
-  offset: 0, 0
-  index: -1
+bounds:125,13,29,27
+rotate:180
 C_R_Forearm_02
-  rotate: false
-  xy: 155, 37
-  size: 36, 31
-  orig: 36, 31
-  offset: 0, 0
-  index: -1
+bounds:155,37,36,31
 C_R_Hand_01
-  rotate: true
-  xy: 175, 4
-  size: 17, 20
-  orig: 17, 20
-  offset: 0, 0
-  index: -1
+bounds:175,4,17,20
+rotate:90
 C_R_Hand_02
-  rotate: false
-  xy: 85, 17
-  size: 21, 19
-  orig: 21, 19
-  offset: 0, 0
-  index: -1
+bounds:85,17,21,19
 C_R_Leg_01
-  rotate: true
-  xy: 2, 41
-  size: 41, 46
-  orig: 41, 46
-  offset: 0, 0
-  index: -1
+bounds:2,41,41,46
+rotate:90
 C_Taill_01
-  rotate: 180
-  xy: 115, 104
-  size: 97, 52
-  orig: 97, 52
-  offset: 0, 0
-  index: -1
+bounds:115,104,97,52
+rotate:180

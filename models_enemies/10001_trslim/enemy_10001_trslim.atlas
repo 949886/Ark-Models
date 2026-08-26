@@ -1,62 +1,24 @@
-
 enemy_10001_trslim.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 C_1
-  rotate: false
-  xy: 107, 11
-  size: 35, 39
-  orig: 35, 39
-  offset: 0, 0
-  index: -1
+bounds:107,11,35,39
 C_2
-  rotate: 270
-  xy: 25, 10
-  size: 31, 39
-  orig: 31, 39
-  offset: 0, 0
-  index: -1
+bounds:25,10,31,39
+rotate:270
 C_3
-  rotate: 270
-  xy: 151, 50
-  size: 34, 36
-  orig: 34, 36
-  offset: 0, 0
-  index: -1
+bounds:151,50,34,36
+rotate:270
 C_5
-  rotate: 270
-  xy: 50, 3
-  size: 28, 37
-  orig: 28, 37
-  offset: 0, 0
-  index: -1
+bounds:50,3,28,37
+rotate:270
 C_6
-  rotate: true
-  xy: 139, 65
-  size: 33, 18
-  orig: 33, 18
-  offset: 0, 0
-  index: -1
+bounds:139,65,33,18
+rotate:90
 C_7
-  rotate: true
-  xy: 144, 18
-  size: 31, 18
-  orig: 31, 18
-  offset: 0, 0
-  index: -1
+bounds:144,18,31,18
+rotate:90
 C_8
-  rotate: false
-  xy: 2, 43
-  size: 22, 17
-  orig: 22, 17
-  offset: 0, 0
-  index: -1
+bounds:2,43,22,17
 C_9
-  rotate: false
-  xy: 2, 7
-  size: 147, 91
-  orig: 147, 91
-  offset: 0, 0
-  index: -1
+bounds:2,7,147,91

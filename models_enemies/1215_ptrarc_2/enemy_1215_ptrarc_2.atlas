@@ -1,286 +1,100 @@
-
 enemy_1215_ptrarc_2.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 B_Clothes
-  rotate: false
-  xy: 70, 389
-  size: 73, 69
-  orig: 73, 69
-  offset: 0, 0
-  index: -1
+bounds:70,389,73,69
 Bundle_1X
-  rotate: true
-  xy: 2, 218
-  size: 74, 64
-  orig: 74, 64
-  offset: 0, 0
-  index: -1
+bounds:2,218,74,64
+rotate:90
 Bundle_2
-  rotate: false
-  xy: 69, 290
-  size: 39, 33
-  orig: 39, 33
-  offset: 0, 0
-  index: -1
+bounds:69,290,39,33
 Bundle_2X
-  rotate: false
-  xy: 69, 325
-  size: 34, 39
-  orig: 34, 39
-  offset: 0, 0
-  index: -1
+bounds:69,325,34,39
 Bundle_3
-  rotate: false
-  xy: 145, 389
-  size: 36, 69
-  orig: 36, 69
-  offset: 0, 0
-  index: -1
+bounds:145,389,36,69
 Bundle_3X
-  rotate: false
-  xy: 205, 416
-  size: 41, 20
-  orig: 41, 20
-  offset: 0, 0
-  index: -1
+bounds:205,416,41,20
 Bundle_4
-  rotate: false
-  xy: 2, 372
-  size: 66, 86
-  orig: 66, 86
-  offset: 0, 0
-  index: -1
+bounds:2,372,66,86
 Chest
-  rotate: false
-  xy: 374, 469
-  size: 51, 41
-  orig: 51, 41
-  offset: 0, 0
-  index: -1
+bounds:374,469,51,41
 Eyeshade
-  rotate: true
-  xy: 2, 21
-  size: 63, 35
-  orig: 63, 35
-  offset: 0, 0
-  index: -1
+bounds:2,21,63,35
+rotate:90
 Gun
-  rotate: false
-  xy: 2, 460
-  size: 189, 50
-  orig: 189, 50
-  offset: 0, 0
-  index: -1
+bounds:2,460,189,50
 Head
-  rotate: true
-  xy: 2, 294
-  size: 76, 65
-  orig: 76, 65
-  offset: 0, 0
-  index: -1
+bounds:2,294,76,65
+rotate:90
 Hip
-  rotate: false
-  xy: 121, 364
-  size: 48, 23
-  orig: 48, 23
-  offset: 0, 0
-  index: -1
+bounds:121,364,48,23
 L_Arm
-  rotate: true
-  xy: 183, 391
-  size: 23, 35
-  orig: 23, 35
-  offset: 0, 0
-  index: -1
+bounds:183,391,23,35
+rotate:90
 L_Calf
-  rotate: false
-  xy: 2, 86
-  size: 53, 66
-  orig: 53, 66
-  offset: 0, 0
-  index: -1
+bounds:2,86,53,66
 L_Clothes_1
-  rotate: true
-  xy: 68, 225
-  size: 26, 35
-  orig: 26, 35
-  offset: 0, 0
-  index: -1
+bounds:68,225,26,35
+rotate:90
 L_Clothes_2
-  rotate: false
-  xy: 107, 272
-  size: 20, 15
-  orig: 20, 15
-  offset: 0, 0
-  index: -1
+bounds:107,272,20,15
 L_Finger
-  rotate: false
-  xy: 220, 389
-  size: 27, 25
-  orig: 27, 25
-  offset: 0, 0
-  index: -1
+bounds:220,389,27,25
 L_Foot
-  rotate: true
-  xy: 183, 416
-  size: 42, 20
-  orig: 42, 20
-  offset: 0, 0
-  index: -1
+bounds:183,416,42,20
+rotate:90
 L_Forearm
-  rotate: true
-  xy: 171, 332
-  size: 24, 27
-  orig: 24, 27
-  offset: 0, 0
-  index: -1
+bounds:171,332,24,27
+rotate:90
 L_Hand
-  rotate: true
-  xy: 110, 304
-  size: 29, 26
-  orig: 29, 26
-  offset: 0, 0
-  index: -1
+bounds:110,304,29,26
+rotate:90
 L_Hand_XX
-  rotate: true
-  xy: 198, 363
-  size: 26, 19
-  orig: 26, 19
-  offset: 0, 0
-  index: -1
+bounds:198,363,26,19
+rotate:90
 L_Hand_XXX
-  rotate: false
-  xy: 167, 306
-  size: 26, 24
-  orig: 26, 24
-  offset: 0, 0
-  index: -1
+bounds:167,306,26,24
 L_Leg
-  rotate: false
-  xy: 2, 154
-  size: 60, 62
-  orig: 60, 62
-  offset: 0, 0
-  index: -1
+bounds:2,154,60,62
 Link
-  rotate: true
-  xy: 39, 26
-  size: 58, 18
-  orig: 58, 18
-  offset: 0, 0
-  index: -1
+bounds:39,26,58,18
+rotate:90
 R_Arm
-  rotate: true
-  xy: 137, 338
-  size: 24, 32
-  orig: 24, 32
-  offset: 0, 0
-  index: -1
+bounds:137,338,24,32
+rotate:90
 R_Badge
-  rotate: true
-  xy: 2, 2
-  size: 17, 25
-  orig: 17, 25
-  offset: 0, 0
-  index: -1
+bounds:2,2,17,25
+rotate:90
 R_Calf
-  rotate: true
-  xy: 193, 464
-  size: 46, 65
-  orig: 46, 65
-  offset: 0, 0
-  index: -1
+bounds:193,464,46,65
+rotate:90
 R_Clothes_1
-  rotate: false
-  xy: 316, 472
-  size: 56, 38
-  orig: 56, 38
-  offset: 0, 0
-  index: -1
+bounds:316,472,56,38
 R_Foot
-  rotate: false
-  xy: 205, 438
-  size: 42, 24
-  orig: 42, 24
-  offset: 0, 0
-  index: -1
+bounds:205,438,42,24
 R_Forearm
-  rotate: false
-  xy: 171, 358
-  size: 25, 29
-  orig: 25, 29
-  offset: 0, 0
-  index: -1
+bounds:171,358,25,29
 R_Hand
-  rotate: false
-  xy: 219, 361
-  size: 26, 26
-  orig: 26, 26
-  offset: 0, 0
-  index: -1
+bounds:219,361,26,26
 R_Hand_XXX
-  rotate: false
-  xy: 105, 335
-  size: 30, 27
-  orig: 30, 27
-  offset: 0, 0
-  index: -1
+bounds:105,335,30,27
 R_Leg
-  rotate: false
-  xy: 479, 473
-  size: 30, 37
-  orig: 30, 37
-  offset: 0, 0
-  index: -1
+bounds:479,473,30,37
 Tape_1
-  rotate: true
-  xy: 70, 366
-  size: 21, 49
-  orig: 21, 49
-  offset: 0, 0
-  index: -1
+bounds:70,366,21,49
+rotate:90
 Tape_2
-  rotate: true
-  xy: 249, 451
-  size: 11, 9
-  orig: 11, 9
-  offset: 0, 0
-  index: -1
+bounds:249,451,11,9
+rotate:90
 Tape_3
-  rotate: false
-  xy: 138, 307
-  size: 27, 29
-  orig: 27, 29
-  offset: 0, 0
-  index: -1
+bounds:138,307,27,29
 Tape_4
-  rotate: true
-  xy: 110, 289
-  size: 13, 27
-  orig: 13, 27
-  offset: 0, 0
-  index: -1
+bounds:110,289,13,27
+rotate:90
 Tube
-  rotate: false
-  xy: 68, 253
-  size: 37, 35
-  orig: 37, 35
-  offset: 0, 0
-  index: -1
+bounds:68,253,37,35
 Waist
-  rotate: false
-  xy: 260, 466
-  size: 54, 44
-  orig: 54, 44
-  offset: 0, 0
-  index: -1
+bounds:260,466,54,44
 Wing_1
-  rotate: true
-  xy: 427, 467
-  size: 43, 50
-  orig: 43, 50
-  offset: 0, 0
-  index: -1
+bounds:427,467,43,50
+rotate:90

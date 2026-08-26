@@ -1,146 +1,48 @@
-
 enemy_1291_dusrch.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 C_Body_01
-  rotate: true
-  xy: 472, 427
-  size: 77, 24
-  orig: 77, 24
-  offset: 0, 0
-  index: -1
+bounds:472,427,77,24
+rotate:90
 C_Body_02
-  rotate: false
-  xy: 112, 317
-  size: 112, 24
-  orig: 112, 24
-  offset: 0, 0
-  index: -1
+bounds:112,317,112,24
 C_Body_03
-  rotate: false
-  xy: 336, 310
-  size: 112, 24
-  orig: 112, 24
-  offset: 0, 0
-  index: -1
+bounds:336,310,112,24
 C_Body_04
-  rotate: false
-  xy: 2, 430
-  size: 248, 75
-  orig: 248, 75
-  offset: 0, 0
-  index: -1
+bounds:2,430,248,75
 C_Body_05
-  rotate: false
-  xy: 414, 372
-  size: 87, 34
-  orig: 87, 34
-  offset: 0, 0
-  index: -1
+bounds:414,372,87,34
 C_Body_06
-  rotate: false
-  xy: 112, 343
-  size: 116, 85
-  orig: 116, 85
-  offset: 0, 0
-  index: -1
+bounds:112,343,116,85
 C_Body_07
-  rotate: true
-  xy: 230, 323
-  size: 27, 104
-  orig: 27, 104
-  offset: 0, 0
-  index: -1
+bounds:230,323,27,104
+rotate:90
 C_Body_08
-  rotate: false
-  xy: 414, 336
-  size: 82, 34
-  orig: 82, 34
-  offset: 0, 0
-  index: -1
+bounds:414,336,82,34
 C_Tyre_01
-  rotate: false
-  xy: 358, 346
-  size: 54, 60
-  orig: 54, 60
-  offset: 0, 0
-  index: -1
+bounds:358,346,54,60
 C_Tyre_02
-  rotate: true
-  xy: 251, 407
-  size: 98, 109
-  orig: 98, 109
-  offset: 0, 0
-  index: -1
+bounds:251,407,98,109
+rotate:90
 C_Tyre_03
-  rotate: false
-  xy: 26, 319
-  size: 26, 12
-  orig: 26, 12
-  offset: 0, 0
-  index: -1
+bounds:26,319,26,12
 C_Tyre_04
-  rotate: false
-  xy: 475, 321
-  size: 24, 14
-  orig: 24, 14
-  offset: 0, 0
-  index: -1
+bounds:475,321,24,14
 C_Tyre_05
-  rotate: false
-  xy: 472, 409
-  size: 23, 17
-  orig: 23, 17
-  offset: 0, 0
-  index: -1
+bounds:472,409,23,17
 C_Tyre_06
-  rotate: false
-  xy: 450, 320
-  size: 23, 14
-  orig: 23, 14
-  offset: 0, 0
-  index: -1
+bounds:450,320,23,14
 C_Tyre_07
-  rotate: false
-  xy: 2, 316
-  size: 23, 14
-  orig: 23, 14
-  offset: 0, 0
-  index: -1
+bounds:2,316,23,14
 C_Tyre_08
-  rotate: false
-  xy: 230, 417
-  size: 17, 11
-  orig: 17, 11
-  offset: 0, 0
-  index: -1
+bounds:230,417,17,11
 C_Tyre_09
-  rotate: false
-  xy: 498, 496
-  size: 6, 9
-  orig: 6, 9
-  offset: 0, 0
-  index: -1
+bounds:498,496,6,9
 C_Tyre_10
-  rotate: true
-  xy: 2, 332
-  size: 96, 109
-  orig: 96, 109
-  offset: 0, 0
-  index: -1
+bounds:2,332,96,109
+rotate:90
 C_Tyre_11
-  rotate: true
-  xy: 362, 407
-  size: 98, 109
-  orig: 98, 109
-  offset: 0, 0
-  index: -1
+bounds:362,407,98,109
+rotate:90
 C_Weapon
-  rotate: false
-  xy: 230, 352
-  size: 126, 54
-  orig: 126, 54
-  offset: 0, 0
-  index: -1
+bounds:230,352,126,54

@@ -1,342 +1,123 @@
-
 enemy_1264_durgrd.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 C_Antenna_01
-  rotate: true
-  xy: 2, 501
-  size: 9, 90
-  orig: 9, 90
-  offset: 0, 0
-  index: -1
+bounds:2,501,9,90
+rotate:90
 C_Car_01
-  rotate: false
-  xy: 113, 497
-  size: 104, 13
-  orig: 106, 14
-  offset: 1, 0
-  index: -1
+bounds:113,497,104,13
+offsets:1,0,106,14
 C_Car_02
-  rotate: false
-  xy: 172, 73
-  size: 279, 100
-  orig: 279, 100
-  offset: 0, 0
-  index: -1
+bounds:172,73,279,100
 C_Car_03
-  rotate: false
-  xy: 374, 454
-  size: 79, 36
-  orig: 79, 36
-  offset: 0, 0
-  index: -1
+bounds:374,454,79,36
 C_Car_04
-  rotate: false
-  xy: 2, 439
-  size: 79, 36
-  orig: 79, 36
-  offset: 0, 0
-  index: -1
+bounds:2,439,79,36
 C_Car_05
-  rotate: false
-  xy: 2, 310
-  size: 93, 75
-  orig: 93, 75
-  offset: 0, 0
-  index: -1
+bounds:2,310,93,75
 C_Car_06
-  rotate: false
-  xy: 193, 266
-  size: 142, 73
-  orig: 142, 73
-  offset: 0, 0
-  index: -1
+bounds:193,266,142,73
 C_Caterpillar_01
-  rotate: false
-  xy: 337, 175
-  size: 171, 95
-  orig: 171, 95
-  offset: 0, 0
-  index: -1
+bounds:337,175,171,95
 C_Caterpillar_02
-  rotate: true
-  xy: 246, 465
-  size: 29, 30
-  orig: 29, 30
-  offset: 0, 0
-  index: -1
+bounds:246,465,29,30
+rotate:90
 C_Caterpillar_03
-  rotate: false
-  xy: 83, 435
-  size: 43, 39
-  orig: 43, 39
-  offset: 0, 0
-  index: -1
+bounds:83,435,43,39
 C_Caterpillar_04
-  rotate: false
-  xy: 332, 406
-  size: 52, 46
-  orig: 52, 47
-  offset: 0, 1
-  index: -1
+bounds:332,406,52,46
+offsets:0,1,52,47
 C_Caterpillar_05
-  rotate: false
-  xy: 386, 406
-  size: 52, 46
-  orig: 52, 47
-  offset: 0, 1
-  index: -1
+bounds:386,406,52,46
+offsets:0,1,52,47
 C_Caterpillar_06
-  rotate: false
-  xy: 386, 406
-  size: 52, 46
-  orig: 52, 47
-  offset: 0, 1
-  index: -1
+bounds:386,406,52,46
+offsets:0,1,52,47
 C_Caterpillar_07
-  rotate: false
-  xy: 455, 454
-  size: 40, 36
-  orig: 40, 36
-  offset: 0, 0
-  index: -1
+bounds:455,454,40,36
 C_Caterpillar_D_09
-  rotate: false
-  xy: 455, 454
-  size: 40, 36
-  orig: 40, 36
-  offset: 0, 0
-  index: -1
+bounds:455,454,40,36
 C_Caterpillar_A_01
-  rotate: false
-  xy: 261, 496
-  size: 29, 14
-  orig: 29, 15
-  offset: 0, 1
-  index: -1
+bounds:261,496,29,14
+offsets:0,1,29,15
 C_Caterpillar_A_02
-  rotate: false
-  xy: 39, 480
-  size: 35, 19
-  orig: 35, 19
-  offset: 0, 0
-  index: -1
+bounds:39,480,35,19
 C_Caterpillar_A_03
-  rotate: false
-  xy: 344, 492
-  size: 35, 18
-  orig: 35, 18
-  offset: 0, 0
-  index: -1
+bounds:344,492,35,18
 C_Caterpillar_A_04
-  rotate: false
-  xy: 381, 492
-  size: 35, 18
-  orig: 35, 18
-  offset: 0, 0
-  index: -1
+bounds:381,492,35,18
 C_Caterpillar_A_05
-  rotate: false
-  xy: 418, 492
-  size: 35, 18
-  orig: 35, 18
-  offset: 0, 0
-  index: -1
+bounds:418,492,35,18
 C_Caterpillar_B_01
-  rotate: false
-  xy: 323, 495
-  size: 19, 15
-  orig: 19, 15
-  offset: 0, 0
-  index: -1
+bounds:323,495,19,15
 C_Caterpillar_B_02
-  rotate: false
-  xy: 323, 495
-  size: 19, 15
-  orig: 19, 15
-  offset: 0, 0
-  index: -1
+bounds:323,495,19,15
 C_Caterpillar_B_03
-  rotate: false
-  xy: 323, 495
-  size: 19, 15
-  orig: 19, 15
-  offset: 0, 0
-  index: -1
+bounds:323,495,19,15
 C_Caterpillar_B_04
-  rotate: false
-  xy: 323, 495
-  size: 19, 15
-  orig: 19, 15
-  offset: 0, 0
-  index: -1
+bounds:323,495,19,15
 C_Caterpillar_C_0
-  rotate: true
-  xy: 219, 497
-  size: 13, 19
-  orig: 13, 19
-  offset: 0, 0
-  index: -1
+bounds:219,497,13,19
+rotate:90
 C_Caterpillar_C_01
-  rotate: true
-  xy: 94, 498
-  size: 12, 17
-  orig: 12, 18
-  offset: 0, 1
-  index: -1
+bounds:94,498,12,17
+offsets:0,1,12,18
+rotate:90
 C_Caterpillar_C_03
-  rotate: true
-  xy: 240, 497
-  size: 13, 19
-  orig: 13, 19
-  offset: 0, 0
-  index: -1
+bounds:240,497,13,19
+rotate:90
 C_Caterpillar_C_04
-  rotate: true
-  xy: 136, 363
-  size: 61, 90
-  orig: 61, 90
-  offset: 0, 0
-  index: -1
+bounds:136,363,61,90
+rotate:90
 C_Caterpillar_D_01
-  rotate: false
-  xy: 292, 496
-  size: 29, 14
-  orig: 29, 15
-  offset: 0, 1
-  index: -1
+bounds:292,496,29,14
+offsets:0,1,29,15
 C_Caterpillar_D_010
-  rotate: false
-  xy: 440, 362
-  size: 70, 90
-  orig: 70, 90
-  offset: 0, 0
-  index: -1
+bounds:440,362,70,90
 C_Caterpillar_D_02
-  rotate: false
-  xy: 76, 477
-  size: 35, 19
-  orig: 35, 19
-  offset: 0, 0
-  index: -1
+bounds:76,477,35,19
 C_Caterpillar_D_03
-  rotate: false
-  xy: 455, 492
-  size: 35, 18
-  orig: 35, 18
-  offset: 0, 0
-  index: -1
+bounds:455,492,35,18
 C_Caterpillar_D_04
-  rotate: false
-  xy: 455, 492
-  size: 35, 18
-  orig: 35, 18
-  offset: 0, 0
-  index: -1
+bounds:455,492,35,18
 C_Caterpillar_D_05
-  rotate: false
-  xy: 2, 481
-  size: 35, 18
-  orig: 35, 18
-  offset: 0, 0
-  index: -1
+bounds:2,481,35,18
 C_Caterpillar_D_06
-  rotate: false
-  xy: 2, 168
-  size: 168, 98
-  orig: 171, 98
-  offset: 3, 0
-  index: -1
+bounds:2,168,168,98
+offsets:3,0,171,98
 C_Caterpillar_D_07
-  rotate: false
-  xy: 128, 435
-  size: 43, 39
-  orig: 43, 39
-  offset: 0, 0
-  index: -1
+bounds:128,435,43,39
 C_Caterpillar_D_08
-  rotate: false
-  xy: 2, 387
-  size: 132, 46
-  orig: 132, 47
-  offset: 0, 1
-  index: -1
+bounds:2,387,132,46
+offsets:0,1,132,47
 C_Lighting_01
-  rotate: true
-  xy: 184, 471
-  size: 24, 31
-  orig: 24, 31
-  offset: 0, 0
-  index: -1
+bounds:184,471,24,31
+rotate:90
 C_Lighting_02
-  rotate: true
-  xy: 217, 470
-  size: 25, 27
-  orig: 25, 27
-  offset: 0, 0
-  index: -1
+bounds:217,470,25,27
+rotate:90
 C_Pipe_01
-  rotate: true
-  xy: 97, 268
-  size: 93, 94
-  orig: 93, 94
-  offset: 0, 0
-  index: -1
+bounds:97,268,93,94
+rotate:90
 C_Pipe_02
-  rotate: false
-  xy: 173, 426
-  size: 63, 42
-  orig: 63, 42
-  offset: 0, 0
-  index: -1
+bounds:173,426,63,42
 C_Pipe_03
-  rotate: true
-  xy: 278, 465
-  size: 29, 35
-  orig: 29, 36
-  offset: 0, 1
-  index: -1
+bounds:278,465,29,35
+offsets:0,1,29,36
+rotate:90
 C_Tank_06
-  rotate: false
-  xy: 228, 341
-  size: 141, 63
-  orig: 141, 64
-  offset: 0, 1
-  index: -1
+bounds:228,341,141,63
+offsets:0,1,141,64
 C_Weapon_01
-  rotate: true
-  xy: 315, 457
-  size: 33, 57
-  orig: 33, 57
-  offset: 0, 0
-  index: -1
+bounds:315,457,33,57
+rotate:90
 C_Weapon_02
-  rotate: true
-  xy: 238, 421
-  size: 42, 45
-  orig: 42, 45
-  offset: 0, 0
-  index: -1
+bounds:238,421,42,45
+rotate:90
 C_Weapon_03
-  rotate: false
-  xy: 113, 476
-  size: 69, 19
-  orig: 69, 19
-  offset: 0, 0
-  index: -1
+bounds:113,476,69,19
 C_Weapon_04
-  rotate: false
-  xy: 371, 272
-  size: 139, 88
-  orig: 139, 88
-  offset: 0, 0
-  index: -1
+bounds:371,272,139,88
 C_Weapon_05
-  rotate: true
-  xy: 285, 413
-  size: 42, 45
-  orig: 42, 45
-  offset: 0, 0
-  index: -1
+bounds:285,413,42,45
+rotate:90

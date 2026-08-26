@@ -1,118 +1,37 @@
-
 enemy_1011_wizard_2.png
-size: 256,256
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:256,256
+filter:Linear,Linear
 Collar
-  rotate: false
-  xy: 87, 35
-  size: 61, 30
-  orig: 61, 30
-  offset: 0, 0
-  index: -1
+bounds:87,35,61,30
 Head
-  rotate: false
-  xy: 87, 67
-  size: 60, 60
-  orig: 60, 60
-  offset: 0, 0
-  index: -1
+bounds:87,67,60,60
 Hood
-  rotate: false
-  xy: 2, 147
-  size: 83, 86
-  orig: 83, 86
-  offset: 0, 0
-  index: -1
+bounds:2,147,83,86
 Hood_A
-  rotate: false
-  xy: 87, 181
-  size: 72, 52
-  orig: 72, 52
-  offset: 0, 0
-  index: -1
+bounds:87,181,72,52
 L_Arm
-  rotate: false
-  xy: 63, 40
-  size: 22, 41
-  orig: 22, 41
-  offset: 0, 0
-  index: -1
+bounds:63,40,22,41
 L_Foot
-  rotate: false
-  xy: 149, 69
-  size: 33, 28
-  orig: 33, 28
-  offset: 0, 0
-  index: -1
+bounds:149,69,33,28
 L_Hand
-  rotate: false
-  xy: 150, 39
-  size: 36, 28
-  orig: 36, 28
-  offset: 0, 0
-  index: -1
+bounds:150,39,36,28
 L_Leg
-  rotate: false
-  xy: 2, 10
-  size: 59, 65
-  orig: 59, 65
-  offset: 0, 0
-  index: -1
+bounds:2,10,59,65
 L_Skirt
-  rotate: true
-  xy: 87, 129
-  size: 50, 61
-  orig: 50, 61
-  offset: 0, 0
-  index: -1
+bounds:87,129,50,61
+rotate:90
 R_Arm
-  rotate: false
-  xy: 61, 83
-  size: 24, 62
-  orig: 24, 62
-  offset: 0, 0
-  index: -1
+bounds:61,83,24,62
 R_Foot
-  rotate: false
-  xy: 149, 99
-  size: 32, 28
-  orig: 32, 28
-  offset: 0, 0
-  index: -1
+bounds:149,99,32,28
 R_Hand
-  rotate: false
-  xy: 183, 108
-  size: 40, 32
-  orig: 40, 32
-  offset: 0, 0
-  index: -1
+bounds:183,108,40,32
 R_Leg
-  rotate: true
-  xy: 161, 191
-  size: 42, 72
-  orig: 42, 72
-  offset: 0, 0
-  index: -1
+bounds:161,191,42,72
+rotate:90
 R_Skirt
-  rotate: false
-  xy: 2, 77
-  size: 57, 68
-  orig: 57, 68
-  offset: 0, 0
-  index: -1
+bounds:2,77,57,68
 Skirt
-  rotate: false
-  xy: 150, 130
-  size: 31, 49
-  orig: 31, 49
-  offset: 0, 0
-  index: -1
+bounds:150,130,31,49
 Waist
-  rotate: false
-  xy: 183, 142
-  size: 47, 47
-  orig: 47, 47
-  offset: 0, 0
-  index: -1
+bounds:183,142,47,47

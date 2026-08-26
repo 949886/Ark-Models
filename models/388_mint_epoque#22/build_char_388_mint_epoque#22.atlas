@@ -1,874 +1,365 @@
-
 build_char_388_mint_epoque#22.png
-size: 700,700
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:700,700
+filter:Linear,Linear
 C_Book_A
-  rotate: false
-  xy: 286, 242
-  size: 19, 92
-  orig: 21, 94
-  offset: 1, 1
-  index: -1
+bounds:286,242,19,92
+offsets:1,1,21,94
 C_Book_B
-  rotate: true
-  xy: 512, 476
-  size: 69, 93
-  orig: 71, 95
-  offset: 1, 1
-  index: -1
+bounds:512,476,69,93
+offsets:1,1,71,95
+rotate:90
 C_Light_A
-  rotate: true
-  xy: 312, 597
-  size: 100, 104
-  orig: 100, 104
-  offset: 0, 0
-  index: -1
+bounds:312,597,100,104
+rotate:90
 F_Ahoge_A
-  rotate: true
-  xy: 455, 203
-  size: 38, 27
-  orig: 38, 27
-  offset: 0, 0
-  index: -1
+bounds:455,203,38,27
+rotate:90
 F_Arm_L
-  rotate: false
-  xy: 496, 64
-  size: 41, 55
-  orig: 43, 57
-  offset: 1, 1
-  index: -1
+bounds:496,64,41,55
+offsets:1,1,43,57
 F_Arm_R
-  rotate: true
-  xy: 312, 549
-  size: 46, 47
-  orig: 48, 49
-  offset: 1, 1
-  index: -1
+bounds:312,549,46,47
+offsets:1,1,48,49
+rotate:90
 F_Belt_A
-  rotate: false
-  xy: 88, 80
-  size: 20, 103
-  orig: 20, 105
-  offset: 0, 0
-  index: -1
+bounds:88,80,20,103
+offsets:0,0,20,105
 F_Belt_B
-  rotate: true
-  xy: 197, 7
-  size: 15, 39
-  orig: 15, 39
-  offset: 0, 0
-  index: -1
+bounds:197,7,15,39
+rotate:90
 F_Belt_C
-  rotate: true
-  xy: 127, 335
-  size: 34, 96
-  orig: 34, 96
-  offset: 0, 0
-  index: -1
+bounds:127,335,34,96
+rotate:90
 F_Belt_D
-  rotate: false
-  xy: 493, 527
-  size: 17, 39
-  orig: 17, 39
-  offset: 0, 0
-  index: -1
+bounds:493,527,17,39
 F_Body_A
-  rotate: true
-  xy: 512, 276
-  size: 65, 74
-  orig: 65, 74
-  offset: 0, 0
-  index: -1
+bounds:512,276,65,74
+rotate:90
 F_BowTie_A
-  rotate: true
-  xy: 114, 3
-  size: 22, 28
-  orig: 22, 28
-  offset: 0, 0
-  index: -1
+bounds:114,3,22,28
+rotate:90
 F_BowTie_B
-  rotate: true
-  xy: 66, 81
-  size: 22, 13
-  orig: 24, 15
-  offset: 1, 1
-  index: -1
+bounds:66,81,22,13
+offsets:1,1,24,15
+rotate:90
 F_Bowknot_A
-  rotate: true
-  xy: 661, 556
-  size: 48, 33
-  orig: 48, 33
-  offset: 0, 0
-  index: -1
+bounds:661,556,48,33
+rotate:90
 F_Button_A
-  rotate: true
-  xy: 493, 508
-  size: 17, 16
-  orig: 17, 16
-  offset: 0, 0
-  index: -1
+bounds:493,508,17,16
+rotate:90
 F_Calf_L
-  rotate: true
-  xy: 2, 12
-  size: 66, 110
-  orig: 66, 110
-  offset: 0, 0
-  index: -1
+bounds:2,12,66,110
+rotate:90
 F_Calf_R
-  rotate: true
-  xy: 418, 623
-  size: 74, 104
-  orig: 74, 104
-  offset: 0, 0
-  index: -1
+bounds:418,623,74,104
+rotate:90
 F_Coat_A
-  rotate: true
-  xy: 488, 343
-  size: 65, 96
-  orig: 65, 96
-  offset: 0, 0
-  index: -1
+bounds:488,343,65,96
+rotate:90
 F_Coat_B
-  rotate: false
-  xy: 129, 475
-  size: 45, 107
-  orig: 45, 107
-  offset: 0, 0
-  index: -1
+bounds:129,475,45,107
 F_Coat_C
-  rotate: false
-  xy: 361, 518
-  size: 130, 77
-  orig: 130, 77
-  offset: 0, 0
-  index: -1
+bounds:361,518,130,77
 F_Dango_01
-  rotate: false
-  xy: 418, 597
-  size: 25, 24
-  orig: 25, 24
-  offset: 0, 0
-  index: -1
+bounds:418,597,25,24
 F_Dango_02
-  rotate: false
-  xy: 259, 108
-  size: 25, 25
-  orig: 25, 25
-  offset: 0, 0
-  index: -1
+bounds:259,108,25,25
 F_Dango_03
-  rotate: false
-  xy: 259, 81
-  size: 25, 25
-  orig: 25, 25
-  offset: 0, 0
-  index: -1
+bounds:259,81,25,25
 F_Dango_04
-  rotate: true
-  xy: 597, 623
-  size: 7, 78
-  orig: 7, 78
-  offset: 0, 0
-  index: -1
+bounds:597,623,7,78
+rotate:90
 F_Eye_L_01
-  rotate: false
-  xy: 89, 244
-  size: 16, 24
-  orig: 18, 26
-  offset: 1, 1
-  index: -1
+bounds:89,244,16,24
+offsets:1,1,18,26
 F_Eye_L_02
-  rotate: true
-  xy: 144, 3
-  size: 22, 23
-  orig: 22, 23
-  offset: 0, 0
-  index: -1
+bounds:144,3,22,23
+rotate:90
 F_Eye_R_01
-  rotate: false
-  xy: 89, 270
-  size: 24, 28
-  orig: 26, 30
-  offset: 1, 1
-  index: -1
+bounds:89,270,24,28
+offsets:1,1,26,30
 F_Eye_R_02
-  rotate: true
-  xy: 663, 164
-  size: 36, 27
-  orig: 36, 27
-  offset: 0, 0
-  index: -1
+bounds:663,164,36,27
+rotate:90
 F_Eyebrow_L_A
-  rotate: true
-  xy: 176, 552
-  size: 12, 4
-  orig: 14, 6
-  offset: 1, 1
-  index: -1
+bounds:176,552,12,4
+offsets:1,1,14,6
+rotate:90
 F_Eyebrow_R_A
-  rotate: false
-  xy: 607, 480
-  size: 31, 9
-  orig: 31, 9
-  offset: 0, 0
-  index: -1
+bounds:607,480,31,9
 F_Eyelash_L_A
-  rotate: true
-  xy: 115, 425
-  size: 29, 12
-  orig: 29, 12
-  offset: 0, 0
-  index: -1
+bounds:115,425,29,12
+rotate:90
 F_Eyelash_L_B
-  rotate: true
-  xy: 2, 2
-  size: 8, 11
-  orig: 10, 13
-  offset: 1, 1
-  index: -1
+bounds:2,2,8,11
+offsets:1,1,10,13
+rotate:90
 F_Eyelash_R_A
-  rotate: true
-  xy: 259, 12
-  size: 42, 15
-  orig: 42, 15
-  offset: 0, 0
-  index: -1
+bounds:259,12,42,15
+rotate:90
 F_Eyelash_R_B
-  rotate: false
-  xy: 504, 496
-  size: 6, 10
-  orig: 8, 12
-  offset: 1, 1
-  index: -1
+bounds:504,496,6,10
+offsets:1,1,8,12
 F_Eyelid_L_01
-  rotate: true
-  xy: 493, 568
-  size: 29, 18
-  orig: 31, 19
-  offset: 1, 0
-  index: -1
+bounds:493,568,29,18
+offsets:1,0,31,19
+rotate:90
 F_Eyelid_R_01
-  rotate: false
-  xy: 653, 358
-  size: 34, 14
-  orig: 36, 19
-  offset: 0, 3
-  index: -1
+bounds:653,358,34,14
+offsets:0,3,36,19
 F_Eyelid_R_A
-  rotate: true
-  xy: 176, 566
-  size: 16, 4
-  orig: 18, 6
-  offset: 1, 1
-  index: -1
+bounds:176,566,16,4
+offsets:1,1,18,6
+rotate:90
 F_Finger_L_01
-  rotate: true
-  xy: 417, 6
-  size: 43, 39
-  orig: 45, 41
-  offset: 1, 1
-  index: -1
+bounds:417,6,43,39
+offsets:1,1,45,41
+rotate:90
 F_Finger_L_A
-  rotate: true
-  xy: 458, 167
-  size: 34, 26
-  orig: 34, 26
-  offset: 0, 0
-  index: -1
+bounds:458,167,34,26
+rotate:90
 F_Finger_L_B
-  rotate: false
-  xy: 574, 3
-  size: 35, 31
-  orig: 35, 31
-  offset: 0, 0
-  index: -1
+bounds:574,3,35,31
 F_Finger_L_C
-  rotate: true
-  xy: 259, 135
-  size: 29, 25
-  orig: 31, 27
-  offset: 1, 1
-  index: -1
+bounds:259,135,29,25
+offsets:1,1,31,27
+rotate:90
 F_Foot_L_A
-  rotate: true
-  xy: 458, 49
-  size: 70, 36
-  orig: 70, 36
-  offset: 0, 0
-  index: -1
+bounds:458,49,70,36
+rotate:90
 F_Foot_R_A
-  rotate: true
-  xy: 322, 476
-  size: 71, 36
-  orig: 71, 36
-  offset: 0, 0
-  index: -1
+bounds:322,476,71,36
+rotate:90
 F_Forearm_L
-  rotate: false
-  xy: 547, 222
-  size: 56, 52
-  orig: 58, 54
-  offset: 1, 1
-  index: -1
+bounds:547,222,56,52
+offsets:1,1,58,54
 F_Forearm_R
-  rotate: false
-  xy: 600, 548
-  size: 59, 56
-  orig: 61, 58
-  offset: 1, 1
-  index: -1
+bounds:600,548,59,56
+offsets:1,1,61,58
 F_Forearm_R_B
-  rotate: true
-  xy: 396, 51
-  size: 59, 47
-  orig: 59, 47
-  offset: 0, 0
-  index: -1
+bounds:396,51,59,47
+rotate:90
 F_Hair_A
-  rotate: true
-  xy: 181, 476
-  size: 71, 139
-  orig: 71, 139
-  offset: 0, 0
-  index: -1
+bounds:181,476,71,139
+rotate:90
 F_Hair_B
-  rotate: true
-  xy: 597, 632
-  size: 65, 101
-  orig: 65, 101
-  offset: 0, 0
-  index: -1
+bounds:597,632,65,101
+rotate:90
 F_Hair_C
-  rotate: true
-  xy: 2, 105
-  size: 49, 83
-  orig: 49, 83
-  offset: 0, 0
-  index: -1
+bounds:2,105,49,83
+rotate:90
 F_Hair_D
-  rotate: false
-  xy: 557, 109
-  size: 47, 65
-  orig: 47, 65
-  offset: 0, 0
-  index: -1
+bounds:557,109,47,65
 F_Hair_E
-  rotate: true
-  xy: 590, 71
-  size: 36, 65
-  orig: 36, 66
-  offset: 0, 1
-  index: -1
+bounds:590,71,36,65
+offsets:0,1,36,66
+rotate:90
 F_Hair_F0
-  rotate: true
-  xy: 405, 410
-  size: 64, 144
-  orig: 64, 144
-  offset: 0, 0
-  index: -1
+bounds:405,410,64,144
+rotate:90
 F_Hair_G
-  rotate: true
-  xy: 307, 242
-  size: 55, 94
-  orig: 55, 94
-  offset: 0, 0
-  index: -1
+bounds:307,242,55,94
+rotate:90
 F_Hair_H
-  rotate: false
-  xy: 286, 101
-  size: 52, 100
-  orig: 52, 100
-  offset: 0, 0
-  index: -1
+bounds:286,101,52,100
 F_Hair_I
-  rotate: true
-  xy: 2, 156
-  size: 86, 84
-  orig: 86, 84
-  offset: 0, 0
-  index: -1
+bounds:2,156,86,84
+rotate:90
 F_Hairband_A
-  rotate: true
-  xy: 496, 28
-  size: 34, 33
-  orig: 34, 33
-  offset: 0, 0
-  index: -1
+bounds:496,28,34,33
+rotate:90
 F_Hairband_B
-  rotate: true
-  xy: 2, 80
-  size: 23, 34
-  orig: 23, 34
-  offset: 0, 0
-  index: -1
+bounds:2,80,23,34
+rotate:90
 F_Hairband_C
-  rotate: true
-  xy: 600, 606
-  size: 15, 97
-  orig: 15, 97
-  offset: 0, 0
-  index: -1
+bounds:600,606,15,97
+rotate:90
 F_Hairband_D
-  rotate: true
-  xy: 524, 627
-  size: 70, 71
-  orig: 70, 71
-  offset: 0, 0
-  index: -1
+bounds:524,627,70,71
+rotate:90
 F_Hairband_E
-  rotate: false
-  xy: 586, 346
-  size: 65, 65
-  orig: 65, 65
-  offset: 0, 0
-  index: -1
+bounds:586,346,65,65
 F_Hairband_F0
-  rotate: false
-  xy: 401, 112
-  size: 55, 89
-  orig: 55, 89
-  offset: 0, 0
-  index: -1
+bounds:401,112,55,89
 F_Hairband_G
-  rotate: true
-  xy: 607, 491
-  size: 55, 91
-  orig: 55, 91
-  offset: 0, 0
-  index: -1
+bounds:607,491,55,91
+rotate:90
 F_Hand_L_01
-  rotate: true
-  xy: 670, 40
-  size: 29, 27
-  orig: 31, 29
-  offset: 1, 1
-  index: -1
+bounds:670,40,29,27
+offsets:1,1,31,29
+rotate:90
 F_Hand_L_02
-  rotate: false
-  xy: 360, 476
-  size: 48, 40
-  orig: 50, 42
-  offset: 1, 1
-  index: -1
+bounds:360,476,48,40
+offsets:1,1,50,42
 F_Hand_L_B
-  rotate: true
-  xy: 605, 243
-  size: 48, 49
-  orig: 48, 49
-  offset: 0, 0
-  index: -1
+bounds:605,243,48,49
+rotate:90
 F_Hand_R
-  rotate: false
-  xy: 653, 374
-  size: 45, 45
-  orig: 47, 47
-  offset: 1, 1
-  index: -1
+bounds:653,374,45,45
+offsets:1,1,47,47
 F_Hand_R_B
-  rotate: true
-  xy: 368, 3
-  size: 46, 47
-  orig: 48, 49
-  offset: 1, 1
-  index: -1
+bounds:368,3,46,47
+offsets:1,1,48,49
+rotate:90
 F_Head_A
-  rotate: true
-  xy: 182, 549
-  size: 148, 128
-  orig: 162, 128
-  offset: 0, 0
-  index: -1
+bounds:182,549,148,128
+offsets:0,0,162,128
+rotate:90
 F_Head_B
-  rotate: true
-  xy: 2, 456
-  size: 126, 125
-  orig: 126, 125
-  offset: 0, 0
-  index: -1
+bounds:2,456,126,125
+rotate:90
 F_Headwear_A
-  rotate: false
-  xy: 340, 140
-  size: 59, 61
-  orig: 59, 61
-  offset: 0, 0
-  index: -1
+bounds:340,140,59,61
 F_Headwear_B
-  rotate: true
-  xy: 410, 485
-  size: 31, 81
-  orig: 31, 81
-  offset: 0, 0
-  index: -1
+bounds:410,485,31,81
+rotate:90
 F_L_Ear_A
-  rotate: false
-  xy: 197, 95
-  size: 60, 69
-  orig: 60, 69
-  offset: 0, 0
-  index: -1
+bounds:197,95,60,69
 F_L_Finger_04
-  rotate: true
-  xy: 458, 4
-  size: 43, 29
-  orig: 43, 29
-  offset: 0, 0
-  index: -1
+bounds:458,4,43,29
+rotate:90
 F_L_Sleeve_A
-  rotate: true
-  xy: 129, 371
-  size: 102, 176
-  orig: 102, 176
-  offset: 0, 0
-  index: -1
+bounds:129,371,102,176
+rotate:90
 F_L_Sleeve_D
-  rotate: false
-  xy: 204, 166
-  size: 80, 167
-  orig: 80, 167
-  offset: 0, 0
-  index: -1
+bounds:204,166,80,167
 F_Lacing_A
-  rotate: false
-  xy: 259, 56
-  size: 22, 23
-  orig: 22, 23
-  offset: 0, 0
-  index: -1
+bounds:259,56,22,23
 F_Lantern_A
-  rotate: true
-  xy: 115, 334
-  size: 67, 10
-  orig: 69, 12
-  offset: 1, 1
-  index: -1
+bounds:115,334,67,10
+offsets:1,1,69,12
+rotate:90
 F_Lantern_B
-  rotate: true
-  xy: 176, 483
-  size: 67, 3
-  orig: 69, 5
-  offset: 1, 1
-  index: -1
+bounds:176,483,67,3
+offsets:1,1,69,5
+rotate:90
 F_Lantern_C
-  rotate: true
-  xy: 636, 29
-  size: 40, 32
-  orig: 40, 32
-  offset: 0, 0
-  index: -1
+bounds:636,29,40,32
+rotate:90
 F_Lantern_D
-  rotate: true
-  xy: 656, 266
-  size: 39, 38
-  orig: 39, 38
-  offset: 0, 0
-  index: -1
+bounds:656,266,39,38
+rotate:90
 F_Lantern_E
-  rotate: false
-  xy: 588, 293
-  size: 64, 51
-  orig: 64, 51
-  offset: 0, 0
-  index: -1
+bounds:588,293,64,51
 F_Lantern_F0
-  rotate: true
-  xy: 657, 101
-  size: 32, 30
-  orig: 34, 32
-  offset: 1, 1
-  index: -1
+bounds:657,101,32,30
+offsets:1,1,34,32
+rotate:90
 F_Lantern_G
-  rotate: true
-  xy: 486, 175
-  size: 96, 59
-  orig: 96, 59
-  offset: 0, 0
-  index: -1
+bounds:486,175,96,59
+rotate:90
 F_Lantern_H
-  rotate: true
-  xy: 620, 202
-  size: 39, 52
-  orig: 41, 54
-  offset: 1, 1
-  index: -1
+bounds:620,202,39,52
+offsets:1,1,41,54
+rotate:90
 F_Lantern_I
-  rotate: true
-  xy: 606, 135
-  size: 39, 55
-  orig: 39, 55
-  offset: 0, 0
-  index: -1
+bounds:606,135,39,55
+rotate:90
 F_Lantern_J
-  rotate: true
-  xy: 110, 116
-  size: 67, 3
-  orig: 67, 3
-  offset: 0, 0
-  index: -1
+bounds:110,116,67,3
+rotate:90
 F_Lantern_K
-  rotate: true
-  xy: 403, 243
-  size: 28, 81
-  orig: 28, 81
-  offset: 0, 0
-  index: -1
+bounds:403,243,28,81
+rotate:90
 F_Leg_L
-  rotate: false
-  xy: 340, 66
-  size: 54, 72
-  orig: 56, 74
-  offset: 1, 1
-  index: -1
+bounds:340,66,54,72
+offsets:1,1,56,74
 F_Leg_R
-  rotate: false
-  xy: 286, 22
-  size: 50, 77
-  orig: 52, 79
-  offset: 1, 1
-  index: -1
+bounds:286,22,50,77
+offsets:1,1,52,79
 F_Mouth_A
-  rotate: true
-  xy: 493, 485
-  size: 21, 9
-  orig: 21, 9
-  offset: 0, 0
-  index: -1
+bounds:493,485,21,9
+rotate:90
 F_Mouth_B
-  rotate: false
-  xy: 677, 623
-  size: 21, 7
-  orig: 23, 10
-  offset: 1, 2
-  index: -1
+bounds:677,623,21,7
+offsets:1,2,23,10
 F_Mouth_C
-  rotate: false
-  xy: 410, 476
-  size: 21, 7
-  orig: 21, 7
-  offset: 0, 0
-  index: -1
+bounds:410,476,21,7
 F_Mouth_D
-  rotate: true
-  xy: 107, 246
-  size: 22, 6
-  orig: 25, 10
-  offset: 2, 2
-  index: -1
+bounds:107,246,22,6
+offsets:2,2,25,10
+rotate:90
 F_Mouth_E
-  rotate: true
-  xy: 115, 403
-  size: 20, 11
-  orig: 22, 13
-  offset: 1, 1
-  index: -1
+bounds:115,403,20,11
+offsets:1,1,22,13
+rotate:90
 F_Mouth_F0
-  rotate: true
-  xy: 110, 104
-  size: 10, 3
-  orig: 12, 5
-  offset: 1, 1
-  index: -1
+bounds:110,104,10,3
+offsets:1,1,12,5
+rotate:90
 F_Mouth_G
-  rotate: false
-  xy: 169, 5
-  size: 26, 20
-  orig: 26, 20
-  offset: 0, 0
-  index: -1
+bounds:169,5,26,20
 F_Neck_A
-  rotate: false
-  xy: 89, 300
-  size: 24, 30
-  orig: 24, 30
-  offset: 0, 0
-  index: -1
+bounds:89,300,24,30
 F_Neck_B
-  rotate: false
-  xy: 539, 29
-  size: 33, 35
-  orig: 33, 35
-  offset: 0, 0
-  index: -1
+bounds:539,29,33,35
 F_R_Ear_A
-  rotate: true
-  xy: 551, 413
-  size: 61, 87
-  orig: 61, 87
-  offset: 0, 0
-  index: -1
+bounds:551,413,61,87
+rotate:90
 F_R_Sleeve_A
-  rotate: true
-  xy: 640, 421
-  size: 68, 55
-  orig: 68, 55
-  offset: 0, 0
-  index: -1
+bounds:640,421,68,55
+rotate:90
 F_R_Sleeve_B
-  rotate: true
-  xy: 513, 547
-  size: 74, 85
-  orig: 74, 85
-  offset: 0, 0
-  index: -1
+bounds:513,547,74,85
+rotate:90
 F_R_Sleeve_C
-  rotate: false
-  xy: 307, 299
-  size: 96, 175
-  orig: 96, 175
-  offset: 0, 0
-  index: -1
+bounds:307,299,96,175
 F_R_Sleeve_D
-  rotate: false
-  xy: 115, 27
-  size: 80, 167
-  orig: 80, 167
-  offset: 0, 0
-  index: -1
+bounds:115,27,80,167
 F_R_Sleeve_E
-  rotate: true
-  xy: 286, 203
-  size: 37, 167
-  orig: 37, 167
-  offset: 0, 0
-  index: -1
+bounds:286,203,37,167
+rotate:90
 F_R_Sleeve_F
-  rotate: false
-  xy: 197, 24
-  size: 60, 69
-  orig: 60, 69
-  offset: 0, 0
-  index: -1
+bounds:197,24,60,69
 F_R_Sleeve_G
-  rotate: true
-  xy: 405, 273
-  size: 65, 105
-  orig: 65, 105
-  offset: 0, 0
-  index: -1
+bounds:405,273,65,105
+rotate:90
 F_Shadow_A
-  rotate: true
-  xy: 2, 332
-  size: 122, 111
-  orig: 122, 111
-  offset: 0, 0
-  index: -1
+bounds:2,332,122,111
+rotate:90
 F_Shadow_B
-  rotate: false
-  xy: 654, 307
-  size: 44, 49
-  orig: 44, 49
-  offset: 0, 0
-  index: -1
+bounds:654,307,44,49
 F_Shadow_C
-  rotate: true
-  xy: 539, 66
-  size: 41, 49
-  orig: 41, 49
-  offset: 0, 0
-  index: -1
+bounds:539,66,41,49
+rotate:90
 F_Skirt_A
-  rotate: true
-  xy: 2, 244
-  size: 86, 85
-  orig: 86, 85
-  offset: 0, 0
-  index: -1
+bounds:2,244,86,85
+rotate:90
 F_Skirt_B
-  rotate: true
-  xy: 405, 340
-  size: 68, 81
-  orig: 68, 81
-  offset: 0, 0
-  index: -1
+bounds:405,340,68,81
+rotate:90
 F_Skirt_C
-  rotate: false
-  xy: 657, 71
-  size: 34, 28
-  orig: 34, 28
-  offset: 0, 0
-  index: -1
+bounds:657,71,34,28
 F_Skirt_D
-  rotate: true
-  xy: 663, 135
-  size: 27, 33
-  orig: 27, 33
-  offset: 0, 0
-  index: -1
+bounds:663,135,27,33
+rotate:90
 F_Skirt_E
-  rotate: false
-  xy: 2, 584
-  size: 178, 113
-  orig: 178, 113
-  offset: 0, 0
-  index: -1
+bounds:2,584,178,113
 F_Socks_L_A
-  rotate: false
-  xy: 547, 176
-  size: 71, 44
-  orig: 71, 44
-  offset: 0, 0
-  index: -1
+bounds:547,176,71,44
 F_Socks_R_A
-  rotate: false
-  xy: 486, 121
-  size: 69, 52
-  orig: 69, 52
-  offset: 0, 0
-  index: -1
+bounds:486,121,69,52
 F_Strap_A
-  rotate: true
-  xy: 445, 599
-  size: 22, 66
-  orig: 22, 66
-  offset: 0, 0
-  index: -1
+bounds:445,599,22,66
+rotate:90
 F_Strap_B
-  rotate: false
-  xy: 338, 4
-  size: 28, 60
-  orig: 28, 60
-  offset: 0, 0
-  index: -1
+bounds:338,4,28,60
 F_Strap_C
-  rotate: true
-  xy: 225, 336
-  size: 33, 77
-  orig: 33, 77
-  offset: 0, 0
-  index: -1
+bounds:225,336,33,77
+rotate:90
 F_Tail_A
-  rotate: true
-  xy: 115, 196
-  size: 136, 87
-  orig: 136, 87
-  offset: 0, 0
-  index: -1
+bounds:115,196,136,87
+rotate:90
 F_Tooth
-  rotate: true
-  xy: 504, 486
-  size: 8, 6
-  orig: 10, 8
-  offset: 1, 1
-  index: -1
+bounds:504,486,8,6
+offsets:1,1,10,8
+rotate:90
 F_Waist_A
-  rotate: true
-  xy: 88, 185
-  size: 57, 25
-  orig: 59, 27
-  offset: 1, 1
-  index: -1
+bounds:88,185,57,25
+offsets:1,1,59,27
+rotate:90
 F_Waist_B
-  rotate: false
-  xy: 38, 80
-  size: 26, 23
-  orig: 26, 23
-  offset: 0, 0
-  index: -1
+bounds:38,80,26,23
 F_Waist_C
-  rotate: false
-  xy: 590, 36
-  size: 44, 33
-  orig: 44, 33
-  offset: 0, 0
-  index: -1
+bounds:590,36,44,33

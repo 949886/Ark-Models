@@ -1,76 +1,34 @@
-
 enemy_1220_dzoms_2.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 222
-  rotate: false
-  xy: 2, 289
-  size: 158, 107
-  orig: 158, 109
-  offset: 0, 0
-  index: -1
+bounds:2,289,158,107
+offsets:0,0,158,109
 cs1
-  rotate: 270
-  xy: 305, 282
-  size: 58, 56
-  orig: 59, 56
-  offset: 0, 0
-  index: -1
+bounds:305,282,58,56
+offsets:0,0,59,56
+rotate:270
 cs2
-  rotate: 270
-  xy: 109, 268
-  size: 72, 94
-  orig: 72, 94
-  offset: 0, 0
-  index: -1
+bounds:109,268,72,94
+rotate:270
 cs3
-  rotate: 270
-  xy: 303, 342
-  size: 53, 63
-  orig: 53, 63
-  offset: 0, 0
-  index: -1
+bounds:303,342,53,63
+rotate:270
 cs4
-  rotate: 180
-  xy: 361, 322
-  size: 34, 50
-  orig: 34, 50
-  offset: 0, 0
-  index: -1
+bounds:361,322,34,50
+rotate:180
 cs5
-  rotate: true
-  xy: 236, 301
-  size: 95, 74
-  orig: 95, 74
-  offset: 0, 0
-  index: -1
+bounds:236,301,95,74
+rotate:90
 cs6
-  rotate: false
-  xy: 171, 265
-  size: 121, 25
-  orig: 166, 25
-  offset: 45, 0
-  index: -1
+bounds:171,265,121,25
+offsets:45,0,166,25
 cs7
-  rotate: true
-  xy: 316, 257
-  size: 38, 57
-  orig: 38, 57
-  offset: 0, 0
-  index: -1
+bounds:316,257,38,57
+rotate:90
 cs8
-  rotate: 180
-  xy: 5, 263
-  size: 78, 64
-  orig: 92, 95
-  offset: 0, 0
-  index: -1
+bounds:5,263,78,64
+offsets:0,0,92,95
+rotate:180
 cs9
-  rotate: false
-  xy: 136, 284
-  size: 141, 111
-  orig: 141, 111
-  offset: 0, 0
-  index: -1
+bounds:136,284,141,111

@@ -1,139 +1,57 @@
-
 enemy_1335_bldrat_2.png
-size: 256,256
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:256,256
+filter:Linear,Linear
 C_Annex_a
-  rotate: true
-  xy: 113, 180
-  size: 34, 56
-  orig: 34, 56
-  offset: 0, 0
-  index: -1
+bounds:113,180,34,56
+rotate:90
 C_Boby
-  rotate: false
-  xy: 2, 193
-  size: 109, 61
-  orig: 109, 61
-  offset: 0, 0
-  index: -1
+bounds:2,193,109,61
 C_Head
-  rotate: false
-  xy: 182, 206
-  size: 53, 48
-  orig: 54, 48
-  offset: 1, 0
-  index: -1
+bounds:182,206,53,48
+offsets:1,0,54,48
 C_L_Ear
-  rotate: false
-  xy: 237, 221
-  size: 17, 33
-  orig: 17, 33
-  offset: 0, 0
-  index: -1
+bounds:237,221,17,33
 C_L_Foot_A_a
-  rotate: false
-  xy: 171, 163
-  size: 45, 41
-  orig: 46, 41
-  offset: 1, 0
-  index: -1
+bounds:171,163,45,41
+offsets:1,0,46,41
 C_L_Foot_A_b
-  rotate: true
-  xy: 237, 190
-  size: 29, 17
-  orig: 29, 18
-  offset: 0, 0
-  index: -1
+bounds:237,190,29,17
+offsets:0,0,29,18
+rotate:90
 C_L_Foot_A_c
-  rotate: true
-  xy: 42, 162
-  size: 29, 34
-  orig: 29, 34
-  offset: 0, 0
-  index: -1
+bounds:42,162,29,34
+rotate:90
 C_L_Foot_B_a
-  rotate: true
-  xy: 78, 142
-  size: 23, 29
-  orig: 23, 29
-  offset: 0, 0
-  index: -1
+bounds:78,142,23,29
+rotate:90
 C_L_Foot_B_b
-  rotate: true
-  xy: 2, 118
-  size: 19, 21
-  orig: 19, 21
-  offset: 0, 0
-  index: -1
+bounds:2,118,19,21
+rotate:90
 C_L_Foot_B_c
-  rotate: true
-  xy: 233, 165
-  size: 23, 19
-  orig: 24, 19
-  offset: 0, 0
-  index: -1
+bounds:233,165,23,19
+offsets:0,0,24,19
+rotate:90
 C_R_Ear
-  rotate: false
-  xy: 218, 173
-  size: 13, 31
-  orig: 13, 31
-  offset: 0, 0
-  index: -1
+bounds:218,173,13,31
 C_R_Foot_A_a
-  rotate: false
-  xy: 42, 138
-  size: 25, 22
-  orig: 25, 24
-  offset: 0, 1
-  index: -1
+bounds:42,138,25,22
+offsets:0,1,25,24
 C_R_Foot_A_b
-  rotate: true
-  xy: 111, 153
-  size: 25, 28
-  orig: 25, 28
-  offset: 0, 0
-  index: -1
+bounds:111,153,25,28
+rotate:90
 C_R_Foot_A_c
-  rotate: false
-  xy: 141, 153
-  size: 28, 25
-  orig: 28, 25
-  offset: 0, 0
-  index: -1
+bounds:141,153,28,25
 C_R_Foot_B_a
-  rotate: true
-  xy: 2, 156
-  size: 35, 38
-  orig: 35, 38
-  offset: 0, 0
-  index: -1
+bounds:2,156,35,38
+rotate:90
 C_R_Foot_B_b
-  rotate: false
-  xy: 2, 139
-  size: 27, 15
-  orig: 27, 15
-  offset: 0, 0
-  index: -1
+bounds:2,139,27,15
 C_R_Foot_B_c
-  rotate: true
-  xy: 78, 167
-  size: 24, 31
-  orig: 24, 31
-  offset: 0, 0
-  index: -1
+bounds:78,167,24,31
+rotate:90
 C_Tail_a
-  rotate: true
-  xy: 113, 216
-  size: 38, 67
-  orig: 38, 67
-  offset: 0, 0
-  index: -1
+bounds:113,216,38,67
+rotate:90
 C_Tail_b
-  rotate: true
-  xy: 218, 111
-  size: 52, 29
-  orig: 52, 29
-  offset: 0, 0
-  index: -1
+bounds:218,111,52,29
+rotate:90

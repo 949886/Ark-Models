@@ -1,181 +1,64 @@
-
 enemy_4051_mublow.png
-size: 252,252
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:252,252
+filter:Linear,Linear
 F_A_Body
-  rotate: true
-  xy: 99, 67
-  size: 71, 63
-  orig: 71, 63
-  offset: 0, 0
-  index: -1
+bounds:99,67,71,63
+rotate:90
 F_A_DownMouth
-  rotate: false
-  xy: 208, 113
-  size: 14, 14
-  orig: 14, 14
-  offset: 0, 0
-  index: -1
+bounds:208,113,14,14
 F_A_Eye1
-  rotate: false
-  xy: 139, 177
-  size: 8, 8
-  orig: 8, 8
-  offset: 0, 0
-  index: -1
+bounds:139,177,8,8
 F_A_Eye2
-  rotate: false
-  xy: 113, 131
-  size: 11, 5
-  orig: 11, 5
-  offset: 0, 0
-  index: -1
+bounds:113,131,11,5
 F_A_Face
-  rotate: false
-  xy: 165, 48
-  size: 36, 42
-  orig: 36, 44
-  offset: 0, 2
-  index: -1
+bounds:165,48,36,42
+offsets:0,2,36,44
 F_A_Face2
-  rotate: 180
-  xy: 191, 204
-  size: 35, 41
-  orig: 35, 43
-  offset: 0, 2
-  index: -1
+bounds:191,204,35,41
+offsets:0,2,35,43
+rotate:180
 F_A_Hair1
-  rotate: 270
-  xy: 207, 129
-  size: 55, 25
-  orig: 55, 25
-  offset: 0, 0
-  index: -1
+bounds:207,129,55,25
+rotate:270
 F_A_Hair2
-  rotate: false
-  xy: 106, 4
-  size: 61, 62
-  orig: 61, 62
-  offset: 0, 0
-  index: -1
+bounds:106,4,61,62
 F_A_Hat
-  rotate: false
-  xy: 163, 5
-  size: 48, 25
-  orig: 48, 25
-  offset: 0, 0
-  index: -1
+bounds:163,5,48,25
 F_A_Head_EX
-  rotate: false
-  xy: 2, 141
-  size: 101, 103
-  orig: 101, 103
-  offset: 0, 0
-  index: -1
+bounds:2,141,101,103
 F_A_L_Foot
-  rotate: true
-  xy: 139, 187
-  size: 29, 15
-  orig: 29, 15
-  offset: 0, 0
-  index: -1
+bounds:139,187,29,15
+rotate:90
 F_A_R_Foot
-  rotate: true
-  xy: 139, 187
-  size: 29, 15
-  orig: 29, 15
-  offset: 0, 0
-  index: -1
+bounds:139,187,29,15
+rotate:90
 F_A_L_Leg
-  rotate: false
-  xy: 164, 132
-  size: 11, 14
-  orig: 11, 14
-  offset: 0, 0
-  index: -1
+bounds:164,132,11,14
 F_A_L_Thigh
-  rotate: false
-  xy: 222, 193
-  size: 18, 21
-  orig: 18, 21
-  offset: 0, 0
-  index: -1
+bounds:222,193,18,21
 F_A_L_Wing
-  rotate: false
-  xy: 139, 174
-  size: 70, 71
-  orig: 70, 71
-  offset: 0, 0
-  index: -1
+bounds:139,174,70,71
 F_A_L_Wing_EX
-  rotate: false
-  xy: 2, 48
-  size: 96, 91
-  orig: 96, 91
-  offset: 0, 0
-  index: -1
+bounds:2,48,96,91
 F_A_Line1
-  rotate: true
-  xy: 221, 94
-  size: 97, 21
-  orig: 97, 21
-  offset: 0, 0
-  index: -1
+bounds:221,94,97,21
+rotate:90
 F_A_Line2
-  rotate: false
-  xy: 2, 9
-  size: 102, 37
-  orig: 102, 37
-  offset: 0, 0
-  index: -1
+bounds:2,9,102,37
 F_A_Line3
-  rotate: true
-  xy: 104, 137
-  size: 107, 33
-  orig: 107, 33
-  offset: 0, 0
-  index: -1
+bounds:104,137,107,33
+rotate:90
 F_A_Neck
-  rotate: false
-  xy: 139, 149
-  size: 40, 35
-  orig: 40, 35
-  offset: 0, 0
-  index: -1
+bounds:139,149,40,35
 F_A_R_Leg
-  rotate: false
-  xy: 99, 122
-  size: 12, 13
-  orig: 12, 13
-  offset: 0, 0
-  index: -1
+bounds:99,122,12,13
 F_A_R_Thigh
-  rotate: false
-  xy: 180, 151
-  size: 19, 21
-  orig: 19, 21
-  offset: 0, 0
-  index: -1
+bounds:180,151,19,21
 F_A_R_Wing
-  rotate: 270
-  xy: 148, 67
-  size: 74, 58
-  orig: 74, 58
-  offset: 0, 0
-  index: -1
+bounds:148,67,74,58
+rotate:270
 F_A_Tail
-  rotate: true
-  xy: 197, 53
-  size: 59, 25
-  orig: 59, 25
-  offset: 0, 0
-  index: -1
+bounds:197,53,59,25
+rotate:90
 F_A_UpMouth
-  rotate: false
-  xy: 228, 224
-  size: 17, 21
-  orig: 17, 21
-  offset: 0, 0
-  index: -1
+bounds:228,224,17,21

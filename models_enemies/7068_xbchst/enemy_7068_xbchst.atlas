@@ -1,167 +1,58 @@
-
 enemy_7068_xbchst.png
-size: 300,300
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:300,300
+filter:Linear,Linear
 C_1
-  rotate: false
-  xy: 134, 96
-  size: 121, 33
-  orig: 121, 33
-  offset: 0, 0
-  index: -1
+bounds:134,96,121,33
 C_2
-  rotate: 180
-  xy: 176, 20
-  size: 78, 75
-  orig: 78, 75
-  offset: 0, 0
-  index: -1
+bounds:176,20,78,75
+rotate:180
 C_3
-  rotate: false
-  xy: 171, 182
-  size: 116, 84
-  orig: 116, 84
-  offset: 0, 0
-  index: -1
+bounds:171,182,116,84
 C_4
-  rotate: true
-  xy: 257, 81
-  size: 99, 40
-  orig: 103, 52
-  offset: 0, 12
-  index: -1
+bounds:257,81,99,40
+offsets:0,12,103,52
+rotate:90
 C_8
-  rotate: false
-  xy: 2, 199
-  size: 167, 67
-  orig: 167, 67
-  offset: 0, 0
-  index: -1
+bounds:2,199,167,67
 C_D_Box
-  rotate: false
-  xy: 2, 88
-  size: 130, 49
-  orig: 130, 49
-  offset: 0, 0
-  index: -1
+bounds:2,88,130,49
 C_Eye
-  rotate: false
-  xy: 116, 186
-  size: 11, 11
-  orig: 11, 11
-  offset: 0, 0
-  index: -1
+bounds:116,186,11,11
 C_Eye_1
-  rotate: false
-  xy: 2, 20
-  size: 111, 10
-  orig: 111, 10
-  offset: 0, 0
-  index: -1
+bounds:2,20,111,10
 C_FL_Foot
-  rotate: false
-  xy: 277, 20
-  size: 16, 31
-  orig: 16, 31
-  offset: 0, 0
-  index: -1
+bounds:277,20,16,31
 C_FL_Foot_1
-  rotate: false
-  xy: 239, 132
-  size: 16, 15
-  orig: 16, 15
-  offset: 0, 0
-  index: -1
+bounds:239,132,16,15
 C_FR_Foot
-  rotate: true
-  xy: 230, 12
-  size: 16, 31
-  orig: 16, 31
-  offset: 0, 0
-  index: -1
+bounds:230,12,16,31
+rotate:90
 C_FR_Foot_1
-  rotate: false
-  xy: 2, 3
-  size: 16, 15
-  orig: 16, 15
-  offset: 0, 0
-  index: -1
+bounds:2,3,16,15
 C_Head
-  rotate: false
-  xy: 2, 138
-  size: 112, 59
-  orig: 112, 59
-  offset: 0, 0
-  index: -1
+bounds:2,138,112,59
 C_Head_2
-  rotate: false
-  xy: 73, 32
-  size: 110, 11
-  orig: 110, 11
-  offset: 0, 0
-  index: -1
+bounds:73,32,110,11
 C_L_Foot
-  rotate: true
-  xy: 243, 30
-  size: 21, 32
-  orig: 21, 32
-  offset: 0, 0
-  index: -1
+bounds:243,30,21,32
+rotate:90
 C_L_Leg
-  rotate: true
-  xy: 119, 54
-  size: 24, 15
-  orig: 24, 15
-  offset: 0, 0
-  index: -1
+bounds:119,54,24,15
+rotate:90
 C_L_Qian
-  rotate: true
-  xy: 2, 38
-  size: 49, 81
-  orig: 49, 81
-  offset: 0, 0
-  index: -1
+bounds:2,38,49,81
+rotate:90
 C_Men
-  rotate: false
-  xy: 85, 50
-  size: 33, 37
-  orig: 33, 37
-  offset: 0, 0
-  index: -1
+bounds:85,50,33,37
 C_R_Foot
-  rotate: true
-  xy: 115, 9
-  size: 21, 32
-  orig: 21, 32
-  offset: 0, 0
-  index: -1
+bounds:115,9,21,32
+rotate:90
 C_R_Leg
-  rotate: false
-  xy: 149, 15
-  size: 25, 15
-  orig: 25, 15
-  offset: 0, 0
-  index: -1
+bounds:149,15,25,15
 C_R_Qian
-  rotate: true
-  xy: 134, 46
-  size: 49, 81
-  orig: 49, 81
-  offset: 0, 0
-  index: -1
+bounds:134,46,49,81
+rotate:90
 C_SheTou
-  rotate: false
-  xy: 252, 53
-  size: 38, 27
-  orig: 38, 27
-  offset: 0, 0
-  index: -1
+bounds:252,53,38,27
 C_T_Box
-  rotate: false
-  xy: 116, 131
-  size: 136, 50
-  orig: 136, 50
-  offset: 0, 0
-  index: -1
+bounds:116,131,136,50

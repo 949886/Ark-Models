@@ -1,76 +1,28 @@
-
 enemy_1439_dslntf_2.png
-size: 228,228
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:228,228
+filter:Linear,Linear
 C_B_Arm
-  rotate: false
-  xy: 2, 55
-  size: 44, 34
-  orig: 44, 34
-  offset: 0, 0
-  index: -1
+bounds:2,55,44,34
 C_B_Forearm
-  rotate: true
-  xy: 2, 172
-  size: 49, 43
-  orig: 49, 43
-  offset: 0, 0
-  index: -1
+bounds:2,172,49,43
+rotate:90
 C_B_Hand
-  rotate: true
-  xy: 171, 138
-  size: 33, 48
-  orig: 33, 48
-  offset: 0, 0
-  index: -1
+bounds:171,138,33,48
+rotate:90
 C_Body
-  rotate: true
-  xy: 26, 7
-  size: 68, 137
-  orig: 68, 137
-  offset: 0, 0
-  index: -1
+bounds:26,7,68,137
+rotate:90
 C_Body_gj
-  rotate: false
-  xy: 47, 205
-  size: 14, 16
-  orig: 14, 16
-  offset: 0, 0
-  index: -1
+bounds:47,205,14,16
 C_F_Arm
-  rotate: false
-  xy: 2, 5
-  size: 17, 48
-  orig: 17, 48
-  offset: 0, 0
-  index: -1
+bounds:2,5,17,48
 C_F_Forearm
-  rotate: false
-  xy: 172, 173
-  size: 47, 48
-  orig: 47, 48
-  offset: 0, 0
-  index: -1
+bounds:172,173,47,48
 C_F_Hand
-  rotate: true
-  xy: 165, 4
-  size: 39, 52
-  orig: 39, 52
-  offset: 0, 0
-  index: -1
+bounds:165,4,39,52
+rotate:90
 C_Head
-  rotate: false
-  xy: 2, 54
-  size: 169, 168
-  orig: 169, 168
-  offset: 0, 0
-  index: -1
+bounds:2,54,169,168
 C_Tail
-  rotate: true
-  xy: 152, 44
-  size: 91, 68
-  orig: 91, 68
-  offset: 0, 0
-  index: -1
+bounds:152,44,91,68
+rotate:90

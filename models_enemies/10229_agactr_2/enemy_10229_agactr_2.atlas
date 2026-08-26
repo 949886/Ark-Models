@@ -1,454 +1,163 @@
-
 enemy_10229_agactr_2.png
-size: 228,228
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:228,228
+filter:Linear,Linear
 C_Braid_A
-  rotate: false
-  xy: 54, 26
-  size: 27, 57
-  orig: 27, 57
-  offset: 0, 0
-  index: -1
+bounds:54,26,27,57
 C_Braid_B
-  rotate: false
-  xy: 55, 6
-  size: 18, 18
-  orig: 18, 18
-  offset: 0, 0
-  index: -1
+bounds:55,6,18,18
 C_Caro
-  rotate: false
-  xy: 2, 90
-  size: 51, 42
-  orig: 51, 42
-  offset: 0, 0
-  index: -1
+bounds:2,90,51,42
 C_Caro_SB
-  rotate: false
-  xy: 202, 32
-  size: 14, 15
-  orig: 14, 15
-  offset: 0, 0
-  index: -1
+bounds:202,32,14,15
 C_Caro_Top
-  rotate: false
-  xy: 63, 206
-  size: 18, 18
-  orig: 18, 18
-  offset: 0, 0
-  index: -1
+bounds:63,206,18,18
 C_Cloth
-  rotate: 270
-  xy: 2, 134
-  size: 45, 70
-  orig: 45, 70
-  offset: 0, 0
-  index: -1
+bounds:2,134,45,70
+rotate:270
 C_Ear
-  rotate: false
-  xy: 211, 137
-  size: 12, 13
-  orig: 13, 13
-  offset: 0, 0
-  index: -1
+bounds:211,137,12,13
+offsets:0,0,13,13
 C_Face
-  rotate: false
-  xy: 2, 47
-  size: 50, 41
-  orig: 50, 41
-  offset: 0, 0
-  index: -1
+bounds:2,47,50,41
 C_Hair_Back
-  rotate: false
-  xy: 2, 176
-  size: 60, 49
-  orig: 60, 49
-  offset: 0, 0
-  index: -1
+bounds:2,176,60,49
 C_Hair_Cloth
-  rotate: 270
-  xy: 73, 134
-  size: 53, 38
-  orig: 53, 38
-  offset: 0, 0
-  index: -1
+bounds:73,134,53,38
+rotate:270
 C_Hair_F
-  rotate: true
-  xy: 55, 84
-  size: 48, 36
-  orig: 48, 36
-  offset: 0, 0
-  index: -1
+bounds:55,84,48,36
+rotate:90
 C_Hip
-  rotate: false
-  xy: 74, 5
-  size: 45, 25
-  orig: 45, 25
-  offset: 0, 0
-  index: -1
+bounds:74,5,45,25
 C_Knief
-  rotate: true
-  xy: 2, 7
-  size: 38, 51
-  orig: 38, 51
-  offset: 0, 0
-  index: -1
+bounds:2,7,38,51
+rotate:90
 C_L_Arm
-  rotate: true
-  xy: 156, 3
-  size: 25, 22
-  orig: 25, 22
-  offset: 0, 0
-  index: -1
+bounds:156,3,25,22
+rotate:90
 C_L_Bangs
-  rotate: true
-  xy: 145, 146
-  size: 33, 30
-  orig: 33, 30
-  offset: 0, 0
-  index: -1
+bounds:145,146,33,30
+rotate:90
 C_L_Calf
-  rotate: 180
-  xy: 92, 102
-  size: 34, 42
-  orig: 34, 42
-  offset: 0, 0
-  index: -1
+bounds:92,102,34,42
+rotate:180
 C_L_Chest
-  rotate: 180
-  xy: 55, 168
-  size: 38, 37
-  orig: 38, 37
-  offset: 0, 0
-  index: -1
+bounds:55,168,38,37
+rotate:180
 C_L_Ear_S
-  rotate: true
-  xy: 77, 33
-  size: 50, 30
-  orig: 50, 30
-  offset: 0, 0
-  index: -1
+bounds:77,33,50,30
+rotate:90
 C_L_Eye
-  rotate: false
-  xy: 212, 155
-  size: 13, 6
-  orig: 13, 7
-  offset: 0, 1
-  index: -1
+bounds:212,155,13,6
+offsets:0,1,13,7
 C_L_Flo_A
-  rotate: false
-  xy: 179, 199
-  size: 18, 25
-  orig: 18, 25
-  offset: 0, 0
-  index: -1
+bounds:179,199,18,25
 C_L_Flo_B
-  rotate: false
-  xy: 134, 170
-  size: 22, 27
-  orig: 22, 27
-  offset: 0, 0
-  index: -1
+bounds:134,170,22,27
 C_L_Flo_C
-  rotate: false
-  xy: 159, 85
-  size: 20, 24
-  orig: 20, 24
-  offset: 0, 0
-  index: -1
+bounds:159,85,20,24
 C_L_Flo_D
-  rotate: false
-  xy: 180, 3
-  size: 17, 19
-  orig: 17, 19
-  offset: 0, 0
-  index: -1
+bounds:180,3,17,19
 C_L_Flo_E
-  rotate: false
-  xy: 208, 50
-  size: 9, 13
-  orig: 9, 14
-  offset: 0, 1
-  index: -1
+bounds:208,50,9,13
+offsets:0,1,9,14
 C_L_Foot
-  rotate: true
-  xy: 114, 27
-  size: 42, 21
-  orig: 42, 21
-  offset: 0, 0
-  index: -1
+bounds:114,27,42,21
+rotate:90
 C_L_Foot_Flo_A
-  rotate: false
-  xy: 180, 24
-  size: 20, 21
-  orig: 20, 21
-  offset: 0, 0
-  index: -1
+bounds:180,24,20,21
 C_L_Foot_Flo_B
-  rotate: false
-  xy: 176, 159
-  size: 19, 17
-  orig: 19, 17
-  offset: 0, 0
-  index: -1
+bounds:176,159,19,17
 C_L_Foot_Flo_C
-  rotate: true
-  xy: 165, 70
-  size: 13, 14
-  orig: 13, 14
-  offset: 0, 0
-  index: -1
+bounds:165,70,13,14
+rotate:90
 C_L_Forearm
-  rotate: false
-  xy: 173, 112
-  size: 24, 18
-  orig: 24, 18
-  offset: 0, 0
-  index: -1
+bounds:173,112,24,18
 C_L_Hand
-  rotate: false
-  xy: 130, 199
-  size: 26, 24
-  orig: 26, 24
-  offset: 0, 0
-  index: -1
+bounds:130,199,26,24
 C_L_Hand_B
-  rotate: false
-  xy: 214, 118
-  size: 7, 17
-  orig: 7, 17
-  offset: 0, 0
-  index: -1
+bounds:214,118,7,17
 C_L_Leg
-  rotate: false
-  xy: 158, 198
-  size: 19, 26
-  orig: 19, 26
-  offset: 0, 0
-  index: -1
+bounds:158,198,19,26
 C_L_Neck
-  rotate: false
-  xy: 203, 74
-  size: 14, 15
-  orig: 14, 15
-  offset: 0, 0
-  index: -1
+bounds:203,74,14,15
 C_L_Rop_A
-  rotate: 270
-  xy: 208, 163
-  size: 21, 15
-  orig: 21, 15
-  offset: 0, 0
-  index: -1
+bounds:208,163,21,15
+rotate:270
 C_L_Rop_B
-  rotate: 180
-  xy: 132, 30
-  size: 38, 42
-  orig: 38, 42
-  offset: 0, 0
-  index: -1
+bounds:132,30,38,42
+rotate:180
 C_M_Bangs
-  rotate: true
-  xy: 123, 3
-  size: 30, 32
-  orig: 30, 32
-  offset: 0, 0
-  index: -1
+bounds:123,3,30,32
+rotate:90
 C_Mouth
-  rotate: false
-  xy: 38, 221
-  size: 6, 3
-  orig: 6, 3
-  offset: 0, 0
-  index: -1
+bounds:38,221,6,3
 C_R_Arm
-  rotate: false
-  xy: 121, 128
-  size: 22, 30
-  orig: 22, 30
-  offset: 0, 0
-  index: -1
+bounds:121,128,22,30
 C_R_Bangs
-  rotate: true
-  xy: 150, 47
-  size: 24, 35
-  orig: 24, 35
-  offset: 0, 0
-  index: -1
+bounds:150,47,24,35
+rotate:90
 C_R_Calf
-  rotate: true
-  xy: 86, 199
-  size: 25, 42
-  orig: 25, 42
-  offset: 0, 0
-  index: -1
+bounds:86,199,25,42
+rotate:90
 C_R_Ear
-  rotate: false
-  xy: 197, 175
-  size: 13, 22
-  orig: 13, 22
-  offset: 0, 0
-  index: -1
+bounds:197,175,13,22
 C_R_Ear_S
-  rotate: 270
-  xy: 93, 71
-  size: 30, 37
-  orig: 30, 37
-  offset: 0, 0
-  index: -1
+bounds:93,71,30,37
+rotate:270
 C_R_Eye
-  rotate: false
-  xy: 105, 145
-  size: 13, 7
-  orig: 13, 7
-  offset: 0, 0
-  index: -1
+bounds:105,145,13,7
 C_R_Fin_A
-  rotate: 270
-  xy: 199, 110
-  size: 27, 13
-  orig: 27, 13
-  offset: 0, 0
-  index: -1
+bounds:199,110,27,13
+rotate:270
 C_R_Fin_B
-  rotate: false
-  xy: 205, 65
-  size: 20, 7
-  orig: 20, 7
-  offset: 0, 0
-  index: -1
+bounds:205,65,20,7
 C_R_Fin_C
-  rotate: true
-  xy: 136, 35
-  size: 18, 8
-  orig: 18, 8
-  offset: 0, 0
-  index: -1
+bounds:136,35,18,8
+rotate:90
 C_R_Fin_D
-  rotate: true
-  xy: 167, 38
-  size: 14, 10
-  orig: 14, 10
-  offset: 0, 0
-  index: -1
+bounds:167,38,14,10
+rotate:90
 C_R_Flo_A
-  rotate: true
-  xy: 128, 100
-  size: 26, 25
-  orig: 26, 25
-  offset: 0, 0
-  index: -1
+bounds:128,100,26,25
+rotate:90
 C_R_Flo_B
-  rotate: false
-  xy: 132, 73
-  size: 25, 25
-  orig: 25, 25
-  offset: 0, 0
-  index: -1
+bounds:132,73,25,25
 C_R_Flo_C
-  rotate: false
-  xy: 181, 90
-  size: 19, 20
-  orig: 19, 20
-  offset: 0, 0
-  index: -1
+bounds:181,90,19,20
 C_R_Foot
-  rotate: true
-  xy: 112, 159
-  size: 38, 20
-  orig: 38, 20
-  offset: 0, 0
-  index: -1
+bounds:112,159,38,20
+rotate:90
 C_R_Foot_Flo_A
-  rotate: false
-  xy: 95, 189
-  size: 10, 10
-  orig: 10, 10
-  offset: 0, 0
-  index: -1
+bounds:95,189,10,10
 C_R_Foot_Flo_B
-  rotate: true
-  xy: 199, 6
-  size: 16, 14
-  orig: 16, 14
-  offset: 0, 0
-  index: -1
+bounds:199,6,16,14
+rotate:90
 C_R_Forearm
-  rotate: true
-  xy: 155, 111
-  size: 35, 17
-  orig: 35, 17
-  offset: 0, 0
-  index: -1
+bounds:155,111,35,17
+rotate:90
 C_R_Hand_B
-  rotate: true
-  xy: 194, 136
-  size: 27, 16
-  orig: 27, 16
-  offset: 0, 0
-  index: -1
+bounds:194,136,27,16
+rotate:90
 C_R_Leg
-  rotate: 270
-  xy: 167, 178
-  size: 18, 26
-  orig: 18, 26
-  offset: 0, 0
-  index: -1
+bounds:167,178,18,26
+rotate:270
 C_Rab
-  rotate: true
-  xy: 199, 207
-  size: 17, 16
-  orig: 17, 17
-  offset: 0, 1
-  index: -1
+bounds:199,207,17,16
+offsets:0,1,17,17
+rotate:90
 C_Rab_L
-  rotate: false
-  xy: 52, 217
-  size: 7, 7
-  orig: 7, 7
-  offset: 0, 0
-  index: -1
+bounds:52,217,7,7
 C_Rab_R
-  rotate: false
-  xy: 66, 159
-  size: 6, 7
-  orig: 6, 7
-  offset: 0, 0
-  index: -1
+bounds:66,159,6,7
 C_Shoulder_Flo_A
-  rotate: false
-  xy: 173, 132
-  size: 19, 24
-  orig: 20, 24
-  offset: 0, 0
-  index: -1
+bounds:173,132,19,24
+offsets:0,0,20,24
 C_Shoulder_Flo_B
-  rotate: false
-  xy: 181, 67
-  size: 20, 21
-  orig: 20, 21
-  offset: 0, 0
-  index: -1
+bounds:181,67,20,21
 C_Shoulder_Flo_C
-  rotate: false
-  xy: 187, 49
-  size: 19, 16
-  orig: 19, 16
-  offset: 0, 0
-  index: -1
+bounds:187,49,19,16
 C_Shoulder_Flo_D
-  rotate: false
-  xy: 212, 192
-  size: 13, 13
-  orig: 13, 13
-  offset: 0, 0
-  index: -1
+bounds:212,192,13,13
 C_Tail
-  rotate: false
-  xy: 202, 91
-  size: 17, 17
-  orig: 17, 17
-  offset: 0, 0
-  index: -1
+bounds:202,91,17,17

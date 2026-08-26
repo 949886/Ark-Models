@@ -1,188 +1,64 @@
-
 enemy_1078_sotisc.png
-size: 256,256
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:256,256
+filter:Linear,Linear
 Bag_A
-  rotate: true
-  xy: 21, 2
-  size: 16, 14
-  orig: 16, 14
-  offset: 0, 0
-  index: -1
+bounds:21,2,16,14
+rotate:90
 Bag_B
-  rotate: true
-  xy: 138, 180
-  size: 18, 19
-  orig: 18, 19
-  offset: 0, 0
-  index: -1
+bounds:138,180,18,19
+rotate:90
 Bag_C
-  rotate: false
-  xy: 2, 2
-  size: 17, 16
-  orig: 17, 16
-  offset: 0, 0
-  index: -1
+bounds:2,2,17,16
 Head
-  rotate: false
-  xy: 2, 20
-  size: 55, 59
-  orig: 55, 59
-  offset: 0, 0
-  index: -1
+bounds:2,20,55,59
 Hood_A
-  rotate: true
-  xy: 2, 81
-  size: 80, 64
-  orig: 80, 64
-  offset: 0, 0
-  index: -1
+bounds:2,81,80,64
+rotate:90
 Hood_B
-  rotate: true
-  xy: 79, 163
-  size: 35, 57
-  orig: 35, 57
-  offset: 0, 0
-  index: -1
+bounds:79,163,35,57
+rotate:90
 L_Arm
-  rotate: true
-  xy: 142, 92
-  size: 27, 32
-  orig: 27, 32
-  offset: 0, 0
-  index: -1
+bounds:142,92,27,32
+rotate:90
 L_Calf
-  rotate: false
-  xy: 68, 104
-  size: 43, 57
-  orig: 43, 57
-  offset: 0, 0
-  index: -1
+bounds:68,104,43,57
 L_Fingers
-  rotate: false
-  xy: 113, 79
-  size: 27, 26
-  orig: 27, 26
-  offset: 0, 0
-  index: -1
+bounds:113,79,27,26
 L_Foot
-  rotate: true
-  xy: 188, 125
-  size: 44, 35
-  orig: 44, 35
-  offset: 0, 0
-  index: -1
+bounds:188,125,44,35
+rotate:90
 L_Forearm
-  rotate: false
-  xy: 213, 180
-  size: 32, 35
-  orig: 32, 35
-  offset: 0, 0
-  index: -1
+bounds:213,180,32,35
 L_Hand
-  rotate: false
-  xy: 142, 63
-  size: 30, 27
-  orig: 30, 27
-  offset: 0, 0
-  index: -1
+bounds:142,63,30,27
 L_Kneecap
-  rotate: false
-  xy: 176, 95
-  size: 24, 24
-  orig: 24, 24
-  offset: 0, 0
-  index: -1
+bounds:176,95,24,24
 L_Leg
-  rotate: false
-  xy: 225, 143
-  size: 29, 35
-  orig: 29, 35
-  offset: 0, 0
-  index: -1
+bounds:225,143,29,35
 R_Arm
-  rotate: true
-  xy: 59, 13
-  size: 30, 36
-  orig: 30, 36
-  offset: 0, 0
-  index: -1
+bounds:59,13,30,36
+rotate:90
 R_Calf
-  rotate: true
-  xy: 159, 171
-  size: 44, 52
-  orig: 44, 52
-  offset: 0, 0
-  index: -1
+bounds:159,171,44,52
+rotate:90
 R_Foot
-  rotate: false
-  xy: 59, 45
-  size: 37, 33
-  orig: 37, 33
-  offset: 0, 0
-  index: -1
+bounds:59,45,37,33
 R_Forearm
-  rotate: false
-  xy: 98, 48
-  size: 29, 29
-  orig: 29, 29
-  offset: 0, 0
-  index: -1
+bounds:98,48,29,29
 R_Hand
-  rotate: false
-  xy: 225, 111
-  size: 29, 30
-  orig: 29, 30
-  offset: 0, 0
-  index: -1
+bounds:225,111,29,30
 R_Kneecap
-  rotate: false
-  xy: 98, 22
-  size: 24, 24
-  orig: 24, 24
-  offset: 0, 0
-  index: -1
+bounds:98,22,24,24
 R_Leg
-  rotate: true
-  xy: 68, 80
-  size: 22, 40
-  orig: 22, 40
-  offset: 0, 0
-  index: -1
+bounds:68,80,22,40
+rotate:90
 Ribbon
-  rotate: false
-  xy: 113, 107
-  size: 27, 54
-  orig: 27, 54
-  offset: 0, 0
-  index: -1
+bounds:113,107,27,54
 Scarf
-  rotate: false
-  xy: 159, 217
-  size: 73, 37
-  orig: 73, 37
-  offset: 0, 0
-  index: -1
+bounds:159,217,73,37
 Vest
-  rotate: false
-  xy: 142, 121
-  size: 44, 48
-  orig: 44, 48
-  offset: 0, 0
-  index: -1
+bounds:142,121,44,48
 Waist
-  rotate: false
-  xy: 2, 163
-  size: 75, 91
-  orig: 75, 91
-  offset: 0, 0
-  index: -1
+bounds:2,163,75,91
 Weapon
-  rotate: false
-  xy: 79, 200
-  size: 78, 54
-  orig: 78, 54
-  offset: 0, 0
-  index: -1
+bounds:79,200,78,54

@@ -1,34 +1,14 @@
-
 enemy_1435_dsflys_2.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 C_Body
-  rotate: false
-  xy: 2, 41
-  size: 55, 106
-  orig: 55, 106
-  offset: 0, 0
-  index: -1
+bounds:2,41,55,106
 C_Eye
-  rotate: false
-  xy: 2, 22
-  size: 18, 18
-  orig: 18, 19
-  offset: 0, 0
-  index: -1
+bounds:2,22,18,18
+offsets:0,0,18,19
 C_L_Wing
-  rotate: true
-  xy: 43, 60
-  size: 79, 68
-  orig: 79, 68
-  offset: 0, 0
-  index: -1
+bounds:43,60,79,68
+rotate:90
 C_R_Wing
-  rotate: 180
-  xy: 42, 3
-  size: 72, 73
-  orig: 72, 73
-  offset: 0, 0
-  index: -1
+bounds:42,3,72,73
+rotate:180

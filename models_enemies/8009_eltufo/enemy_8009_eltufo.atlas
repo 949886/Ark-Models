@@ -1,279 +1,95 @@
-
 enemy_8009_eltufo.png
-size: 228,228
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:228,228
+filter:Linear,Linear
 ArmB_A
-  rotate: false
-  xy: 57, 89
-  size: 52, 47
-  orig: 52, 47
-  offset: 0, 0
-  index: -1
+bounds:57,89,52,47
 ArmB_B
-  rotate: false
-  xy: 111, 81
-  size: 53, 45
-  orig: 53, 45
-  offset: 0, 0
-  index: -1
+bounds:111,81,53,45
 ArmB_C
-  rotate: true
-  xy: 109, 24
-  size: 18, 42
-  orig: 18, 42
-  offset: 0, 0
-  index: -1
+bounds:109,24,18,42
+rotate:90
 ArmF_A
-  rotate: 180
-  xy: 204, 39
-  size: 22, 44
-  orig: 50, 44
-  offset: 0, 0
-  index: -1
+bounds:204,39,22,44
+offsets:0,0,50,44
+rotate:180
 ArmF_B
-  rotate: false
-  xy: 2, 89
-  size: 53, 47
-  orig: 53, 47
-  offset: 0, 0
-  index: -1
+bounds:2,89,53,47
 ArmF_C
-  rotate: false
-  xy: 112, 164
-  size: 85, 51
-  orig: 85, 51
-  offset: 0, 0
-  index: -1
+bounds:112,164,85,51
 AxleB_A
-  rotate: false
-  xy: 2, 165
-  size: 14, 8
-  orig: 14, 8
-  offset: 0, 0
-  index: -1
+bounds:2,165,14,8
 AxleB_B
-  rotate: false
-  xy: 18, 165
-  size: 14, 8
-  orig: 14, 8
-  offset: 0, 0
-  index: -1
+bounds:18,165,14,8
 AxleB_C
-  rotate: false
-  xy: 18, 165
-  size: 14, 8
-  orig: 14, 8
-  offset: 0, 0
-  index: -1
+bounds:18,165,14,8
 AxleF_A
-  rotate: false
-  xy: 18, 165
-  size: 14, 8
-  orig: 14, 8
-  offset: 0, 0
-  index: -1
+bounds:18,165,14,8
 AxleF_B
-  rotate: false
-  xy: 18, 165
-  size: 14, 8
-  orig: 14, 8
-  offset: 0, 0
-  index: -1
+bounds:18,165,14,8
 AxleF_C
-  rotate: false
-  xy: 18, 165
-  size: 14, 8
-  orig: 14, 8
-  offset: 0, 0
-  index: -1
+bounds:18,165,14,8
 Base
-  rotate: false
-  xy: 138, 59
-  size: 64, 20
-  orig: 64, 20
-  offset: 0, 0
-  index: -1
+bounds:138,59,64,20
 Body
-  rotate: false
-  xy: 166, 85
-  size: 57, 42
-  orig: 57, 42
-  offset: 0, 0
-  index: -1
+bounds:166,85,57,42
 Box
-  rotate: false
-  xy: 2, 175
-  size: 109, 41
-  orig: 109, 41
-  offset: 0, 0
-  index: -1
+bounds:2,175,109,41
 Box_Box
-  rotate: false
-  xy: 2, 175
-  size: 109, 41
-  orig: 109, 41
-  offset: 0, 0
-  index: -1
+bounds:2,175,109,41
 Box_Inside
-  rotate: false
-  xy: 43, 45
-  size: 93, 16
-  orig: 93, 16
-  offset: 0, 0
-  index: -1
+bounds:43,45,93,16
 Box_Lid
-  rotate: false
-  xy: 2, 138
-  size: 111, 24
-  orig: 111, 24
-  offset: 0, 0
-  index: -1
+bounds:2,138,111,24
 Lid
-  rotate: false
-  xy: 2, 138
-  size: 111, 24
-  orig: 111, 24
-  offset: 0, 0
-  index: -1
+bounds:2,138,111,24
 Box_LockA
-  rotate: false
-  xy: 62, 7
-  size: 28, 21
-  orig: 28, 21
-  offset: 0, 0
-  index: -1
+bounds:62,7,28,21
 LockA
-  rotate: false
-  xy: 62, 7
-  size: 28, 21
-  orig: 28, 21
-  offset: 0, 0
-  index: -1
+bounds:62,7,28,21
 Box_LockB
-  rotate: true
-  xy: 193, 128
-  size: 16, 22
-  orig: 16, 22
-  offset: 0, 0
-  index: -1
+bounds:193,128,16,22
+rotate:90
 Box_LockC
-  rotate: true
-  xy: 2, 3
-  size: 16, 23
-  orig: 16, 23
-  offset: 0, 0
-  index: -1
+bounds:2,3,16,23
+rotate:90
 Box_LockD
-  rotate: false
-  xy: 2, 21
-  size: 29, 21
-  orig: 29, 21
-  offset: 0, 0
-  index: -1
+bounds:2,21,29,21
 FrameA
-  rotate: false
-  xy: 115, 128
-  size: 76, 35
-  orig: 76, 35
-  offset: 0, 0
-  index: -1
+bounds:115,128,76,35
 FrameB
-  rotate: true
-  xy: 32, 6
-  size: 22, 27
-  orig: 22, 27
-  offset: 0, 0
-  index: -1
+bounds:32,6,22,27
+rotate:90
 FunB_A
-  rotate: false
-  xy: 62, 66
-  size: 72, 13
-  orig: 72, 13
-  offset: 0, 0
-  index: -1
+bounds:62,66,72,13
 FunB_B
-  rotate: true
-  xy: 199, 146
-  size: 69, 12
-  orig: 69, 12
-  offset: 0, 0
-  index: -1
+bounds:199,146,69,12
+rotate:90
 FunB_C
-  rotate: true
-  xy: 213, 146
-  size: 69, 12
-  orig: 69, 12
-  offset: 0, 0
-  index: -1
+bounds:213,146,69,12
+rotate:90
 FunF_A
-  rotate: false
-  xy: 138, 44
-  size: 64, 13
-  orig: 64, 13
-  offset: 0, 0
-  index: -1
+bounds:138,44,64,13
 FunF_B
-  rotate: false
-  xy: 43, 30
-  size: 64, 13
-  orig: 64, 13
-  offset: 0, 0
-  index: -1
+bounds:43,30,64,13
 FunF_C
-  rotate: false
-  xy: 43, 30
-  size: 64, 13
-  orig: 64, 13
-  offset: 0, 0
-  index: -1
+bounds:43,30,64,13
 Gun
-  rotate: false
-  xy: 2, 44
-  size: 59, 45
-  orig: 80, 64
-  offset: 21, 19
-  index: -1
+bounds:2,44,59,45
+offsets:21,19,80,64
 LightA
-  rotate: false
-  xy: 153, 16
-  size: 26, 26
-  orig: 28, 27
-  offset: 1, 0
-  index: -1
+bounds:153,16,26,26
+offsets:1,0,28,27
 LightB
-  rotate: false
-  xy: 153, 16
-  size: 26, 26
-  orig: 28, 27
-  offset: 1, 0
-  index: -1
+bounds:153,16,26,26
+offsets:1,0,28,27
 LightC
-  rotate: false
-  xy: 153, 16
-  size: 26, 26
-  orig: 28, 27
-  offset: 1, 0
-  index: -1
+bounds:153,16,26,26
+offsets:1,0,28,27
 LockB
-  rotate: true
-  xy: 92, 6
-  size: 16, 22
-  orig: 16, 22
-  offset: 0, 0
-  index: -1
+bounds:92,6,16,22
+rotate:90
 LockC
-  rotate: true
-  xy: 116, 7
-  size: 16, 23
-  orig: 16, 23
-  offset: 0, 0
-  index: -1
+bounds:116,7,16,23
+rotate:90
 LockD
-  rotate: false
-  xy: 181, 16
-  size: 29, 21
-  orig: 29, 21
-  offset: 0, 0
-  index: -1
+bounds:181,16,29,21

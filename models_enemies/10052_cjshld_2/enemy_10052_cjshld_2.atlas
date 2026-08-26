@@ -1,83 +1,33 @@
-
 enemy_10052_cjshld_2.png
-size: 328,328
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:328,328
+filter:Linear,Linear
 Body_A
-  rotate: true
-  xy: 2, 7
-  size: 50, 49
-  orig: 50, 49
-  offset: 0, 0
-  index: -1
+bounds:2,7,50,49
+rotate:90
 Body_B
-  rotate: 270
-  xy: 52, 3
-  size: 34, 39
-  orig: 34, 39
-  offset: 0, 0
-  index: -1
+bounds:52,3,34,39
+rotate:270
 Body_E
-  rotate: 270
-  xy: 52, 3
-  size: 34, 39
-  orig: 34, 39
-  offset: 0, 0
-  index: -1
+bounds:52,3,34,39
+rotate:270
 Body_C
-  rotate: false
-  xy: 112, 42
-  size: 99, 63
-  orig: 99, 68
-  offset: 0, 2
-  index: -1
+bounds:112,42,99,63
+offsets:0,2,99,68
 Body_D
-  rotate: 180
-  xy: 99, 4
-  size: 40, 49
-  orig: 40, 49
-  offset: 0, 0
-  index: -1
+bounds:99,4,40,49
+rotate:180
 Body_F
-  rotate: true
-  xy: 2, 29
-  size: 76, 108
-  orig: 76, 108
-  offset: 0, 0
-  index: -1
+bounds:2,29,76,108
+rotate:90
 Head_A
-  rotate: true
-  xy: 140, 5
-  size: 26, 47
-  orig: 26, 47
-  offset: 0, 0
-  index: -1
+bounds:140,5,26,47
+rotate:90
 Head_B
-  rotate: true
-  xy: 248, 5
-  size: 25, 47
-  orig: 25, 47
-  offset: 0, 0
-  index: -1
+bounds:248,5,25,47
+rotate:90
 Head_C
-  rotate: false
-  xy: 209, 30
-  size: 89, 74
-  orig: 89, 74
-  offset: 0, 0
-  index: -1
+bounds:209,30,89,74
 Weapon_A
-  rotate: false
-  xy: 150, 106
-  size: 136, 211
-  orig: 136, 211
-  offset: 0, 0
-  index: -1
+bounds:150,106,136,211
 Weapon_B
-  rotate: false
-  xy: 2, 107
-  size: 146, 210
-  orig: 146, 210
-  offset: 0, 0
-  index: -1
+bounds:2,107,146,210

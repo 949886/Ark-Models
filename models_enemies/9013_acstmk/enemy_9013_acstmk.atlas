@@ -1,111 +1,37 @@
-
 enemy_9013_acstmk.png
-size: 716,716
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:716,716
+filter:Linear,Linear
 Body
-  rotate: false
-  xy: 293, 315
-  size: 240, 325
-  orig: 240, 325
-  offset: 0, 0
-  index: -1
+bounds:293,315,240,325
 Cannon
-  rotate: false
-  xy: 2, 314
-  size: 290, 326
-  orig: 290, 326
-  offset: 0, 0
-  index: -1
+bounds:2,314,290,326
 ClothA
-  rotate: false
-  xy: 360, 3
-  size: 211, 131
-  orig: 211, 131
-  offset: 0, 0
-  index: -1
+bounds:360,3,211,131
 ClothB
-  rotate: false
-  xy: 684, 384
-  size: 29, 116
-  orig: 29, 116
-  offset: 0, 0
-  index: -1
+bounds:684,384,29,116
 Ear
-  rotate: false
-  xy: 535, 389
-  size: 79, 78
-  orig: 79, 78
-  offset: 0, 0
-  index: -1
+bounds:535,389,79,78
 Eye
-  rotate: false
-  xy: 213, 26
-  size: 49, 91
-  orig: 49, 91
-  offset: 0, 0
-  index: -1
+bounds:213,26,49,91
 EyeB
-  rotate: false
-  xy: 616, 415
-  size: 52, 52
-  orig: 52, 52
-  offset: 0, 0
-  index: -1
+bounds:616,415,52,52
 Head
-  rotate: false
-  xy: 535, 469
-  size: 155, 170
-  orig: 155, 170
-  offset: 0, 0
-  index: -1
+bounds:535,469,155,170
 L_Shoulder
-  rotate: true
-  xy: 408, 151
-  size: 242, 305
-  orig: 242, 305
-  offset: 0, 0
-  index: -1
+bounds:408,151,242,305
+rotate:90
 L_Shoulder_Dcrt
-  rotate: false
-  xy: 346, 238
-  size: 29, 75
-  orig: 29, 75
-  offset: 0, 0
-  index: -1
+bounds:346,238,29,75
 Leg_L
-  rotate: false
-  xy: 2, 166
-  size: 224, 146
-  orig: 224, 146
-  offset: 0, 0
-  index: -1
+bounds:2,166,224,146
 Leg_R
-  rotate: false
-  xy: 228, 227
-  size: 116, 85
-  orig: 116, 85
-  offset: 0, 0
-  index: -1
+bounds:228,227,116,85
 R_ShoulderA
-  rotate: true
-  xy: 228, 119
-  size: 105, 213
-  orig: 105, 213
-  offset: 0, 0
-  index: -1
+bounds:228,119,105,213
+rotate:90
 R_ShoulderB
-  rotate: true
-  xy: 558, 66
-  size: 99, 156
-  orig: 99, 156
-  offset: 0, 0
-  index: -1
+bounds:558,66,99,156
+rotate:90
 R_Upperarm
-  rotate: true
-  xy: 2, 65
-  size: 99, 210
-  orig: 99, 210
-  offset: 0, 0
-  index: -1
+bounds:2,65,99,210
+rotate:90

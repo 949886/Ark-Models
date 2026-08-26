@@ -1,216 +1,77 @@
-
 enemy_1332_cbterm_2.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 C_Bag
-  rotate: false
-  xy: 306, 328
-  size: 38, 29
-  orig: 38, 29
-  offset: 0, 0
-  index: -1
+bounds:306,328,38,29
 C_Chest
-  rotate: 180
-  xy: 100, 444
-  size: 88, 59
-  orig: 88, 59
-  offset: 0, 0
-  index: -1
+bounds:100,444,88,59
+rotate:180
 C_Chest_Borken
-  rotate: false
-  xy: 2, 444
-  size: 98, 59
-  orig: 98, 59
-  offset: 0, 0
-  index: -1
+bounds:2,444,98,59
 C_Chest_L
-  rotate: false
-  xy: 214, 368
-  size: 51, 36
-  orig: 51, 36
-  offset: 0, 0
-  index: -1
+bounds:214,368,51,36
 C_Chest_R
-  rotate: false
-  xy: 218, 330
-  size: 36, 34
-  orig: 36, 34
-  offset: 0, 0
-  index: -1
+bounds:218,330,36,34
 C_Crack
-  rotate: true
-  xy: 338, 402
-  size: 46, 52
-  orig: 61, 63
-  offset: 8, 4
-  index: -1
+bounds:338,402,46,52
+offsets:8,4,61,63
+rotate:90
 C_Head
-  rotate: false
-  xy: 264, 444
-  size: 97, 58
-  orig: 97, 58
-  offset: 0, 0
-  index: -1
+bounds:264,444,97,58
 C_L_Arm
-  rotate: true
-  xy: 363, 450
-  size: 53, 68
-  orig: 53, 68
-  offset: 0, 0
-  index: -1
+bounds:363,450,53,68
+rotate:90
 C_L_Calf
-  rotate: true
-  xy: 346, 351
-  size: 50, 41
-  orig: 50, 41
-  offset: 0, 0
-  index: -1
+bounds:346,351,50,41
+rotate:90
 C_L_Calf_A
-  rotate: true
-  xy: 2, 328
-  size: 45, 40
-  orig: 45, 40
-  offset: 0, 0
-  index: -1
+bounds:2,328,45,40
+rotate:90
 C_L_Foot
-  rotate: false
-  xy: 44, 337
-  size: 58, 22
-  orig: 58, 22
-  offset: 0, 0
-  index: -1
+bounds:44,337,58,22
 C_L_Forearm
-  rotate: false
-  xy: 36, 360
-  size: 52, 36
-  orig: 52, 36
-  offset: 0, 0
-  index: -1
+bounds:36,360,52,36
 C_L_Hand
-  rotate: false
-  xy: 432, 410
-  size: 66, 44
-  orig: 66, 44
-  offset: 0, 0
-  index: -1
+bounds:432,410,66,44
 C_L_Knee
-  rotate: false
-  xy: 415, 338
-  size: 32, 27
-  orig: 32, 27
-  offset: 0, 0
-  index: -1
+bounds:415,338,32,27
 C_L_Leg
-  rotate: 270
-  xy: 48, 398
-  size: 51, 53
-  orig: 51, 53
-  offset: 0, 0
-  index: -1
+bounds:48,398,51,53
+rotate:270
 C_L_Shoulder
-  rotate: false
-  xy: 158, 400
-  size: 67, 42
-  orig: 67, 42
-  offset: 0, 0
-  index: -1
+bounds:158,400,67,42
 C_Light
-  rotate: false
-  xy: 449, 336
-  size: 22, 29
-  orig: 22, 29
-  offset: 0, 0
-  index: -1
+bounds:449,336,22,29
 C_Pelvic
-  rotate: false
-  xy: 141, 354
-  size: 75, 29
-  orig: 75, 29
-  offset: 0, 0
-  index: -1
+bounds:141,354,75,29
 C_R_Arm
-  rotate: true
-  xy: 432, 455
-  size: 48, 69
-  orig: 48, 69
-  offset: 0, 0
-  index: -1
+bounds:432,455,48,69
+rotate:90
 C_R_Calf
-  rotate: false
-  xy: 258, 329
-  size: 47, 39
-  orig: 47, 39
-  offset: 0, 0
-  index: -1
+bounds:258,329,47,39
 C_R_Calf_A
-  rotate: true
-  xy: 303, 359
-  size: 44, 44
-  orig: 44, 44
-  offset: 0, 0
-  index: -1
+bounds:303,359,44,44
+rotate:90
 C_R_Foot
-  rotate: false
-  xy: 103, 331
-  size: 59, 22
-  orig: 59, 22
-  offset: 0, 0
-  index: -1
+bounds:103,331,59,22
 C_R_Forearm
-  rotate: false
-  xy: 88, 363
-  size: 51, 36
-  orig: 51, 36
-  offset: 0, 0
-  index: -1
+bounds:88,363,51,36
 C_R_Hand
-  rotate: false
-  xy: 103, 400
-  size: 53, 42
-  orig: 53, 42
-  offset: 0, 0
-  index: -1
+bounds:103,400,53,42
 C_R_Knee
-  rotate: false
-  xy: 381, 329
-  size: 32, 27
-  orig: 32, 27
-  offset: 0, 0
-  index: -1
+bounds:381,329,32,27
 C_R_Leg
-  rotate: true
-  xy: 255, 400
-  size: 46, 53
-  orig: 46, 53
-  offset: 0, 0
-  index: -1
+bounds:255,400,46,53
+rotate:90
 C_R_Shoulder
-  rotate: true
-  xy: 2, 392
-  size: 50, 38
-  orig: 50, 38
-  offset: 0, 0
-  index: -1
+bounds:2,392,50,38
+rotate:90
 C_Skirt_L
-  rotate: true
-  xy: 392, 366
-  size: 42, 45
-  orig: 42, 45
-  offset: 0, 0
-  index: -1
+bounds:392,366,42,45
+rotate:90
 C_Skirt_R
-  rotate: true
-  xy: 439, 366
-  size: 42, 45
-  orig: 42, 45
-  offset: 0, 0
-  index: -1
+bounds:439,366,42,45
+rotate:90
 C_Waist
-  rotate: 180
-  xy: 190, 443
-  size: 73, 59
-  orig: 73, 59
-  offset: 0, 0
-  index: -1
+bounds:190,443,73,59
+rotate:180

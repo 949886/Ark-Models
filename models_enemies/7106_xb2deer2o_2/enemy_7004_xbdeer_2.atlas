@@ -1,209 +1,81 @@
-
 enemy_7004_xbdeer_2.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 C_Body
-  rotate: false
-  xy: 2, 267
-  size: 242, 154
-  orig: 246, 154
-  offset: 4, 0
-  index: -1
+bounds:2,267,242,154
+offsets:4,0,246,154
 C_BodyFlower
-  rotate: false
-  xy: 238, 241
-  size: 107, 82
-  orig: 107, 82
-  offset: 0, 0
-  index: -1
+bounds:238,241,107,82
 C_Ear_L
-  rotate: false
-  xy: 155, 124
-  size: 81, 66
-  orig: 81, 66
-  offset: 0, 0
-  index: -1
+bounds:155,124,81,66
 C_Ear_R
-  rotate: false
-  xy: 363, 252
-  size: 51, 61
-  orig: 62, 61
-  offset: 11, 0
-  index: -1
+bounds:363,252,51,61
+offsets:11,0,62,61
 C_Eye
-  rotate: false
-  xy: 69, 399
-  size: 26, 22
-  orig: 26, 22
-  offset: 0, 0
-  index: -1
+bounds:69,399,26,22
 C_EyeLight
-  rotate: false
-  xy: 30, 378
-  size: 8, 8
-  orig: 8, 8
-  offset: 0, 0
-  index: -1
+bounds:30,378,8,8
 C_Eye_Off
-  rotate: false
-  xy: 2, 370
-  size: 26, 16
-  orig: 26, 16
-  offset: 0, 0
-  index: -1
+bounds:2,370,26,16
 C_Foot_A
-  rotate: true
-  xy: 213, 170
-  size: 68, 110
-  orig: 68, 110
-  offset: 0, 0
-  index: -1
+bounds:213,170,68,110
+rotate:90
 C_Foot_Ab
-  rotate: false
-  xy: 69, 101
-  size: 44, 32
-  orig: 44, 32
-  offset: 0, 0
-  index: -1
+bounds:69,101,44,32
 C_Foot_Ac
-  rotate: false
-  xy: 208, 234
-  size: 26, 31
-  orig: 26, 31
-  offset: 0, 0
-  index: -1
+bounds:208,234,26,31
 C_Foot_Ad
-  rotate: false
-  xy: 367, 166
-  size: 41, 59
-  orig: 41, 60
-  offset: 0, 1
-  index: -1
+bounds:367,166,41,59
+offsets:0,1,41,60
 C_Foot_Ae
-  rotate: 180
-  xy: 343, 326
-  size: 73, 95
-  orig: 73, 95
-  offset: 0, 0
-  index: -1
+bounds:343,326,73,95
+rotate:180
 C_Foot_B
-  rotate: true
-  xy: 109, 185
-  size: 84, 102
-  orig: 84, 102
-  offset: 0, 0
-  index: -1
+bounds:109,185,84,102
+rotate:90
 C_Foot_Bb
-  rotate: true
-  xy: 196, 375
-  size: 46, 42
-  orig: 46, 42
-  offset: 0, 0
-  index: -1
+bounds:196,375,46,42
+rotate:90
 C_Foot_Bc
-  rotate: false
-  xy: 39, 99
-  size: 26, 26
-  orig: 26, 26
-  offset: 0, 0
-  index: -1
+bounds:39,99,26,26
 C_Foot_Bd
-  rotate: true
-  xy: 264, 124
-  size: 52, 74
-  orig: 52, 74
-  offset: 0, 0
-  index: -1
+bounds:264,124,52,74
+rotate:90
 C_Foot_C
-  rotate: true
-  xy: 77, 125
-  size: 58, 74
-  orig: 67, 114
-  offset: 9, 0
-  index: -1
+bounds:77,125,58,74
+offsets:9,0,67,114
+rotate:90
 C_Foot_Cb
-  rotate: false
-  xy: 2, 98
-  size: 35, 33
-  orig: 35, 33
-  offset: 0, 0
-  index: -1
+bounds:2,98,35,33
 C_Foot_Cc
-  rotate: false
-  xy: 377, 108
-  size: 36, 57
-  orig: 37, 61
-  offset: 1, 0
-  index: -1
+bounds:377,108,36,57
+offsets:1,0,37,61
 C_Foot_Cd
-  rotate: false
-  xy: 371, 222
-  size: 48, 46
-  orig: 48, 71
-  offset: 0, 0
-  index: -1
+bounds:371,222,48,46
+offsets:0,0,48,71
 C_Foot_D
-  rotate: 270
-  xy: 313, 181
-  size: 71, 57
-  orig: 73, 105
-  offset: 0, 0
-  index: -1
+bounds:313,181,71,57
+offsets:0,0,73,105
+rotate:270
 C_Foot_Db
-  rotate: 180
-  xy: 139, 99
-  size: 42, 37
-  orig: 42, 37
-  offset: 0, 0
-  index: -1
+bounds:139,99,42,37
+rotate:180
 C_Foot_Dc
-  rotate: 270
-  xy: 237, 104
-  size: 54, 61
-  orig: 54, 62
-  offset: 0, 1
-  index: -1
+bounds:237,104,54,61
+offsets:0,1,54,62
+rotate:270
 C_Head
-  rotate: 270
-  xy: 245, 324
-  size: 98, 97
-  orig: 98, 97
-  offset: 0, 0
-  index: -1
+bounds:245,324,98,97
+rotate:270
 C_Horn
-  rotate: true
-  xy: 2, 203
-  size: 70, 105
-  orig: 70, 105
-  offset: 0, 0
-  index: -1
+bounds:2,203,70,105
+rotate:90
 C_Horn_B
-  rotate: false
-  xy: 2, 133
-  size: 73, 68
-  orig: 73, 68
-  offset: 0, 0
-  index: -1
+bounds:2,133,73,68
 C_Horn_C
-  rotate: true
-  xy: 2, 388
-  size: 33, 65
-  orig: 33, 65
-  offset: 0, 0
-  index: -1
+bounds:2,388,33,65
+rotate:90
 C_Tail
-  rotate: false
-  xy: 324, 111
-  size: 50, 74
-  orig: 50, 74
-  offset: 0, 0
-  index: -1
+bounds:324,111,50,74
 C_Tongue
-  rotate: false
-  xy: 142, 257
-  size: 19, 21
-  orig: 19, 21
-  offset: 0, 0
-  index: -1
+bounds:142,257,19,21

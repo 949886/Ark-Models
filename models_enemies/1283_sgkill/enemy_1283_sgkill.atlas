@@ -1,195 +1,74 @@
-
 enemy_1283_sgkill.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 C_Chest
-  rotate: true
-  xy: 77, 315
-  size: 66, 52
-  orig: 66, 52
-  offset: 0, 0
-  index: -1
+bounds:77,315,66,52
+rotate:90
 C_Head
-  rotate: false
-  xy: 136, 363
-  size: 81, 71
-  orig: 81, 71
-  offset: 0, 0
-  index: -1
+bounds:136,363,81,71
 C_Hip
-  rotate: false
-  xy: 2, 301
-  size: 73, 38
-  orig: 73, 38
-  offset: 0, 0
-  index: -1
+bounds:2,301,73,38
 C_L_Arm
-  rotate: true
-  xy: 240, 387
-  size: 34, 52
-  orig: 34, 52
-  offset: 0, 0
-  index: -1
+bounds:240,387,34,52
+rotate:90
 C_L_Foot
-  rotate: true
-  xy: 485, 470
-  size: 40, 23
-  orig: 40, 23
-  offset: 0, 0
-  index: -1
+bounds:485,470,40,23
+rotate:90
 C_L_Forearm
-  rotate: false
-  xy: 459, 334
-  size: 50, 46
-  orig: 50, 46
-  offset: 0, 0
-  index: -1
+bounds:459,334,50,46
 C_L_Hand
-  rotate: false
-  xy: 338, 353
-  size: 35, 31
-  orig: 35, 31
-  offset: 0, 0
-  index: -1
+bounds:338,353,35,31
 C_L_Leg
-  rotate: true
-  xy: 470, 382
-  size: 44, 40
-  orig: 44, 40
-  offset: 0, 0
-  index: -1
+bounds:470,382,44,40
+rotate:90
 C_L_Skirt
-  rotate: true
-  xy: 136, 457
-  size: 53, 102
-  orig: 53, 102
-  offset: 0, 0
-  index: -1
+bounds:136,457,53,102
+rotate:90
 C_L_Thigh
-  rotate: true
-  xy: 340, 386
-  size: 58, 63
-  orig: 58, 63
-  offset: 0, 0
-  index: -1
+bounds:340,386,58,63
+rotate:90
 C_R_Arm
-  rotate: true
-  xy: 236, 352
-  size: 33, 52
-  orig: 33, 52
-  offset: 0, 0
-  index: -1
+bounds:236,352,33,52
+rotate:90
 C_R_Box
-  rotate: false
-  xy: 2, 341
-  size: 73, 63
-  orig: 73, 63
-  offset: 0, 0
-  index: -1
+bounds:2,341,73,63
 C_R_Flower
-  rotate: false
-  xy: 219, 374
-  size: 15, 14
-  orig: 15, 14
-  offset: 0, 0
-  index: -1
+bounds:219,374,15,14
 C_R_Foot
-  rotate: true
-  xy: 485, 428
-  size: 40, 23
-  orig: 40, 23
-  offset: 0, 0
-  index: -1
+bounds:485,428,40,23
+rotate:90
 C_R_Forearm
-  rotate: true
-  xy: 405, 359
-  size: 37, 52
-  orig: 37, 52
-  offset: 0, 0
-  index: -1
+bounds:405,359,37,52
+rotate:90
 C_R_Hand
-  rotate: true
-  xy: 375, 355
-  size: 29, 28
-  orig: 29, 28
-  offset: 0, 0
-  index: -1
+bounds:375,355,29,28
+rotate:90
 C_R_Hands
-  rotate: true
-  xy: 290, 341
-  size: 28, 29
-  orig: 28, 29
-  offset: 0, 0
-  index: -1
+bounds:290,341,28,29
+rotate:90
 C_R_Leg
-  rotate: false
-  xy: 294, 371
-  size: 42, 50
-  orig: 42, 50
-  offset: 0, 0
-  index: -1
+bounds:294,371,42,50
 C_R_Skirt
-  rotate: true
-  xy: 136, 436
-  size: 19, 94
-  orig: 19, 94
-  offset: 0, 0
-  index: -1
+bounds:136,436,19,94
+rotate:90
 C_R_Thigh
-  rotate: true
-  xy: 405, 398
-  size: 42, 63
-  orig: 42, 63
-  offset: 0, 0
-  index: -1
+bounds:405,398,42,63
+rotate:90
 C_Tail
-  rotate: false
-  xy: 2, 406
-  size: 132, 104
-  orig: 132, 104
-  offset: 0, 0
-  index: -1
+bounds:2,406,132,104
 C_Waist
-  rotate: true
-  xy: 413, 442
-  size: 68, 70
-  orig: 68, 70
-  offset: 0, 0
-  index: -1
+bounds:413,442,68,70
+rotate:90
 C_Weapon
-  rotate: false
-  xy: 240, 423
-  size: 98, 87
-  orig: 98, 87
-  offset: 0, 0
-  index: -1
+bounds:240,423,98,87
 C_Weapon_1
-  rotate: true
-  xy: 470, 428
-  size: 12, 8
-  orig: 12, 8
-  offset: 0, 0
-  index: -1
+bounds:470,428,12,8
+rotate:90
 C_Weapon_2
-  rotate: false
-  xy: 340, 446
-  size: 71, 64
-  orig: 71, 64
-  offset: 0, 0
-  index: -1
+bounds:340,446,71,64
 C_bow
-  rotate: true
-  xy: 219, 390
-  size: 44, 19
-  orig: 44, 19
-  offset: 0, 0
-  index: -1
+bounds:219,390,44,19
+rotate:90
 C_necktie
-  rotate: true
-  xy: 77, 383
-  size: 21, 57
-  orig: 21, 57
-  offset: 0, 0
-  index: -1
+bounds:77,383,21,57
+rotate:90

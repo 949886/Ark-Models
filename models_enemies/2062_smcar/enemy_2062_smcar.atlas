@@ -1,181 +1,63 @@
-
 enemy_2062_smcar.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 Absorber_L
-  rotate: true
-  xy: 218, 449
-  size: 40, 62
-  orig: 40, 62
-  offset: 0, 0
-  index: -1
+bounds:218,449,40,62
+rotate:90
 Absorber_RA
-  rotate: false
-  xy: 2, 417
-  size: 45, 61
-  orig: 45, 61
-  offset: 0, 0
-  index: -1
+bounds:2,417,45,61
 Absorber_RB
-  rotate: false
-  xy: 63, 463
-  size: 27, 26
-  orig: 27, 26
-  offset: 0, 0
-  index: -1
+bounds:63,463,27,26
 Bed_A
-  rotate: false
-  xy: 160, 257
-  size: 201, 74
-  orig: 205, 74
-  offset: 0, 0
-  index: -1
+bounds:160,257,201,74
+offsets:0,0,205,74
 Bed_B
-  rotate: true
-  xy: 134, 456
-  size: 33, 37
-  orig: 33, 37
-  offset: 0, 0
-  index: -1
+bounds:134,456,33,37
+rotate:90
 Bed_C
-  rotate: false
-  xy: 282, 445
-  size: 123, 44
-  orig: 123, 44
-  offset: 0, 0
-  index: -1
+bounds:282,445,123,44
 BigWheel
-  rotate: true
-  xy: 173, 450
-  size: 39, 43
-  orig: 39, 43
-  offset: 0, 0
-  index: -1
+bounds:173,450,39,43
+rotate:90
 BigWheel_A
-  rotate: true
-  xy: 383, 318
-  size: 72, 73
-  orig: 73, 73
-  offset: 0, 0
-  index: -1
+bounds:383,318,72,73
+offsets:0,0,73,73
+rotate:90
 BigWheel_B
-  rotate: true
-  xy: 2, 350
-  size: 58, 77
-  orig: 58, 77
-  offset: 0, 0
-  index: -1
+bounds:2,350,58,77
+rotate:90
 BigWheel_C
-  rotate: false
-  xy: 2, 271
-  size: 77, 77
-  orig: 77, 77
-  offset: 0, 0
-  index: -1
+bounds:2,271,77,77
 BigWheel_D
-  rotate: false
-  xy: 81, 265
-  size: 77, 77
-  orig: 77, 77
-  offset: 0, 0
-  index: -1
+bounds:81,265,77,77
 BigWheel_E
-  rotate: false
-  xy: 36, 480
-  size: 25, 9
-  orig: 25, 9
-  offset: 0, 0
-  index: -1
+bounds:36,480,25,9
 Body_A
-  rotate: false
-  xy: 112, 403
-  size: 92, 45
-  orig: 92, 45
-  offset: 0, 0
-  index: -1
+bounds:112,403,92,45
 Body_B
-  rotate: false
-  xy: 81, 344
-  size: 112, 57
-  orig: 112, 57
-  offset: 0, 0
-  index: -1
+bounds:81,344,112,57
 Bumper_L
-  rotate: true
-  xy: 384, 392
-  size: 51, 73
-  orig: 51, 73
-  offset: 0, 0
-  index: -1
+bounds:384,392,51,73
+rotate:90
 Bumper_R
-  rotate: true
-  xy: 407, 445
-  size: 44, 67
-  orig: 44, 67
-  offset: 0, 0
-  index: -1
+bounds:407,445,44,67
+rotate:90
 G_Head_Prick
-  rotate: false
-  xy: 363, 223
-  size: 126, 93
-  orig: 127, 93
-  offset: 0, 0
-  index: -1
+bounds:363,223,126,93
+offsets:0,0,127,93
 G_Pack_Energy_I
-  rotate: false
-  xy: 195, 333
-  size: 92, 61
-  orig: 92, 61
-  offset: 0, 0
-  index: -1
+bounds:195,333,92,61
 G_Pack_Energy_II
-  rotate: false
-  xy: 289, 333
-  size: 92, 61
-  orig: 92, 61
-  offset: 0, 0
-  index: -1
+bounds:289,333,92,61
 G_Top_Trumpet
-  rotate: false
-  xy: 269, 396
-  size: 113, 47
-  orig: 113, 47
-  offset: 0, 0
-  index: -1
+bounds:269,396,113,47
 LeftWheel_A
-  rotate: false
-  xy: 49, 410
-  size: 61, 48
-  orig: 61, 48
-  offset: 0, 0
-  index: -1
+bounds:49,410,61,48
 LeftWheel_B
-  rotate: false
-  xy: 2, 483
-  size: 15, 6
-  orig: 15, 6
-  offset: 0, 0
-  index: -1
+bounds:2,483,15,6
 RightWheel_B
-  rotate: false
-  xy: 206, 398
-  size: 61, 49
-  orig: 61, 49
-  offset: 0, 0
-  index: -1
+bounds:206,398,61,49
 RightWheel_C
-  rotate: false
-  xy: 19, 483
-  size: 15, 6
-  orig: 15, 6
-  offset: 0, 0
-  index: -1
+bounds:19,483,15,6
 Shoulder
-  rotate: false
-  xy: 92, 460
-  size: 40, 29
-  orig: 40, 29
-  offset: 0, 0
-  index: -1
+bounds:92,460,40,29

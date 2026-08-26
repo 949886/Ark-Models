@@ -1,118 +1,43 @@
-
 enemy_10133_pycrol_2.png
-size: 452,452
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:452,452
+filter:Linear,Linear
 1
-  rotate: false
-  xy: 2, 281
-  size: 212, 158
-  orig: 212, 158
-  offset: 0, 0
-  index: -1
+bounds:2,281,212,158
 2
-  rotate: false
-  xy: 215, 266
-  size: 192, 173
-  orig: 192, 173
-  offset: 0, 0
-  index: -1
+bounds:215,266,192,173
 3
-  rotate: false
-  xy: 2, 121
-  size: 181, 158
-  orig: 181, 158
-  offset: 0, 0
-  index: -1
+bounds:2,121,181,158
 C_B_Head
-  rotate: true
-  xy: 244, 17
-  size: 45, 62
-  orig: 45, 62
-  offset: 0, 0
-  index: -1
+bounds:244,17,45,62
+rotate:90
 C_B_Shell
-  rotate: false
-  xy: 185, 173
-  size: 160, 92
-  orig: 165, 93
-  offset: 2, 1
-  index: -1
+bounds:185,173,160,92
+offsets:2,1,165,93
 C_F_Head
-  rotate: true
-  xy: 94, 3
-  size: 45, 62
-  orig: 45, 62
-  offset: 0, 0
-  index: -1
+bounds:94,3,45,62
+rotate:90
 C_F_Shell_B
-  rotate: false
-  xy: 2, 35
-  size: 134, 85
-  orig: 134, 85
-  offset: 0, 0
-  index: -1
+bounds:2,35,134,85
 C_F_Tail
-  rotate: false
-  xy: 134, 33
-  size: 48, 87
-  orig: 48, 87
-  offset: 0, 0
-  index: -1
+bounds:134,33,48,87
 C_S_Foot_A
-  rotate: false
-  xy: 332, 20
-  size: 57, 45
-  orig: 57, 45
-  offset: 0, 0
-  index: -1
+bounds:332,20,57,45
 C_S_Foot_B
-  rotate: false
-  xy: 187, 36
-  size: 55, 52
-  orig: 55, 52
-  offset: 0, 0
-  index: -1
+bounds:187,36,55,52
 C_S_Head_A
-  rotate: 180
-  xy: 344, 62
-  size: 97, 70
-  orig: 97, 72
-  offset: 0, 1
-  index: -1
+bounds:344,62,97,70
+offsets:0,1,97,72
+rotate:180
 C_S_Head_B
-  rotate: false
-  xy: 409, 407
-  size: 30, 32
-  orig: 31, 32
-  offset: 1, 0
-  index: -1
+bounds:409,407,30,32
+offsets:1,0,31,32
 C_S_SP_Eye_A
-  rotate: false
-  xy: 409, 391
-  size: 16, 17
-  orig: 16, 17
-  offset: 0, 0
-  index: -1
+bounds:409,391,16,17
 C_S_SP_Eye_B
-  rotate: false
-  xy: 244, 63
-  size: 86, 33
-  orig: 86, 33
-  offset: 0, 0
-  index: -1
+bounds:244,63,86,33
 C_S_Shell_A
-  rotate: false
-  xy: 184, 89
-  size: 161, 93
-  orig: 161, 94
-  offset: 0, 0
-  index: -1
+bounds:184,89,161,93
+offsets:0,0,161,94
 C_S_Shell_B
-  rotate: 270
-  xy: 345, 128
-  size: 137, 95
-  orig: 137, 95
-  offset: 0, 0
-  index: -1
+bounds:345,128,137,95
+rotate:270

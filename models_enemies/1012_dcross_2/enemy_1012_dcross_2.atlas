@@ -1,181 +1,57 @@
-
 enemy_1012_dcross_2.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 Armor
-  rotate: false
-  xy: 356, 470
-  size: 64, 39
-  orig: 64, 39
-  offset: 0, 0
-  index: -1
+bounds:356,470,64,39
 Arrow
-  rotate: false
-  xy: 218, 466
-  size: 136, 43
-  orig: 136, 43
-  offset: 0, 0
-  index: -1
+bounds:218,466,136,43
 Bag
-  rotate: true
-  xy: 196, 398
-  size: 34, 28
-  orig: 34, 28
-  offset: 0, 0
-  index: -1
+bounds:196,398,34,28
+rotate:90
 Head
-  rotate: false
-  xy: 2, 233
-  size: 59, 63
-  orig: 59, 63
-  offset: 0, 0
-  index: -1
+bounds:2,233,59,63
 L_Arm
-  rotate: false
-  xy: 163, 374
-  size: 31, 58
-  orig: 31, 58
-  offset: 0, 0
-  index: -1
+bounds:163,374,31,58
 L_Arm_ B
-  rotate: false
-  xy: 2, 29
-  size: 32, 46
-  orig: 32, 46
-  offset: 0, 0
-  index: -1
+bounds:2,29,32,46
 L_Bracer
-  rotate: false
-  xy: 471, 475
-  size: 35, 34
-  orig: 35, 34
-  offset: 0, 0
-  index: -1
+bounds:471,475,35,34
 L_Calf
-  rotate: false
-  xy: 2, 126
-  size: 40, 44
-  orig: 40, 44
-  offset: 0, 0
-  index: -1
+bounds:2,126,40,44
 L_Foot_A
-  rotate: false
-  xy: 2, 2
-  size: 34, 25
-  orig: 34, 25
-  offset: 0, 0
-  index: -1
+bounds:2,2,34,25
 L_Foot_B
-  rotate: false
-  xy: 226, 409
-  size: 33, 28
-  orig: 33, 28
-  offset: 0, 0
-  index: -1
+bounds:226,409,33,28
 L_Hand
-  rotate: false
-  xy: 218, 439
-  size: 41, 25
-  orig: 41, 25
-  offset: 0, 0
-  index: -1
+bounds:218,439,41,25
 L_Horn
-  rotate: true
-  xy: 2, 77
-  size: 47, 33
-  orig: 47, 33
-  offset: 0, 0
-  index: -1
+bounds:2,77,47,33
+rotate:90
 L_Kneecap
-  rotate: false
-  xy: 335, 431
-  size: 25, 33
-  orig: 25, 33
-  offset: 0, 0
-  index: -1
+bounds:335,431,25,33
 L_Leg
-  rotate: false
-  xy: 63, 238
-  size: 42, 58
-  orig: 42, 58
-  offset: 0, 0
-  index: -1
+bounds:63,238,42,58
 R_Arm
-  rotate: false
-  xy: 2, 172
-  size: 51, 59
-  orig: 51, 59
-  offset: 0, 0
-  index: -1
+bounds:2,172,51,59
 R_Bracer
-  rotate: true
-  xy: 261, 430
-  size: 34, 35
-  orig: 34, 35
-  offset: 0, 0
-  index: -1
+bounds:261,430,34,35
+rotate:90
 R_Calf
-  rotate: false
-  xy: 422, 475
-  size: 47, 34
-  orig: 47, 34
-  offset: 0, 0
-  index: -1
+bounds:422,475,47,34
 R_Foot_A
-  rotate: false
-  xy: 261, 403
-  size: 34, 25
-  orig: 34, 25
-  offset: 0, 0
-  index: -1
+bounds:261,403,34,25
 R_Foot_B
-  rotate: false
-  xy: 362, 441
-  size: 32, 27
-  orig: 32, 27
-  offset: 0, 0
-  index: -1
+bounds:362,441,32,27
 R_Hand
-  rotate: false
-  xy: 110, 369
-  size: 51, 63
-  orig: 51, 63
-  offset: 0, 0
-  index: -1
+bounds:110,369,51,63
 R_Horn
-  rotate: true
-  xy: 298, 432
-  size: 32, 35
-  orig: 32, 35
-  offset: 0, 0
-  index: -1
+bounds:298,432,32,35
+rotate:90
 R_Kneecap
-  rotate: false
-  xy: 396, 435
-  size: 25, 33
-  orig: 25, 33
-  offset: 0, 0
-  index: -1
+bounds:396,435,25,33
 R_Leg
-  rotate: false
-  xy: 110, 312
-  size: 43, 55
-  orig: 43, 55
-  offset: 0, 0
-  index: -1
+bounds:110,312,43,55
 Waist
-  rotate: false
-  xy: 2, 298
-  size: 106, 134
-  orig: 106, 134
-  offset: 0, 0
-  index: -1
+bounds:2,298,106,134
 Weapon
-  rotate: false
-  xy: 2, 434
-  size: 214, 75
-  orig: 214, 75
-  offset: 0, 0
-  index: -1
+bounds:2,434,214,75

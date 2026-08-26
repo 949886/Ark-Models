@@ -1,237 +1,78 @@
-
 enemy_1381_winman_2.png
-size: 240,240
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:240,240
+filter:Linear,Linear
 Chest_A
-  rotate: false
-  xy: 105, 4
-  size: 25, 20
-  orig: 25, 20
-  offset: 0, 0
-  index: -1
+bounds:105,4,25,20
 Chest_B
-  rotate: false
-  xy: 141, 27
-  size: 30, 27
-  orig: 30, 27
-  offset: 0, 0
-  index: -1
+bounds:141,27,30,27
 Chest_C
-  rotate: false
-  xy: 221, 70
-  size: 17, 25
-  orig: 17, 25
-  offset: 0, 0
-  index: -1
+bounds:221,70,17,25
 Chest_D
-  rotate: false
-  xy: 73, 96
-  size: 58, 28
-  orig: 58, 28
-  offset: 0, 0
-  index: -1
+bounds:73,96,58,28
 Chest_E
-  rotate: false
-  xy: 173, 13
-  size: 56, 13
-  orig: 56, 13
-  offset: 0, 0
-  index: -1
+bounds:173,13,56,13
 Chest_F
-  rotate: false
-  xy: 73, 125
-  size: 72, 27
-  orig: 72, 27
-  offset: 0, 0
-  index: -1
+bounds:73,125,72,27
 Chest_G
-  rotate: false
-  xy: 152, 181
-  size: 59, 55
-  orig: 59, 55
-  offset: 0, 0
-  index: -1
+bounds:152,181,59,55
 Chest_H
-  rotate: 270
-  xy: 187, 136
-  size: 49, 51
-  orig: 49, 51
-  offset: 0, 0
-  index: -1
+bounds:187,136,49,51
+rotate:270
 Chest_I
-  rotate: false
-  xy: 24, 6
-  size: 23, 24
-  orig: 23, 24
-  offset: 0, 0
-  index: -1
+bounds:24,6,23,24
 Chest_J
-  rotate: false
-  xy: 2, 120
-  size: 70, 32
-  orig: 70, 32
-  offset: 0, 0
-  index: -1
+bounds:2,120,70,32
 Foot_L_A
-  rotate: true
-  xy: 212, 197
-  size: 38, 21
-  orig: 38, 21
-  offset: 0, 0
-  index: -1
+bounds:212,197,38,21
+rotate:90
 Foot_L_B
-  rotate: true
-  xy: 183, 62
-  size: 34, 36
-  orig: 34, 36
-  offset: 0, 0
-  index: -1
+bounds:183,62,34,36
+rotate:90
 Foot_L_C
-  rotate: false
-  xy: 147, 127
-  size: 37, 52
-  orig: 37, 52
-  offset: 0, 0
-  index: -1
+bounds:147,127,37,52
 Foot_R_A
-  rotate: true
-  xy: 2, 14
-  size: 38, 21
-  orig: 38, 21
-  offset: 0, 0
-  index: -1
+bounds:2,14,38,21
+rotate:90
 Foot_R_B
-  rotate: true
-  xy: 64, 62
-  size: 33, 37
-  orig: 33, 37
-  offset: 0, 0
-  index: -1
+bounds:64,62,33,37
+rotate:90
 Foot_R_C
-  rotate: true
-  xy: 185, 97
-  size: 37, 51
-  orig: 37, 51
-  offset: 0, 0
-  index: -1
+bounds:185,97,37,51
+rotate:90
 Hand_L_A
-  rotate: false
-  xy: 109, 25
-  size: 30, 30
-  orig: 30, 30
-  offset: 0, 0
-  index: -1
+bounds:109,25,30,30
 Hand_L_B
-  rotate: true
-  xy: 38, 31
-  size: 29, 34
-  orig: 29, 34
-  offset: 0, 0
-  index: -1
+bounds:38,31,29,34
+rotate:90
 Hand_L_C
-  rotate: false
-  xy: 139, 57
-  size: 34, 32
-  orig: 34, 32
-  offset: 0, 0
-  index: -1
+bounds:139,57,34,32
 Hand_L_D
-  rotate: true
-  xy: 2, 54
-  size: 31, 34
-  orig: 31, 34
-  offset: 0, 0
-  index: -1
+bounds:2,54,31,34
+rotate:90
 Hand_L_E
-  rotate: true
-  xy: 175, 30
-  size: 29, 33
-  orig: 29, 33
-  offset: 0, 0
-  index: -1
+bounds:175,30,29,33
+rotate:90
 Hand_R_A
-  rotate: false
-  xy: 103, 61
-  size: 35, 34
-  orig: 35, 34
-  offset: 0, 0
-  index: -1
+bounds:103,61,35,34
 Hand_R_Ab
-  rotate: false
-  xy: 147, 90
-  size: 35, 35
-  orig: 35, 35
-  offset: 0, 0
-  index: -1
+bounds:147,90,35,35
 Hand_R_B
-  rotate: false
-  xy: 209, 28
-  size: 26, 32
-  orig: 26, 32
-  offset: 0, 0
-  index: -1
+bounds:209,28,26,32
 Hand_R_C
-  rotate: false
-  xy: 74, 3
-  size: 29, 27
-  orig: 29, 27
-  offset: 0, 0
-  index: -1
+bounds:74,3,29,27
 Hand_R_D
-  rotate: false
-  xy: 74, 31
-  size: 34, 27
-  orig: 34, 27
-  offset: 0, 0
-  index: -1
+bounds:74,31,34,27
 Head_A
-  rotate: false
-  xy: 141, 5
-  size: 26, 21
-  orig: 26, 21
-  offset: 0, 0
-  index: -1
+bounds:141,5,26,21
 Head_B
-  rotate: false
-  xy: 73, 154
-  size: 66, 40
-  orig: 66, 40
-  offset: 0, 0
-  index: -1
+bounds:73,154,66,40
 Head_C
-  rotate: false
-  xy: 2, 179
-  size: 69, 57
-  orig: 69, 57
-  offset: 0, 0
-  index: -1
+bounds:2,179,69,57
 Head_D
-  rotate: false
-  xy: 49, 9
-  size: 22, 20
-  orig: 22, 20
-  offset: 0, 0
-  index: -1
+bounds:49,9,22,20
 Hip
-  rotate: false
-  xy: 2, 157
-  size: 60, 21
-  orig: 60, 21
-  offset: 0, 0
-  index: -1
+bounds:2,157,60,21
 Tail
-  rotate: false
-  xy: 2, 75
-  size: 61, 44
-  orig: 61, 44
-  offset: 0, 0
-  index: -1
+bounds:2,75,61,44
 Weapon
-  rotate: false
-  xy: 73, 196
-  size: 77, 39
-  orig: 77, 39
-  offset: 0, 0
-  index: -1
+bounds:73,196,77,39

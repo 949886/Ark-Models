@@ -1,48 +1,17 @@
-
 enemy_10154_mnmblx.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 Body
-  rotate: false
-  xy: 2, 147
-  size: 70, 56
-  orig: 70, 56
-  offset: 0, 0
-  index: -1
+bounds:2,147,70,56
 Body_I
-  rotate: false
-  xy: 2, 90
-  size: 70, 56
-  orig: 70, 56
-  offset: 0, 0
-  index: -1
+bounds:2,90,70,56
 WingL
-  rotate: true
-  xy: 56, 48
-  size: 44, 38
-  orig: 44, 38
-  offset: 0, 0
-  index: -1
+bounds:56,48,44,38
+rotate:90
 WingL_I
-  rotate: true
-  xy: 64, 4
-  size: 44, 38
-  orig: 44, 38
-  offset: 0, 0
-  index: -1
+bounds:64,4,44,38
+rotate:90
 WingR
-  rotate: false
-  xy: 2, 51
-  size: 48, 37
-  orig: 48, 37
-  offset: 0, 0
-  index: -1
+bounds:2,51,48,37
 WingR_I
-  rotate: false
-  xy: 20, 17
-  size: 48, 37
-  orig: 48, 37
-  offset: 0, 0
-  index: -1
+bounds:20,17,48,37

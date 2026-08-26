@@ -1,1994 +1,735 @@
-
 enemy_1573_pyczog.png
-size: 1156,1156
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:1156,1156
+filter:Linear,Linear
 F_B_Hair
-  rotate: true
-  xy: 557, 243
-  size: 76, 61
-  orig: 76, 61
-  offset: 0, 0
-  index: -1
+bounds:557,243,76,61
+rotate:90
 F_B_Hairss
-  rotate: true
-  xy: 980, 212
-  size: 56, 89
-  orig: 56, 89
-  offset: 0, 0
-  index: -1
+bounds:980,212,56,89
+rotate:90
 F_Bangs
-  rotate: true
-  xy: 817, 3
-  size: 35, 41
-  orig: 35, 41
-  offset: 0, 0
-  index: -1
+bounds:817,3,35,41
+rotate:90
 F_Beng
-  rotate: false
-  xy: 162, 1106
-  size: 19, 11
-  orig: 19, 11
-  offset: 0, 0
-  index: -1
+bounds:162,1106,19,11
 F_Butfly_1
-  rotate: false
-  xy: 737, 1059
-  size: 13, 11
-  orig: 13, 11
-  offset: 0, 0
-  index: -1
+bounds:737,1059,13,11
 F_Butfly_3
-  rotate: false
-  xy: 662, 936
-  size: 15, 10
-  orig: 15, 10
-  offset: 0, 0
-  index: -1
+bounds:662,936,15,10
 F_Butfly_4
-  rotate: false
-  xy: 514, 1012
-  size: 27, 26
-  orig: 27, 26
-  offset: 0, 0
-  index: -1
+bounds:514,1012,27,26
 F_Butfly_5
-  rotate: false
-  xy: 66, 796
-  size: 33, 27
-  orig: 33, 27
-  offset: 0, 0
-  index: -1
+bounds:66,796,33,27
 F_Butfly_6
-  rotate: false
-  xy: 455, 861
-  size: 18, 35
-  orig: 18, 35
-  offset: 0, 0
-  index: -1
+bounds:455,861,18,35
 F_Butfly_7
-  rotate: false
-  xy: 966, 929
-  size: 18, 35
-  orig: 18, 35
-  offset: 0, 0
-  index: -1
+bounds:966,929,18,35
 F_Dm
-  rotate: false
-  xy: 1080, 765
-  size: 38, 19
-  orig: 38, 19
-  offset: 0, 0
-  index: -1
+bounds:1080,765,38,19
 F_Dress
-  rotate: 180
-  xy: 737, 206
-  size: 73, 91
-  orig: 73, 91
-  offset: 0, 0
-  index: -1
+bounds:737,206,73,91
+rotate:180
 F_Gs
-  rotate: false
-  xy: 894, 932
-  size: 22, 17
-  orig: 22, 17
-  offset: 0, 0
-  index: -1
+bounds:894,932,22,17
 F_Head
-  rotate: false
-  xy: 588, 125
-  size: 60, 54
-  orig: 60, 54
-  offset: 0, 0
-  index: -1
+bounds:588,125,60,54
 F_LB_Hair
-  rotate: true
-  xy: 201, 810
-  size: 46, 94
-  orig: 46, 94
-  offset: 0, 0
-  index: -1
+bounds:201,810,46,94
+rotate:90
 F_L_Arm
-  rotate: false
-  xy: 881, 193
-  size: 23, 30
-  orig: 23, 30
-  offset: 0, 0
-  index: -1
+bounds:881,193,23,30
 F_L_ArmS
-  rotate: false
-  xy: 861, 6
-  size: 27, 31
-  orig: 27, 31
-  offset: 0, 0
-  index: -1
+bounds:861,6,27,31
 F_L_Bangs
-  rotate: 270
-  xy: 90, 406
-  size: 33, 49
-  orig: 33, 49
-  offset: 0, 0
-  index: -1
+bounds:90,406,33,49
+rotate:270
 F_L_Bangs_s1
-  rotate: 270
-  xy: 731, 14
-  size: 39, 38
-  orig: 39, 38
-  offset: 0, 0
-  index: -1
+bounds:731,14,39,38
+rotate:270
 F_L_Dai_2
-  rotate: true
-  xy: 1043, 124
-  size: 77, 111
-  orig: 77, 111
-  offset: 0, 0
-  index: -1
+bounds:1043,124,77,111
+rotate:90
 F_L_Dm
-  rotate: false
-  xy: 971, 914
-  size: 22, 18
-  orig: 22, 18
-  offset: 0, 0
-  index: -1
+bounds:971,914,22,18
 F_L_Dms
-  rotate: false
-  xy: 814, 955
-  size: 20, 23
-  orig: 20, 23
-  offset: 0, 0
-  index: -1
+bounds:814,955,20,23
 F_L_Eye_A
-  rotate: false
-  xy: 2, 1034
-  size: 14, 15
-  orig: 14, 15
-  offset: 0, 0
-  index: -1
+bounds:2,1034,14,15
 F_L_Eye_B
-  rotate: false
-  xy: 847, 1108
-  size: 23, 9
-  orig: 23, 9
-  offset: 0, 0
-  index: -1
+bounds:847,1108,23,9
 F_L_Eye_C
-  rotate: false
-  xy: 799, 1074
-  size: 23, 8
-  orig: 23, 8
-  offset: 0, 0
-  index: -1
+bounds:799,1074,23,8
 F_L_Eyebrow
-  rotate: false
-  xy: 598, 1113
-  size: 17, 4
-  orig: 17, 4
-  offset: 0, 0
-  index: -1
+bounds:598,1113,17,4
 F_L_Eyelash
-  rotate: false
-  xy: 969, 1104
-  size: 24, 12
-  orig: 24, 12
-  offset: 0, 0
-  index: -1
+bounds:969,1104,24,12
 F_L_Eyelash_D
-  rotate: false
-  xy: 109, 1113
-  size: 10, 4
-  orig: 10, 4
-  offset: 0, 0
-  index: -1
+bounds:109,1113,10,4
 F_L_Flo_1
-  rotate: false
-  xy: 211, 10
-  size: 31, 31
-  orig: 31, 31
-  offset: 0, 0
-  index: -1
+bounds:211,10,31,31
 F_L_Flo_2
-  rotate: false
-  xy: 853, 958
-  size: 19, 16
-  orig: 19, 16
-  offset: 0, 0
-  index: -1
+bounds:853,958,19,16
 F_L_Flo_3
-  rotate: false
-  xy: 30, 989
-  size: 10, 19
-  orig: 10, 19
-  offset: 0, 0
-  index: -1
+bounds:30,989,10,19
 F_L_Flo_4
-  rotate: false
-  xy: 436, 1108
-  size: 19, 9
-  orig: 19, 10
-  offset: 0, 0
-  index: -1
+bounds:436,1108,19,9
+offsets:0,0,19,10
 F_L_Foot
-  rotate: false
-  xy: 254, 303
-  size: 31, 24
-  orig: 31, 24
-  offset: 0, 0
-  index: -1
+bounds:254,303,31,24
 F_L_Forearms
-  rotate: true
-  xy: 384, 56
-  size: 31, 70
-  orig: 31, 70
-  offset: 0, 0
-  index: -1
+bounds:384,56,31,70
+rotate:90
 F_L_H_1
-  rotate: false
-  xy: 231, 1064
-  size: 13, 12
-  orig: 13, 12
-  offset: 0, 0
-  index: -1
+bounds:231,1064,13,12
 F_L_H_2
-  rotate: false
-  xy: 543, 1013
-  size: 14, 14
-  orig: 14, 14
-  offset: 0, 0
-  index: -1
+bounds:543,1013,14,14
 F_L_H_3
-  rotate: false
-  xy: 712, 1079
-  size: 13, 13
-  orig: 13, 13
-  offset: 0, 0
-  index: -1
+bounds:712,1079,13,13
 F_L_H_4
-  rotate: false
-  xy: 505, 1043
-  size: 10, 10
-  orig: 10, 10
-  offset: 0, 0
-  index: -1
+bounds:505,1043,10,10
 F_L_H_5
-  rotate: false
-  xy: 989, 1030
-  size: 24, 19
-  orig: 24, 19
-  offset: 0, 0
-  index: -1
+bounds:989,1030,24,19
 F_L_H_6
-  rotate: false
-  xy: 989, 1009
-  size: 12, 18
-  orig: 12, 18
-  offset: 0, 0
-  index: -1
+bounds:989,1009,12,18
 F_L_Hair
-  rotate: false
-  xy: 473, 829
-  size: 26, 29
-  orig: 26, 29
-  offset: 0, 0
-  index: -1
+bounds:473,829,26,29
 F_L_Hairs
-  rotate: false
-  xy: 1063, 1081
-  size: 22, 36
-  orig: 22, 36
-  offset: 0, 0
-  index: -1
+bounds:1063,1081,22,36
 F_L_Hand
-  rotate: false
-  xy: 899, 720
-  size: 23, 25
-  orig: 23, 25
-  offset: 0, 0
-  index: -1
+bounds:899,720,23,25
 F_L_Leg
-  rotate: false
-  xy: 331, 391
-  size: 25, 53
-  orig: 25, 53
-  offset: 0, 0
-  index: -1
+bounds:331,391,25,53
 F_L_Light
-  rotate: false
-  xy: 617, 1112
-  size: 5, 4
-  orig: 5, 4
-  offset: 0, 0
-  index: -1
+bounds:617,1112,5,4
 F_L_Skirt_s10
-  rotate: true
-  xy: 48, 9
-  size: 18, 70
-  orig: 18, 70
-  offset: 0, 0
-  index: -1
+bounds:48,9,18,70
+rotate:90
 F_L_Skirt_s11
-  rotate: false
-  xy: 1124, 893
-  size: 30, 35
-  orig: 30, 35
-  offset: 0, 0
-  index: -1
+bounds:1124,893,30,35
 F_L_Skirt_s12
-  rotate: false
-  xy: 684, 1089
-  size: 35, 28
-  orig: 35, 28
-  offset: 0, 0
-  index: -1
+bounds:684,1089,35,28
 F_L_Skirt_s13
-  rotate: false
-  xy: 747, 1043
-  size: 21, 28
-  orig: 21, 28
-  offset: 0, 0
-  index: -1
+bounds:747,1043,21,28
 F_L_Skirt_s14
-  rotate: false
-  xy: 277, 605
-  size: 22, 55
-  orig: 22, 55
-  offset: 0, 0
-  index: -1
+bounds:277,605,22,55
 F_L_Skirt_s5
-  rotate: false
-  xy: 517, 478
-  size: 20, 51
-  orig: 20, 51
-  offset: 0, 0
-  index: -1
+bounds:517,478,20,51
 F_L_Skirt_s7
-  rotate: false
-  xy: 713, 318
-  size: 20, 45
-  orig: 46, 45
-  offset: 26, 0
-  index: -1
+bounds:713,318,20,45
+offsets:26,0,46,45
 F_L_Skirt_s8
-  rotate: false
-  xy: 735, 688
-  size: 29, 46
-  orig: 30, 46
-  offset: 0, 0
-  index: -1
+bounds:735,688,29,46
+offsets:0,0,30,46
 F_L_Skirt_s9
-  rotate: false
-  xy: 693, 569
-  size: 37, 73
-  orig: 37, 73
-  offset: 0, 0
-  index: -1
+bounds:693,569,37,73
 F_L_Thigh
-  rotate: true
-  xy: 1017, 10
-  size: 16, 40
-  orig: 16, 40
-  offset: 0, 0
-  index: -1
+bounds:1017,10,16,40
+rotate:90
 F_L_TouShi_1
-  rotate: false
-  xy: 655, 1106
-  size: 25, 11
-  orig: 25, 11
-  offset: 0, 0
-  index: -1
+bounds:655,1106,25,11
 F_L_TouShi_2
-  rotate: 270
-  xy: 881, 225
-  size: 80, 91
-  orig: 80, 91
-  offset: 0, 0
-  index: -1
+bounds:881,225,80,91
+rotate:270
 F_L_Whiteeye
-  rotate: false
-  xy: 165, 807
-  size: 18, 15
-  orig: 18, 15
-  offset: 0, 0
-  index: -1
+bounds:165,807,18,15
 F_Mouth_a
-  rotate: false
-  xy: 364, 1111
-  size: 5, 6
-  orig: 5, 6
-  offset: 0, 0
-  index: -1
+bounds:364,1111,5,6
 F_Mouth_b
-  rotate: false
-  xy: 371, 1114
-  size: 9, 3
-  orig: 9, 3
-  offset: 0, 0
-  index: -1
+bounds:371,1114,9,3
 F_Mouth_c
-  rotate: false
-  xy: 231, 1113
-  size: 8, 3
-  orig: 8, 3
-  offset: 0, 0
-  index: -1
+bounds:231,1113,8,3
 F_Mouth_d
-  rotate: false
-  xy: 121, 1113
-  size: 4, 3
-  orig: 4, 3
-  offset: 0, 0
-  index: -1
+bounds:121,1113,4,3
 F_Mouth_e
-  rotate: false
-  xy: 630, 1110
-  size: 10, 7
-  orig: 10, 7
-  offset: 0, 0
-  index: -1
+bounds:630,1110,10,7
 F_RB_Hair
-  rotate: true
-  xy: 925, 53
-  size: 46, 93
-  orig: 46, 93
-  offset: 0, 0
-  index: -1
+bounds:925,53,46,93
+rotate:90
 F_R_Arm
-  rotate: false
-  xy: 942, 135
-  size: 21, 32
-  orig: 21, 32
-  offset: 0, 0
-  index: -1
+bounds:942,135,21,32
 F_R_Arms
-  rotate: false
-  xy: 1140, 1086
-  size: 13, 30
-  orig: 13, 30
-  offset: 0, 0
-  index: -1
+bounds:1140,1086,13,30
 F_R_Bangs
-  rotate: true
-  xy: 836, 937
-  size: 38, 51
-  orig: 38, 51
-  offset: 0, 0
-  index: -1
+bounds:836,937,38,51
+rotate:90
 F_R_Dai_1
-  rotate: false
-  xy: 1141, 1023
-  size: 13, 62
-  orig: 13, 62
-  offset: 0, 0
-  index: -1
+bounds:1141,1023,13,62
 F_R_Dai_2
-  rotate: 270
-  xy: 322, 89
-  size: 57, 113
-  orig: 57, 113
-  offset: 0, 0
-  index: -1
+bounds:322,89,57,113
+rotate:270
 F_R_Eyemask
-  rotate: false
-  xy: 421, 851
-  size: 17, 16
-  orig: 17, 16
-  offset: 0, 0
-  index: -1
+bounds:421,851,17,16
 F_R_Eyemask_1
-  rotate: false
-  xy: 126, 1109
-  size: 28, 7
-  orig: 28, 7
-  offset: 0, 0
-  index: -1
+bounds:126,1109,28,7
 F_R_Eyemask_2
-  rotate: false
-  xy: 825, 1090
-  size: 27, 16
-  orig: 27, 16
-  offset: 0, 0
-  index: -1
+bounds:825,1090,27,16
 F_R_Finger
-  rotate: false
-  xy: 1132, 282
-  size: 22, 21
-  orig: 22, 21
-  offset: 0, 0
-  index: -1
+bounds:1132,282,22,21
 F_R_Flo_1
-  rotate: false
-  xy: 483, 1082
-  size: 9, 17
-  orig: 9, 17
-  offset: 0, 0
-  index: -1
+bounds:483,1082,9,17
 F_R_Flo_2
-  rotate: false
-  xy: 1070, 15
-  size: 32, 31
-  orig: 32, 31
-  offset: 0, 0
-  index: -1
+bounds:1070,15,32,31
 F_R_Flo_3
-  rotate: false
-  xy: 29, 962
-  size: 14, 19
-  orig: 14, 19
-  offset: 0, 0
-  index: -1
+bounds:29,962,14,19
 F_R_Flo_4
-  rotate: false
-  xy: 769, 1058
-  size: 14, 15
-  orig: 14, 15
-  offset: 0, 0
-  index: -1
+bounds:769,1058,14,15
 F_R_Foot
-  rotate: true
-  xy: 1128, 378
-  size: 31, 24
-  orig: 31, 24
-  offset: 0, 0
-  index: -1
+bounds:1128,378,31,24
+rotate:90
 F_R_Forearm
-  rotate: false
-  xy: 2, 966
-  size: 29, 66
-  orig: 29, 66
-  offset: 0, 0
-  index: -1
+bounds:2,966,29,66
 F_R_H_1
-  rotate: false
-  xy: 303, 967
-  size: 15, 17
-  orig: 15, 17
-  offset: 0, 0
-  index: -1
+bounds:303,967,15,17
 F_R_H_2
-  rotate: false
-  xy: 2, 1103
-  size: 9, 13
-  orig: 9, 13
-  offset: 0, 0
-  index: -1
+bounds:2,1103,9,13
 F_R_H_3
-  rotate: false
-  xy: 269, 1006
-  size: 9, 15
-  orig: 9, 15
-  offset: 0, 0
-  index: -1
+bounds:269,1006,9,15
 F_R_H_4
-  rotate: false
-  xy: 1015, 1036
-  size: 8, 13
-  orig: 8, 13
-  offset: 0, 0
-  index: -1
+bounds:1015,1036,8,13
 F_R_H_5
-  rotate: false
-  xy: 456, 1106
-  size: 7, 11
-  orig: 7, 11
-  offset: 0, 0
-  index: -1
+bounds:456,1106,7,11
 F_R_H_6
-  rotate: false
-  xy: 307, 272
-  size: 22, 21
-  orig: 22, 21
-  offset: 0, 0
-  index: -1
+bounds:307,272,22,21
 F_R_Hair
-  rotate: false
-  xy: 314, 979
-  size: 15, 21
-  orig: 15, 21
-  offset: 0, 0
-  index: -1
+bounds:314,979,15,21
 F_R_Hairs
-  rotate: false
-  xy: 681, 912
-  size: 12, 35
-  orig: 13, 35
-  offset: 0, 0
-  index: -1
+bounds:681,912,12,35
+offsets:0,0,13,35
 F_R_Leg
-  rotate: false
-  xy: 1132, 411
-  size: 22, 54
-  orig: 22, 54
-  offset: 0, 0
-  index: -1
+bounds:1132,411,22,54
 F_R_Palm
-  rotate: false
-  xy: 815, 627
-  size: 24, 23
-  orig: 24, 23
-  offset: 0, 0
-  index: -1
+bounds:815,627,24,23
 F_R_Thigh
-  rotate: false
-  xy: 673, 753
-  size: 17, 40
-  orig: 17, 40
-  offset: 0, 0
-  index: -1
+bounds:673,753,17,40
 F_R_TouShi_1
-  rotate: false
-  xy: 1137, 655
-  size: 17, 39
-  orig: 17, 39
-  offset: 0, 0
-  index: -1
+bounds:1137,655,17,39
 F_R_TouShi_2
-  rotate: false
-  xy: 266, 1111
-  size: 96, 6
-  orig: 96, 6
-  offset: 0, 0
-  index: -1
+bounds:266,1111,96,6
 F_Sai
-  rotate: false
-  xy: 466, 1100
-  size: 25, 17
-  orig: 25, 17
-  offset: 0, 0
-  index: -1
+bounds:466,1100,25,17
 F_T_Hair
-  rotate: false
-  xy: 2, 952
-  size: 9, 14
-  orig: 9, 14
-  offset: 0, 0
-  index: -1
+bounds:2,952,9,14
 F_Weapon
-  rotate: false
-  xy: 1145, 1002
-  size: 7, 20
-  orig: 7, 20
-  offset: 0, 0
-  index: -1
+bounds:1145,1002,7,20
 F_Weapon_1
-  rotate: true
-  xy: 926, 12
-  size: 30, 33
-  orig: 30, 33
-  offset: 0, 0
-  index: -1
+bounds:926,12,30,33
+rotate:90
 F_Weapon_2
-  rotate: true
-  xy: 2, 713
-  size: 89, 201
-  orig: 89, 201
-  offset: 0, 0
-  index: -1
+bounds:2,713,89,201
+rotate:90
 F_Weapon_3
-  rotate: false
-  xy: 1138, 1033
-  size: 6, 20
-  orig: 6, 20
-  offset: 0, 0
-  index: -1
+bounds:1138,1033,6,20
 Pyczog_At_Body
-  rotate: true
-  xy: 980, 892
-  size: 224, 166
-  orig: 224, 166
-  offset: 0, 0
-  index: -1
+bounds:980,892,224,166
+rotate:90
 Pyczog_At_Body_A
-  rotate: false
-  xy: 2, 168
-  size: 123, 93
-  orig: 123, 93
-  offset: 0, 0
-  index: -1
+bounds:2,168,123,93
 Pyczog_At_Body_Aopen
-  rotate: false
-  xy: 124, 478
-  size: 145, 127
-  orig: 145, 127
-  offset: 0, 0
-  index: -1
+bounds:124,478,145,127
 Pyczog_At_L_Arm
-  rotate: false
-  xy: 390, 446
-  size: 127, 90
-  orig: 127, 90
-  offset: 0, 0
-  index: -1
+bounds:390,446,127,90
 Pyczog_At_L_Calf
-  rotate: 270
-  xy: 1041, 164
-  size: 52, 94
-  orig: 52, 94
-  offset: 0, 0
-  index: -1
+bounds:1041,164,52,94
+rotate:270
 Pyczog_At_L_Calf_ele
-  rotate: true
-  xy: 800, 248
-  size: 52, 101
-  orig: 52, 101
-  offset: 0, 0
-  index: -1
+bounds:800,248,52,101
+rotate:90
 Pyczog_At_L_Foot
-  rotate: false
-  xy: 137, 877
-  size: 72, 50
-  orig: 72, 50
-  offset: 0, 0
-  index: -1
+bounds:137,877,72,50
 Pyczog_At_L_Forearm
-  rotate: 180
-  xy: 569, 556
-  size: 132, 105
-  orig: 132, 105
-  offset: 0, 0
-  index: -1
+bounds:569,556,132,105
+rotate:180
 Pyczog_At_L_Forearm_ele
-  rotate: false
-  xy: 995, 595
-  size: 145, 105
-  orig: 145, 105
-  offset: 0, 0
-  index: -1
+bounds:995,595,145,105
 Pyczog_At_L_Hand
-  rotate: 180
-  xy: 617, 292
-  size: 95, 85
-  orig: 95, 85
-  offset: 0, 0
-  index: -1
+bounds:617,292,95,85
+rotate:180
 Pyczog_At_L_Hand_a
-  rotate: false
-  xy: 769, 25
-  size: 69, 41
-  orig: 69, 41
-  offset: 0, 0
-  index: -1
+bounds:769,25,69,41
 Pyczog_At_L_Hand_b
-  rotate: false
-  xy: 132, 198
-  size: 45, 24
-  orig: 45, 26
-  offset: 0, 0
-  index: -1
+bounds:132,198,45,24
+offsets:0,0,45,26
 Pyczog_At_R_Calf
-  rotate: 270
-  xy: 649, 92
-  size: 69, 61
-  orig: 69, 61
-  offset: 0, 0
-  index: -1
+bounds:649,92,69,61
+rotate:270
 Pyczog_At_R_Foot
-  rotate: false
-  xy: 497, 613
-  size: 75, 36
-  orig: 75, 37
-  offset: 0, 1
-  index: -1
+bounds:497,613,75,36
+offsets:0,1,75,37
 Pyczog_At_Tail
-  rotate: false
-  xy: 656, 485
-  size: 151, 81
-  orig: 151, 81
-  offset: 0, 0
-  index: -1
+bounds:656,485,151,81
 Pyczog_At_Tail_Top
-  rotate: 180
-  xy: 841, 589
-  size: 118, 123
-  orig: 119, 123
-  offset: 1, 0
-  index: -1
+bounds:841,589,118,123
+offsets:1,0,119,123
+rotate:180
 Pyczog_At_Tail_a
-  rotate: true
-  xy: 2, 788
-  size: 173, 162
-  orig: 173, 162
-  offset: 0, 0
-  index: -1
+bounds:2,788,173,162
+rotate:90
 Pyczog_At_Tail_a_ele
-  rotate: 270
-  xy: 746, 821
-  size: 173, 162
-  orig: 173, 162
-  offset: 0, 0
-  index: -1
+bounds:746,821,173,162
+rotate:270
 Pyczog_At_Tail_ele
-  rotate: false
-  xy: 444, 530
-  size: 151, 81
-  orig: 151, 81
-  offset: 0, 0
-  index: -1
+bounds:444,530,151,81
 Pyczog_At_thorn_a
-  rotate: true
-  xy: 635, 13
-  size: 27, 35
-  orig: 27, 35
-  offset: 0, 0
-  index: -1
+bounds:635,13,27,35
+rotate:90
 Pyczog_At_thorn_b
-  rotate: true
-  xy: 997, 183
-  size: 27, 37
-  orig: 27, 37
-  offset: 0, 0
-  index: -1
+bounds:997,183,27,37
+rotate:90
 Pyczog_At_thorn_c
-  rotate: true
-  xy: 244, 16
-  size: 22, 43
-  orig: 22, 43
-  offset: 0, 0
-  index: -1
+bounds:244,16,22,43
+rotate:90
 Pyczog_At_thorn_d
-  rotate: false
-  xy: 166, 823
-  size: 25, 52
-  orig: 25, 52
-  offset: 0, 0
-  index: -1
+bounds:166,823,25,52
 Pyczog_Atta_Body
-  rotate: false
-  xy: 495, 948
-  size: 267, 169
-  orig: 267, 169
-  offset: 0, 0
-  index: -1
+bounds:495,948,267,169
 Pyczog_Atta_Body_Mane
-  rotate: false
-  xy: 2, 259
-  size: 131, 101
-  orig: 131, 107
-  offset: 0, 0
-  index: -1
+bounds:2,259,131,101
+offsets:0,0,131,107
 Pyczog_Atta_Body_Mane_ele
-  rotate: false
-  xy: 2, 434
-  size: 140, 108
-  orig: 140, 108
-  offset: 0, 0
-  index: -1
+bounds:2,434,140,108
 Pyczog_Atta_Body_ele
-  rotate: false
-  xy: 2, 925
-  size: 266, 192
-  orig: 267, 192
-  offset: 1, 0
-  index: -1
+bounds:2,925,266,192
+offsets:1,0,267,192
 Pyczog_Atta_L_Arm
-  rotate: true
-  xy: 1053, 446
-  size: 100, 101
-  orig: 100, 101
-  offset: 0, 0
-  index: -1
+bounds:1053,446,100,101
+rotate:90
 Pyczog_Atta_L_Foot
-  rotate: false
-  xy: 183, 73
-  size: 89, 36
-  orig: 89, 40
-  offset: 0, 4
-  index: -1
+bounds:183,73,89,36
+offsets:0,4,89,40
 Pyczog_Atta_L_Forearm
-  rotate: 270
-  xy: 1037, 358
-  size: 93, 93
-  orig: 93, 93
-  offset: 0, 0
-  index: -1
+bounds:1037,358,93,93
+rotate:270
 Pyczog_Atta_L_Forearm_a
-  rotate: true
-  xy: 78, 479
-  size: 46, 95
-  orig: 46, 95
-  offset: 0, 0
-  index: -1
+bounds:78,479,46,95
+rotate:90
 Pyczog_Atta_L_Hand_a
-  rotate: false
-  xy: 981, 19
-  size: 34, 33
-  orig: 34, 33
-  offset: 0, 0
-  index: -1
+bounds:981,19,34,33
 Pyczog_Atta_L_Hand_b
-  rotate: false
-  xy: 416, 571
-  size: 26, 21
-  orig: 26, 21
-  offset: 0, 0
-  index: -1
+bounds:416,571,26,21
 Pyczog_Atta_L_Hand_c
-  rotate: 270
-  xy: 68, 32
-  size: 52, 50
-  orig: 52, 50
-  offset: 0, 0
-  index: -1
+bounds:68,32,52,50
+rotate:270
 Pyczog_Atta_L_Hand_e
-  rotate: true
-  xy: 432, 26
-  size: 24, 48
-  orig: 24, 48
-  offset: 0, 0
-  index: -1
+bounds:432,26,24,48
+rotate:90
 Pyczog_Atta_R_Arm
-  rotate: false
-  xy: 942, 328
-  size: 105, 80
-  orig: 105, 85
-  offset: 0, 5
-  index: -1
+bounds:942,328,105,80
+offsets:0,5,105,85
 Pyczog_Atta_R_Forearm
-  rotate: false
-  xy: 867, 480
-  size: 117, 112
-  orig: 117, 112
-  offset: 0, 0
-  index: -1
+bounds:867,480,117,112
 Pyczog_Atta_R_Forearm_ele
-  rotate: false
-  xy: 161, 641
-  size: 140, 112
-  orig: 140, 112
-  offset: 0, 0
-  index: -1
+bounds:161,641,140,112
 Pyczog_Atta_R_Hand
-  rotate: 180
-  xy: 459, 260
-  size: 95, 79
-  orig: 95, 79
-  offset: 0, 0
-  index: -1
+bounds:459,260,95,79
+rotate:180
 Pyczog_Atta_R_Hand_a
-  rotate: false
-  xy: 672, 27
-  size: 68, 43
-  orig: 68, 44
-  offset: 0, 0
-  index: -1
+bounds:672,27,68,43
+offsets:0,0,68,44
 Pyczog_Atta_R_Hand_b
-  rotate: true
-  xy: 2, 200
-  size: 46, 22
-  orig: 46, 26
-  offset: 0, 0
-  index: -1
+bounds:2,200,46,22
+offsets:0,0,46,26
+rotate:90
 Pyczog_Atta_Tail
-  rotate: false
-  xy: 644, 779
-  size: 205, 116
-  orig: 206, 116
-  offset: 0, 0
-  index: -1
+bounds:644,779,205,116
+offsets:0,0,206,116
 Pyczog_Atta_Tail_Top
-  rotate: false
-  xy: 466, 650
-  size: 142, 103
-  orig: 142, 103
-  offset: 0, 0
-  index: -1
+bounds:466,650,142,103
 Pyczog_Atta_Tail_Top_ele
-  rotate: 180
-  xy: 614, 643
-  size: 142, 103
-  orig: 142, 103
-  offset: 0, 0
-  index: -1
+bounds:614,643,142,103
+rotate:180
 Pyczog_Atta_Tail_ele
-  rotate: false
-  xy: 466, 748
-  size: 205, 116
-  orig: 206, 116
-  offset: 0, 0
-  index: -1
+bounds:466,748,205,116
+offsets:0,0,206,116
 Pyczog_Atta_thorn_a
-  rotate: true
-  xy: 2, 21
-  size: 25, 44
-  orig: 25, 44
-  offset: 0, 0
-  index: -1
+bounds:2,21,25,44
+rotate:90
 Pyczog_Atta_thorn_aa
-  rotate: false
-  xy: 381, 932
-  size: 36, 29
-  orig: 36, 29
-  offset: 0, 0
-  index: -1
+bounds:381,932,36,29
 Pyczog_Atta_thorn_b
-  rotate: true
-  xy: 224, 42
-  size: 32, 51
-  orig: 32, 51
-  offset: 0, 0
-  index: -1
+bounds:224,42,32,51
+rotate:90
 Pyczog_Atta_thorn_back
-  rotate: false
-  xy: 437, 305
-  size: 25, 19
-  orig: 25, 19
-  offset: 0, 0
-  index: -1
+bounds:437,305,25,19
 Pyczog_Atta_thorn_bb
-  rotate: false
-  xy: 528, 24
-  size: 47, 24
-  orig: 47, 24
-  offset: 0, 0
-  index: -1
+bounds:528,24,47,24
 Pyczog_Atta_thorn_c
-  rotate: false
-  xy: 711, 71
-  size: 50, 38
-  orig: 50, 38
-  offset: 0, 0
-  index: -1
+bounds:711,71,50,38
 Pyczog_Atta_thorn_cc
-  rotate: false
-  xy: 288, 17
-  size: 40, 22
-  orig: 40, 22
-  offset: 0, 0
-  index: -1
+bounds:288,17,40,22
 Pyczog_Atta_thorn_d
-  rotate: false
-  xy: 1020, 58
-  size: 64, 27
-  orig: 64, 27
-  offset: 0, 0
-  index: -1
+bounds:1020,58,64,27
 Pyczog_Atta_thorn_dd
-  rotate: false
-  xy: 925, 45
-  size: 54, 31
-  orig: 54, 31
-  offset: 0, 0
-  index: -1
+bounds:925,45,54,31
 Pyczog_Atta_thorn_e
-  rotate: false
-  xy: 910, 454
-  size: 51, 24
-  orig: 51, 24
-  offset: 0, 0
-  index: -1
+bounds:910,454,51,24
 Pyczog_Atta_thorn_ee
-  rotate: false
-  xy: 852, 789
-  size: 42, 31
-  orig: 42, 31
-  offset: 0, 0
-  index: -1
+bounds:852,789,42,31
 Pyczog_Atta_thorn_f
-  rotate: false
-  xy: 1020, 28
-  size: 49, 27
-  orig: 49, 27
-  offset: 0, 0
-  index: -1
+bounds:1020,28,49,27
 Pyczog_Atta_thorn_ff
-  rotate: false
-  xy: 808, 516
-  size: 42, 23
-  orig: 42, 23
-  offset: 0, 0
-  index: -1
+bounds:808,516,42,23
 Pyczog_Atta_thorn_g
-  rotate: false
-  xy: 1104, 15
-  size: 40, 22
-  orig: 40, 22
-  offset: 0, 0
-  index: -1
+bounds:1104,15,40,22
 Pyczog_Atta_thorn_h
-  rotate: false
-  xy: 692, 8
-  size: 38, 17
-  orig: 38, 17
-  offset: 0, 0
-  index: -1
+bounds:692,8,38,17
 Pyczog_Body
-  rotate: 180
-  xy: 455, 859
-  size: 230, 152
-  orig: 230, 153
-  offset: 0, 0
-  index: -1
+bounds:455,859,230,152
+offsets:0,0,230,153
+rotate:180
 Pyczog_D_Body
-  rotate: false
-  xy: 754, 949
-  size: 233, 167
-  orig: 233, 167
-  offset: 0, 0
-  index: -1
+bounds:754,949,233,167
 Pyczog_D_Body_fin
-  rotate: false
-  xy: 32, 213
-  size: 126, 60
-  orig: 126, 60
-  offset: 0, 0
-  index: -1
+bounds:32,213,126,60
 Pyczog_D_Head
-  rotate: false
-  xy: 719, 365
-  size: 140, 63
-  orig: 140, 63
-  offset: 0, 0
-  index: -1
+bounds:719,365,140,63
 Pyczog_D_Head_Horn
-  rotate: false
-  xy: 476, 141
-  size: 110, 59
-  orig: 110, 59
-  offset: 0, 0
-  index: -1
+bounds:476,141,110,59
 Pyczog_D_L_Arm
-  rotate: 180
-  xy: 789, 424
-  size: 119, 89
-  orig: 119, 89
-  offset: 0, 0
-  index: -1
+bounds:789,424,119,89
+rotate:180
 Pyczog_D_L_Foot
-  rotate: 270
-  xy: 550, 181
-  size: 56, 88
-  orig: 56, 88
-  offset: 0, 0
-  index: -1
+bounds:550,181,56,88
+rotate:270
 Pyczog_D_L_Foot_a
-  rotate: true
-  xy: 1074, 563
-  size: 31, 68
-  orig: 31, 68
-  offset: 0, 0
-  index: -1
+bounds:1074,563,31,68
+rotate:90
 Pyczog_D_L_Forearm
-  rotate: 180
-  xy: 360, 593
-  size: 138, 98
-  orig: 138, 98
-  offset: 0, 0
-  index: -1
+bounds:360,593,138,98
+rotate:180
 Pyczog_D_L_Hand
-  rotate: 270
-  xy: 580, 361
-  size: 96, 126
-  orig: 96, 126
-  offset: 0, 0
-  index: -1
+bounds:580,361,96,126
+rotate:270
 Pyczog_D_L_Hand_a
-  rotate: false
-  xy: 1041, 345
-  size: 45, 25
-  orig: 48, 25
-  offset: 3, 0
-  index: -1
+bounds:1041,345,45,25
+offsets:3,0,48,25
 Pyczog_D_L_Leg
-  rotate: false
-  xy: 646, 401
-  size: 103, 93
-  orig: 105, 95
-  offset: 2, 0
-  index: -1
+bounds:646,401,103,93
+offsets:2,0,105,95
 Pyczog_D_L_Leg_aa
-  rotate: true
-  xy: 866, 135
-  size: 45, 74
-  orig: 45, 74
-  offset: 0, 0
-  index: -1
+bounds:866,135,45,74
+rotate:90
 Pyczog_D_Mane
-  rotate: false
-  xy: 164, 734
-  size: 213, 130
-  orig: 214, 146
-  offset: 0, 0
-  index: -1
+bounds:164,734,213,130
+offsets:0,0,214,146
 Pyczog_D_Mouth
-  rotate: false
-  xy: 138, 276
-  size: 111, 82
-  orig: 111, 83
-  offset: 0, 0
-  index: -1
+bounds:138,276,111,82
+offsets:0,0,111,83
 Pyczog_D_R_Arm
-  rotate: 180
-  xy: 1079, 786
-  size: 75, 105
-  orig: 75, 105
-  offset: 0, 0
-  index: -1
+bounds:1079,786,75,105
+rotate:180
 Pyczog_D_R_Foot
-  rotate: false
-  xy: 2, 131
-  size: 71, 79
-  orig: 72, 79
-  offset: 1, 0
-  index: -1
+bounds:2,131,71,79
+offsets:1,0,72,79
 Pyczog_D_R_Forearm
-  rotate: 180
-  xy: 909, 883
-  size: 61, 70
-  orig: 61, 73
-  offset: 0, 0
-  index: -1
+bounds:909,883,61,70
+offsets:0,0,61,73
+rotate:180
 Pyczog_D_R_Hand
-  rotate: true
-  xy: 770, 134
-  size: 61, 85
-  orig: 61, 85
-  offset: 0, 0
-  index: -1
+bounds:770,134,61,85
+rotate:90
 Pyczog_D_Tail
-  rotate: 180
-  xy: 294, 674
-  size: 187, 115
-  orig: 187, 117
-  offset: 0, 2
-  index: -1
+bounds:294,674,187,115
+offsets:0,2,187,117
+rotate:180
 Pyczog_D_Tail_A
-  rotate: true
-  xy: 961, 413
-  size: 114, 83
-  orig: 114, 83
-  offset: 0, 0
-  index: -1
+bounds:961,413,114,83
+rotate:90
 Pyczog_D_Tail_top
-  rotate: 180
-  xy: 538, 459
-  size: 121, 102
-  orig: 122, 102
-  offset: 1, 0
-  index: -1
+bounds:538,459,121,102
+offsets:1,0,122,102
+rotate:180
 Pyczog_Ds_L_Calf
-  rotate: 270
-  xy: 286, 295
-  size: 83, 92
-  orig: 83, 92
-  offset: 0, 0
-  index: -1
+bounds:286,295,83,92
+rotate:270
 Pyczog_Ds_L_Foot
-  rotate: false
-  xy: 52, 104
-  size: 74, 60
-  orig: 74, 60
-  offset: 0, 0
-  index: -1
+bounds:52,104,74,60
 Pyczog_Ds_L_Forearm
-  rotate: true
-  xy: 477, 195
-  size: 71, 79
-  orig: 71, 83
-  offset: 0, 0
-  index: -1
+bounds:477,195,71,79
+offsets:0,0,71,83
+rotate:90
 Pyczog_Ds_L_Hand
-  rotate: true
-  xy: 905, 168
-  size: 68, 90
-  orig: 68, 101
-  offset: 0, 1
-  index: -1
+bounds:905,168,68,90
+offsets:0,1,68,101
+rotate:90
 Pyczog_Ds_R_Calf
-  rotate: 180
-  xy: 967, 125
-  size: 77, 55
-  orig: 111, 55
-  offset: 0, 0
-  index: -1
+bounds:967,125,77,55
+offsets:0,0,111,55
+rotate:180
 Pyczog_Ds_R_Foot
-  rotate: 180
-  xy: 523, 95
-  size: 63, 53
-  orig: 65, 53
-  offset: 0, 0
-  index: -1
+bounds:523,95,63,53
+offsets:0,0,65,53
+rotate:180
 Pyczog_Ds_R_Forearm
-  rotate: 180
-  xy: 360, 246
-  size: 101, 71
-  orig: 101, 71
-  offset: 0, 0
-  index: -1
+bounds:360,246,101,71
+rotate:180
 Pyczog_Ds_R_Hand
-  rotate: 180
-  xy: 818, 302
-  size: 104, 79
-  orig: 108, 79
-  offset: 0, 0
-  index: -1
+bounds:818,302,104,79
+offsets:0,0,108,79
+rotate:180
 Pyczog_Ds_R_Leg
-  rotate: 270
-  xy: 1100, 683
-  size: 101, 53
-  orig: 101, 53
-  offset: 0, 0
-  index: -1
+bounds:1100,683,101,53
+rotate:270
 Pyczog_Ds_Tail
-  rotate: false
-  xy: 916, 689
-  size: 184, 122
-  orig: 184, 122
-  offset: 0, 0
-  index: -1
+bounds:916,689,184,122
 Pyczog_Ds_Tail_top
-  rotate: true
-  xy: 46, 610
-  size: 115, 114
-  orig: 115, 114
-  offset: 0, 0
-  index: -1
+bounds:46,610,115,114
+rotate:90
 Pyczog_Ear
-  rotate: false
-  xy: 839, 36
-  size: 61, 30
-  orig: 61, 30
-  offset: 0, 0
-  index: -1
+bounds:839,36,61,30
 Pyczog_Eye
-  rotate: false
-  xy: 577, 7
-  size: 31, 26
-  orig: 31, 26
-  offset: 0, 0
-  index: -1
+bounds:577,7,31,26
 Pyczog_Eyeclose
-  rotate: false
-  xy: 492, 1103
-  size: 18, 14
-  orig: 19, 16
-  offset: 1, 2
-  index: -1
+bounds:492,1103,18,14
+offsets:1,2,19,16
 Pyczog_F_Face
-  rotate: true
-  xy: 118, 95
-  size: 45, 100
-  orig: 45, 100
-  offset: 0, 0
-  index: -1
+bounds:118,95,45,100
+rotate:90
 Pyczog_F_Head
-  rotate: 180
-  xy: 729, 296
-  size: 96, 70
-  orig: 102, 70
-  offset: 6, 0
-  index: -1
+bounds:729,296,96,70
+offsets:6,0,102,70
+rotate:180
 Pyczog_F_Head_Horn
-  rotate: 270
-  xy: 2, 269
-  size: 45, 46
-  orig: 45, 46
-  offset: 0, 0
-  index: -1
+bounds:2,269,45,46
+rotate:270
 Pyczog_F_Head_Horn_A
-  rotate: false
-  xy: 267, 72
-  size: 70, 38
-  orig: 70, 38
-  offset: 0, 0
-  index: -1
+bounds:267,72,70,38
 Pyczog_F_Mouth
-  rotate: false
-  xy: 464, 51
-  size: 59, 65
-  orig: 59, 65
-  offset: 0, 0
-  index: -1
+bounds:464,51,59,65
 Pyczog_F_Mouth_O
-  rotate: true
-  xy: 2, 805
-  size: 58, 64
-  orig: 58, 64
-  offset: 0, 0
-  index: -1
+bounds:2,805,58,64
+rotate:90
 Pyczog_Head
-  rotate: false
-  xy: 624, 193
-  size: 96, 65
-  orig: 96, 65
-  offset: 0, 0
-  index: -1
+bounds:624,193,96,65
 Pyczog_Head_Horn
-  rotate: 180
-  xy: 376, 123
-  size: 97, 64
-  orig: 97, 64
-  offset: 0, 0
-  index: -1
+bounds:376,123,97,64
+rotate:180
 Pyczog_Head_Horn_B
-  rotate: 180
-  xy: 570, 57
-  size: 83, 66
-  orig: 83, 66
-  offset: 0, 0
-  index: -1
+bounds:570,57,83,66
+rotate:180
 Pyczog_L_Arm
-  rotate: 180
-  xy: 275, 445
-  size: 114, 104
-  orig: 115, 104
-  offset: 0, 0
-  index: -1
+bounds:275,445,114,104
+offsets:0,0,115,104
+rotate:180
 Pyczog_L_Calf
-  rotate: 270
-  xy: 682, 151
-  size: 54, 92
-  orig: 54, 92
-  offset: 0, 0
-  index: -1
+bounds:682,151,54,92
+rotate:270
 Pyczog_L_Calf_a
-  rotate: 180
-  xy: 902, 747
-  size: 56, 49
-  orig: 56, 49
-  offset: 0, 0
-  index: -1
+bounds:902,747,56,49
+rotate:180
 Pyczog_L_Calf_az
-  rotate: false
-  xy: 303, 647
-  size: 52, 27
-  orig: 52, 27
-  offset: 0, 0
-  index: -1
+bounds:303,647,52,27
 Pyczog_L_Calf_ele
-  rotate: true
-  xy: 388, 180
-  size: 54, 92
-  orig: 54, 92
-  offset: 0, 0
-  index: -1
+bounds:388,180,54,92
+rotate:90
 Pyczog_L_Finger_a
-  rotate: false
-  xy: 589, 32
-  size: 60, 42
-  orig: 60, 42
-  offset: 0, 0
-  index: -1
+bounds:589,32,60,42
 Pyczog_L_Finger_b
-  rotate: false
-  xy: 889, 16
-  size: 36, 33
-  orig: 36, 33
-  offset: 0, 0
-  index: -1
+bounds:889,16,36,33
 Pyczog_L_Finger_c
-  rotate: false
-  xy: 709, 213
-  size: 34, 30
-  orig: 34, 30
-  offset: 0, 0
-  index: -1
+bounds:709,213,34,30
 Pyczog_L_Finger_d
-  rotate: false
-  xy: 698, 379
-  size: 24, 20
-  orig: 24, 20
-  offset: 0, 0
-  index: -1
+bounds:698,379,24,20
 Pyczog_L_Foot
-  rotate: false
-  xy: 92, 300
-  size: 62, 39
-  orig: 62, 42
-  offset: 0, 3
-  index: -1
+bounds:92,300,62,39
+offsets:0,3,62,42
 Pyczog_L_Forearm
-  rotate: 270
-  xy: 2, 522
-  size: 118, 128
-  orig: 118, 128
-  offset: 0, 0
-  index: -1
+bounds:2,522,118,128
+rotate:270
 Pyczog_L_Forearm_ele
-  rotate: 180
-  xy: 757, 650
-  size: 144, 136
-  orig: 144, 136
-  offset: 0, 0
-  index: -1
+bounds:757,650,144,136
+rotate:180
 Pyczog_L_Hand
-  rotate: 180
-  xy: 991, 86
-  size: 105, 41
-  orig: 129, 41
-  offset: 0, 0
-  index: -1
+bounds:991,86,105,41
+offsets:0,0,129,41
+rotate:180
 Pyczog_L_Hand_bvb
-  rotate: false
-  xy: 169, 10
-  size: 37, 18
-  orig: 37, 18
-  offset: 0, 0
-  index: -1
+bounds:169,10,37,18
 Pyczog_L_Leg
-  rotate: 270
-  xy: 511, 321
-  size: 80, 101
-  orig: 80, 101
-  offset: 0, 0
-  index: -1
+bounds:511,321,80,101
+rotate:270
 Pyczog_L_Leg_a
-  rotate: false
-  xy: 171, 29
-  size: 45, 44
-  orig: 45, 44
-  offset: 0, 0
-  index: -1
+bounds:171,29,45,44
 Pyczog_La_Calf
-  rotate: false
-  xy: 155, 187
-  size: 78, 78
-  orig: 78, 78
-  offset: 0, 0
-  index: -1
+bounds:155,187,78,78
 Pyczog_La_Calf_ele
-  rotate: true
-  xy: 1064, 287
-  size: 78, 90
-  orig: 78, 90
-  offset: 0, 0
-  index: -1
+bounds:1064,287,78,90
+rotate:90
 Pyczog_La_Foot
-  rotate: false
-  xy: 578, 825
-  size: 77, 39
-  orig: 77, 41
-  offset: 0, 2
-  index: -1
+bounds:578,825,77,39
+offsets:0,2,77,41
 Pyczog_Mouth
-  rotate: false
-  xy: 376, 787
-  size: 95, 70
-  orig: 95, 70
-  offset: 0, 0
-  index: -1
+bounds:376,787,95,70
 Pyczog_RF_Ear
-  rotate: true
-  xy: 919, 304
-  size: 55, 47
-  orig: 59, 58
-  offset: 0, 0
-  index: -1
+bounds:919,304,55,47
+offsets:0,0,59,58
+rotate:90
 Pyczog_RF_Eyeclose
-  rotate: false
-  xy: 265, 1100
-  size: 17, 10
-  orig: 17, 11
-  offset: 0, 0
-  index: -1
+bounds:265,1100,17,10
+offsets:0,0,17,11
 Pyczog_RF_Head
-  rotate: 180
-  xy: 202, 238
-  size: 104, 63
-  orig: 106, 64
-  offset: 2, 1
-  index: -1
+bounds:202,238,104,63
+offsets:2,1,106,64
+rotate:180
 Pyczog_RF_Horn
-  rotate: false
-  xy: 724, 1072
-  size: 122, 44
-  orig: 122, 44
-  offset: 0, 0
-  index: -1
+bounds:724,1072,122,44
 Pyczog_RF_Horn_a
-  rotate: false
-  xy: 187, 136
-  size: 120, 41
-  orig: 120, 45
-  offset: 0, 4
-  index: -1
+bounds:187,136,120,41
+offsets:0,4,120,45
 Pyczog_RF_Mouth
-  rotate: 180
-  xy: 631, 249
-  size: 118, 63
-  orig: 118, 63
-  offset: 0, 0
-  index: -1
+bounds:631,249,118,63
+rotate:180
 Pyczog_R_Arm
-  rotate: 270
-  xy: 966, 269
-  size: 70, 96
-  orig: 70, 96
-  offset: 0, 0
-  index: -1
+bounds:966,269,70,96
+rotate:270
 Pyczog_R_Body
-  rotate: false
-  xy: 243, 962
-  size: 269, 154
-  orig: 269, 154
-  offset: 0, 0
-  index: -1
+bounds:243,962,269,154
 Pyczog_R_Calf
-  rotate: true
-  xy: 1087, 71
-  size: 56, 67
-  orig: 56, 67
-  offset: 0, 0
-  index: -1
+bounds:1087,71,56,67
+rotate:90
 Pyczog_R_Finger_a
-  rotate: true
-  xy: 609, 5
-  size: 25, 24
-  orig: 25, 24
-  offset: 0, 0
-  index: -1
+bounds:609,5,25,24
+rotate:90
 Pyczog_R_Finger_b
-  rotate: false
-  xy: 650, 169
-  size: 28, 23
-  orig: 28, 23
-  offset: 0, 0
-  index: -1
+bounds:650,169,28,23
 Pyczog_R_Finger_c
-  rotate: false
-  xy: 1035, 849
-  size: 43, 45
-  orig: 43, 47
-  offset: 0, 0
-  index: -1
+bounds:1035,849,43,45
+offsets:0,0,43,47
 Pyczog_R_Finger_cz
-  rotate: false
-  xy: 115, 26
-  size: 53, 24
-  orig: 53, 24
-  offset: 0, 0
-  index: -1
+bounds:115,26,53,24
 Pyczog_R_Foot
-  rotate: false
-  xy: 1096, 39
-  size: 58, 33
-  orig: 58, 33
-  offset: 0, 0
-  index: -1
+bounds:1096,39,58,33
 Pyczog_R_Forearm
-  rotate: true
-  xy: 236, 176
-  size: 63, 74
-  orig: 63, 74
-  offset: 0, 0
-  index: -1
+bounds:236,176,63,74
+rotate:90
 Pyczog_R_Forearm_aa
-  rotate: 270
-  xy: 313, 148
-  size: 59, 82
-  orig: 59, 82
-  offset: 0, 0
-  index: -1
+bounds:313,148,59,82
+rotate:270
 Pyczog_R_Forearm_aa_ele
-  rotate: 270
-  xy: 113, 143
-  size: 59, 82
-  orig: 59, 82
-  offset: 0, 0
-  index: -1
+bounds:113,143,59,82
+rotate:270
 Pyczog_R_Hand
-  rotate: false
-  xy: 184, 1075
-  size: 80, 42
-  orig: 80, 42
-  offset: 0, 0
-  index: -1
+bounds:184,1075,80,42
 Pyczog_R_Leg
-  rotate: 270
-  xy: 974, 1050
-  size: 67, 88
-  orig: 67, 89
-  offset: 0, 0
-  index: -1
+bounds:974,1050,67,88
+offsets:0,0,67,89
+rotate:270
 Pyczog_R_Leg_a
-  rotate: false
-  xy: 263, 969
-  size: 50, 42
-  orig: 50, 42
-  offset: 0, 0
-  index: -1
+bounds:263,969,50,42
 Pyczog_R_Shoulder
-  rotate: 270
-  xy: 696, 112
-  size: 45, 114
-  orig: 45, 114
-  offset: 0, 0
-  index: -1
+bounds:696,112,45,114
+rotate:270
 Pyczog_Tail
-  rotate: 180
-  xy: 954, 519
-  size: 133, 115
-  orig: 133, 115
-  offset: 0, 0
-  index: -1
+bounds:954,519,133,115
+rotate:180
 Pyczog_Tail_a
-  rotate: true
-  xy: 144, 396
-  size: 86, 92
-  orig: 86, 94
-  offset: 0, 0
-  index: -1
+bounds:144,396,86,92
+offsets:0,0,86,94
+rotate:90
 Pyczog_Tail_a_ele
-  rotate: true
-  xy: 237, 386
-  size: 86, 92
-  orig: 86, 94
-  offset: 0, 0
-  index: -1
+bounds:237,386,86,92
+offsets:0,0,86,94
+rotate:90
 Pyczog_Tail_aa
-  rotate: true
-  xy: 1071, 216
-  size: 70, 83
-  orig: 70, 83
-  offset: 0, 0
-  index: -1
+bounds:1071,216,70,83
+rotate:90
 Pyczog_Tail_aa_ele
-  rotate: true
-  xy: 303, 209
-  size: 70, 83
-  orig: 70, 83
-  offset: 0, 0
-  index: -1
+bounds:303,209,70,83
+rotate:90
 Pyczog_Tail_b
-  rotate: false
-  xy: 184, 326
-  size: 119, 73
-  orig: 119, 74
-  offset: 0, 0
-  index: -1
+bounds:184,326,119,73
+offsets:0,0,119,74
 Pyczog_Tail_bbb
-  rotate: false
-  xy: 119, 51
-  size: 65, 45
-  orig: 65, 45
-  offset: 0, 0
-  index: -1
+bounds:119,51,65,45
 Pyczog_Tail_bs
-  rotate: false
-  xy: 419, 98
-  size: 93, 50
-  orig: 99, 52
-  offset: 0, 0
-  index: -1
+bounds:419,98,93,50
+offsets:0,0,99,52
 Pyczog_Tail_ele
-  rotate: 180
-  xy: 733, 541
-  size: 133, 115
-  orig: 133, 115
-  offset: 0, 0
-  index: -1
+bounds:733,541,133,115
+rotate:180
 Pyczog_U_Head
-  rotate: true
-  xy: 43, 335
-  size: 86, 139
-  orig: 86, 139
-  offset: 0, 0
-  index: -1
+bounds:43,335,86,139
+rotate:90
 Pyczog_U_Head_Horn
-  rotate: true
-  xy: 222, 111
-  size: 39, 99
-  orig: 39, 99
-  offset: 0, 0
-  index: -1
+bounds:222,111,39,99
+rotate:90
 Pyczog_U_Head_Horn_a
-  rotate: false
-  xy: 2, 73
-  size: 93, 63
-  orig: 93, 63
-  offset: 0, 0
-  index: -1
+bounds:2,73,93,63
 Pyczog_U_Head_Horn_b
-  rotate: false
-  xy: 423, 869
-  size: 31, 93
-  orig: 31, 93
-  offset: 0, 0
-  index: -1
+bounds:423,869,31,93
 Pyczog_U_Mouth
-  rotate: true
-  xy: 376, 320
-  size: 77, 137
-  orig: 78, 137
-  offset: 0, 0
-  index: -1
+bounds:376,320,77,137
+offsets:0,0,78,137
+rotate:90
 Pyczog_U_Neck
-  rotate: 270
-  xy: 2, 364
-  size: 102, 89
-  orig: 102, 89
-  offset: 0, 0
-  index: -1
+bounds:2,364,102,89
+rotate:270
 Pyczog_bristle
-  rotate: true
-  xy: 693, 727
-  size: 55, 106
-  orig: 55, 109
-  offset: 0, 3
-  index: -1
+bounds:693,727,55,106
+offsets:0,3,55,109
+rotate:90
 Pyczog_bristle_a
-  rotate: 180
-  xy: 894, 771
-  size: 195, 147
-  orig: 195, 147
-  offset: 0, 0
-  index: -1
+bounds:894,771,195,147
+rotate:180
 Pyczog_bristle_a_ele
-  rotate: 180
-  xy: 195, 827
-  size: 225, 153
-  orig: 226, 153
-  offset: 1, 0
-  index: -1
+bounds:195,827,225,153
+offsets:1,0,226,153
+rotate:180
 Pyczog_sit_Tail
-  rotate: 180
-  xy: 291, 522
-  size: 141, 123
-  orig: 141, 123
-  offset: 0, 0
-  index: -1
+bounds:291,522,141,123
+rotate:180
 Pyczog_sit_Tail_a
-  rotate: false
-  xy: 812, 171
-  size: 67, 76
-  orig: 69, 76
-  offset: 0, 0
-  index: -1
+bounds:812,171,67,76
+offsets:0,0,69,76
 Pyczog_sit_Tail_b
-  rotate: 180
-  xy: 360, 365
-  size: 92, 88
-  orig: 92, 88
-  offset: 0, 0
-  index: -1
+bounds:360,365,92,88
+rotate:180
 Pyczog_sit_Tail_c
-  rotate: 180
-  xy: 462, 395
-  size: 109, 69
-  orig: 109, 69
-  offset: 0, 0
-  index: -1
+bounds:462,395,109,69
+rotate:180
 Pyczog_sit_Tail_e
-  rotate: 180
-  xy: 862, 371
-  size: 103, 79
-  orig: 103, 84
-  offset: 0, 5
-  index: -1
+bounds:862,371,103,79
+offsets:0,5,103,84
+rotate:180
 Pyczog_sit_Tail_ele
-  rotate: 180
-  xy: 161, 543
-  size: 141, 117
-  orig: 141, 123
-  offset: 0, 0
-  index: -1
+bounds:161,543,141,117
+offsets:0,0,141,123
+rotate:180
 Pyczog_thorn_a
-  rotate: true
-  xy: 870, 68
-  size: 38, 54
-  orig: 38, 54
-  offset: 0, 0
-  index: -1
+bounds:870,68,38,54
+rotate:90
 Pyczog_thorn_aa
-  rotate: false
-  xy: 650, 52
-  size: 49, 38
-  orig: 49, 38
-  offset: 0, 0
-  index: -1
+bounds:650,52,49,38
 Pyczog_thorn_b
-  rotate: true
-  xy: 332, 53
-  size: 35, 50
-  orig: 35, 50
-  offset: 0, 0
-  index: -1
+bounds:332,53,35,50
+rotate:90
 Pyczog_thorn_bb
-  rotate: false
-  xy: 762, 60
-  size: 48, 52
-  orig: 48, 52
-  offset: 0, 0
-  index: -1
+bounds:762,60,48,52
 Pyczog_thorn_c
-  rotate: false
-  xy: 751, 443
-  size: 36, 49
-  orig: 36, 49
-  offset: 0, 0
-  index: -1
+bounds:751,443,36,49
 Pyczog_thorn_cc
-  rotate: true
-  xy: 812, 68
-  size: 37, 56
-  orig: 37, 56
-  offset: 0, 0
-  index: -1
+bounds:812,68,37,56
+rotate:90
 Pyczog_thorn_d
-  rotate: false
-  xy: 695, 899
-  size: 50, 49
-  orig: 50, 49
-  offset: 0, 0
-  index: -1
+bounds:695,899,50,49
 Pyczog_thorn_dd
-  rotate: false
-  xy: 2, 649
-  size: 37, 62
-  orig: 37, 62
-  offset: 0, 0
-  index: -1
+bounds:2,649,37,62
 Pyczog_thorn_e
-  rotate: false
-  xy: 283, 41
-  size: 47, 30
-  orig: 47, 30
-  offset: 0, 0
-  index: -1
+bounds:283,41,47,30
 Pyczog_thorn_ee
-  rotate: true
-  xy: 519, 49
-  size: 35, 49
-  orig: 35, 49
-  offset: 0, 0
-  index: -1
+bounds:519,49,35,49
+rotate:90
 Pyczog_thorn_f
-  rotate: false
-  xy: 384, 26
-  size: 46, 28
-  orig: 46, 28
-  offset: 0, 0
-  index: -1
+bounds:384,26,46,28
 Pyczog_thorn_ff
-  rotate: false
-  xy: 2, 48
-  size: 47, 36
-  orig: 47, 36
-  offset: 0, 0
-  index: -1
+bounds:2,48,47,36
 Pyczog_thorn_g
-  rotate: false
-  xy: 482, 22
-  size: 44, 26
-  orig: 44, 26
-  offset: 0, 0
-  index: -1
+bounds:482,22,44,26
 Pyczog_thorn_gg
-  rotate: true
-  xy: 960, 641
-  size: 45, 27
-  orig: 45, 27
-  offset: 0, 0
-  index: -1
+bounds:960,641,45,27
+rotate:90
 Pyczog_thorn_h
-  rotate: false
-  xy: 332, 23
-  size: 43, 28
-  orig: 45, 30
-  offset: 1, 1
-  index: -1
+bounds:332,23,43,28
+offsets:1,1,45,30
 Rope_A
-  rotate: true
-  xy: 812, 108
-  size: 17, 168
-  orig: 17, 168
-  offset: 0, 0
-  index: -1
+bounds:812,108,17,168
+rotate:90

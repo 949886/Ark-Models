@@ -1,13 +1,5 @@
-
 enemy_2142_shsggd.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 C_Gold
-  rotate: false
-  xy: 2, 2
-  size: 150, 79
-  orig: 150, 79
-  offset: 0, 0
-  index: -1
+bounds:2,2,150,79

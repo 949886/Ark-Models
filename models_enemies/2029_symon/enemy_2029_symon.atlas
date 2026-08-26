@@ -1,104 +1,40 @@
-
 enemy_2029_symon.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 C_Body
-  rotate: false
-  xy: 2, 161
-  size: 122, 89
-  orig: 122, 89
-  offset: 0, 0
-  index: -1
+bounds:2,161,122,89
 C_Hair_01
-  rotate: false
-  xy: 115, 57
-  size: 27, 84
-  orig: 27, 84
-  offset: 0, 0
-  index: -1
+bounds:115,57,27,84
 C_Hair_02
-  rotate: false
-  xy: 114, 265
-  size: 42, 82
-  orig: 43, 82
-  offset: 0, 0
-  index: -1
+bounds:114,265,42,82
+offsets:0,0,43,82
 C_Head
-  rotate: true
-  xy: 2, 252
-  size: 84, 121
-  orig: 84, 121
-  offset: 0, 0
-  index: -1
+bounds:2,252,84,121
+rotate:90
 C_Leg_01
-  rotate: 180
-  xy: 101, 337
-  size: 45, 94
-  orig: 45, 94
-  offset: 0, 0
-  index: -1
+bounds:101,337,45,94
+rotate:180
 C_Leg_02
-  rotate: true
-  xy: 2, 11
-  size: 35, 97
-  orig: 35, 97
-  offset: 0, 0
-  index: -1
+bounds:2,11,35,97
+rotate:90
 C_Leg_03
-  rotate: 270
-  xy: 56, 3
-  size: 51, 86
-  orig: 51, 86
-  offset: 0, 0
-  index: -1
+bounds:56,3,51,86
+rotate:270
 C_Leg_04
-  rotate: false
-  xy: 68, 39
-  size: 57, 93
-  orig: 57, 93
-  offset: 0, 0
-  index: -1
+bounds:68,39,57,93
 C_Leg_05
-  rotate: 180
-  xy: 102, 131
-  size: 42, 84
-  orig: 42, 84
-  offset: 0, 0
-  index: -1
+bounds:102,131,42,84
+rotate:180
 C_Leg_L_01
-  rotate: true
-  xy: 2, 109
-  size: 50, 98
-  orig: 50, 98
-  offset: 0, 0
-  index: -1
+bounds:2,109,50,98
+rotate:90
 C_Leg_L_02
-  rotate: true
-  xy: 115, 220
-  size: 30, 33
-  orig: 30, 33
-  offset: 0, 0
-  index: -1
+bounds:115,220,30,33
+rotate:90
 C_Leg_R_01
-  rotate: true
-  xy: 2, 68
-  size: 40, 103
-  orig: 40, 103
-  offset: 0, 0
-  index: -1
+bounds:2,68,40,103
+rotate:90
 C_Leg_R_02
-  rotate: false
-  xy: 98, 439
-  size: 47, 25
-  orig: 47, 25
-  offset: 0, 0
-  index: -1
+bounds:98,439,47,25
 C_Tail
-  rotate: false
-  xy: 2, 337
-  size: 115, 165
-  orig: 115, 165
-  offset: 0, 0
-  index: -1
+bounds:2,337,115,165

@@ -1,174 +1,67 @@
-
 enemy_10108_mjclun.png
-size: 288,288
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:288,288
+filter:Linear,Linear
 Body_A
-  rotate: true
-  xy: 130, 12
-  size: 42, 41
-  orig: 42, 41
-  offset: 0, 0
-  index: -1
+bounds:130,12,42,41
+rotate:90
 Body_B
-  rotate: true
-  xy: 2, 10
-  size: 13, 39
-  orig: 13, 39
-  offset: 0, 0
-  index: -1
+bounds:2,10,13,39
+rotate:90
 Body_C
-  rotate: false
-  xy: 165, 94
-  size: 47, 75
-  orig: 47, 75
-  offset: 0, 0
-  index: -1
+bounds:165,94,47,75
 Body_D
-  rotate: true
-  xy: 152, 29
-  size: 19, 69
-  orig: 19, 69
-  offset: 0, 0
-  index: -1
+bounds:152,29,19,69
+rotate:90
 Body_E
-  rotate: false
-  xy: 226, 240
-  size: 16, 16
-  orig: 16, 16
-  offset: 0, 0
-  index: -1
+bounds:226,240,16,16
 Body_F
-  rotate: false
-  xy: 2, 155
-  size: 90, 102
-  orig: 90, 102
-  offset: 0, 0
-  index: -1
+bounds:2,155,90,102
 Body_G
-  rotate: 180
-  xy: 207, 53
-  size: 70, 59
-  orig: 70, 59
-  offset: 0, 0
-  index: -1
+bounds:207,53,70,59
+rotate:180
 Foot_L
-  rotate: 270
-  xy: 145, 47
-  size: 41, 60
-  orig: 41, 60
-  offset: 0, 0
-  index: -1
+bounds:145,47,41,60
+rotate:270
 Foot_R
-  rotate: true
-  xy: 223, 20
-  size: 42, 57
-  orig: 42, 57
-  offset: 0, 0
-  index: -1
+bounds:223,20,42,57
+rotate:90
 Hand_L
-  rotate: false
-  xy: 246, 192
-  size: 39, 64
-  orig: 39, 66
-  offset: 0, 2
-  index: -1
+bounds:246,192,39,64
+offsets:0,2,39,66
 Hand_R
-  rotate: true
-  xy: 2, 52
-  size: 42, 64
-  orig: 42, 64
-  offset: 0, 0
-  index: -1
+bounds:2,52,42,64
+rotate:90
 Head_A
-  rotate: false
-  xy: 91, 118
-  size: 68, 29
-  orig: 68, 29
-  offset: 0, 0
-  index: -1
+bounds:91,118,68,29
 Head_B
-  rotate: false
-  xy: 96, 12
-  size: 26, 34
-  orig: 26, 34
-  offset: 0, 0
-  index: -1
+bounds:96,12,26,34
 Head_C
-  rotate: true
-  xy: 2, 25
-  size: 25, 49
-  orig: 25, 50
-  offset: 0, 1
-  index: -1
+bounds:2,25,25,49
+offsets:0,1,25,50
+rotate:90
 Head_D
-  rotate: true
-  xy: 53, 21
-  size: 25, 41
-  orig: 25, 41
-  offset: 0, 0
-  index: -1
+bounds:53,21,25,41
+rotate:90
 Head_E
-  rotate: false
-  xy: 165, 178
-  size: 21, 21
-  orig: 21, 21
-  offset: 0, 0
-  index: -1
+bounds:165,178,21,21
 Head_F
-  rotate: false
-  xy: 69, 140
-  size: 20, 13
-  orig: 20, 13
-  offset: 0, 0
-  index: -1
+bounds:69,140,20,13
 Head_G
-  rotate: true
-  xy: 93, 149
-  size: 107, 70
-  orig: 107, 70
-  offset: 0, 0
-  index: -1
+bounds:93,149,107,70
+rotate:90
 Weapon_A
-  rotate: true
-  xy: 165, 112
-  size: 145, 113
-  orig: 145, 113
-  offset: 0, 0
-  index: -1
+bounds:165,112,145,113
+rotate:90
 Weapon_B
-  rotate: true
-  xy: 2, 84
-  size: 69, 153
-  orig: 69, 153
-  offset: 0, 0
-  index: -1
+bounds:2,84,69,153
+rotate:90
 Xue_A
-  rotate: true
-  xy: 260, 159
-  size: 31, 26
-  orig: 31, 26
-  offset: 0, 0
-  index: -1
+bounds:260,159,31,26
+rotate:90
 Xue_B
-  rotate: false
-  xy: 266, 144
-  size: 15, 13
-  orig: 15, 13
-  offset: 0, 0
-  index: -1
+bounds:266,144,15,13
 Xue_C
-  rotate: true
-  xy: 173, 3
-  size: 24, 26
-  orig: 24, 26
-  offset: 0, 0
-  index: -1
+bounds:173,3,24,26
+rotate:90
 Xue_D
-  rotate: false
-  xy: 68, 48
-  size: 60, 37
-  orig: 60, 37
-  offset: 0, 0
-  index: -1
+bounds:68,48,60,37

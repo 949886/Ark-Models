@@ -1,153 +1,48 @@
-
 enemy_1205_sfpin_2.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 Body_1
-  rotate: true
-  xy: 256, 368
-  size: 55, 46
-  orig: 55, 46
-  offset: 0, 0
-  index: -1
+bounds:256,368,55,46
+rotate:90
 Body_2
-  rotate: true
-  xy: 109, 296
-  size: 48, 70
-  orig: 48, 70
-  offset: 0, 0
-  index: -1
+bounds:109,296,48,70
+rotate:90
 Body_3
-  rotate: false
-  xy: 2, 205
-  size: 85, 86
-  orig: 85, 86
-  offset: 0, 0
-  index: -1
+bounds:2,205,85,86
 Bottle
-  rotate: false
-  xy: 109, 346
-  size: 145, 140
-  orig: 145, 140
-  offset: 0, 0
-  index: -1
+bounds:109,346,145,140
 Down_1
-  rotate: false
-  xy: 181, 296
-  size: 54, 48
-  orig: 54, 48
-  offset: 0, 0
-  index: -1
+bounds:181,296,54,48
 Down_2
-  rotate: false
-  xy: 256, 425
-  size: 49, 61
-  orig: 49, 61
-  offset: 0, 0
-  index: -1
+bounds:256,425,49,61
 Down_3
-  rotate: false
-  xy: 89, 248
-  size: 16, 43
-  orig: 16, 43
-  offset: 0, 0
-  index: -1
+bounds:89,248,16,43
 Down_4
-  rotate: false
-  xy: 2, 55
-  size: 24, 52
-  orig: 24, 52
-  offset: 0, 0
-  index: -1
+bounds:2,55,24,52
 Down_X
-  rotate: false
-  xy: 61, 157
-  size: 19, 46
-  orig: 19, 46
-  offset: 0, 0
-  index: -1
+bounds:61,157,19,46
 Dragon_1
-  rotate: false
-  xy: 45, 123
-  size: 12, 27
-  orig: 12, 27
-  offset: 0, 0
-  index: -1
+bounds:45,123,12,27
 Head
-  rotate: false
-  xy: 2, 152
-  size: 57, 51
-  orig: 57, 51
-  offset: 0, 0
-  index: -1
+bounds:2,152,57,51
 L_Leg_1
-  rotate: true
-  xy: 256, 349
-  size: 17, 40
-  orig: 17, 40
-  offset: 0, 0
-  index: -1
+bounds:256,349,17,40
+rotate:90
 L_Leg_2
-  rotate: false
-  xy: 2, 27
-  size: 24, 26
-  orig: 24, 26
-  offset: 0, 0
-  index: -1
+bounds:2,27,24,26
 Mouth_1
-  rotate: false
-  xy: 307, 429
-  size: 44, 57
-  orig: 44, 57
-  offset: 0, 0
-  index: -1
+bounds:307,429,44,57
 Mouth_2
-  rotate: false
-  xy: 2, 109
-  size: 41, 41
-  orig: 41, 41
-  offset: 0, 0
-  index: -1
+bounds:2,109,41,41
 R_Leg_1
-  rotate: false
-  xy: 2, 2
-  size: 24, 23
-  orig: 24, 23
-  offset: 0, 0
-  index: -1
+bounds:2,2,24,23
 R_Leg_2
-  rotate: false
-  xy: 443, 465
-  size: 29, 21
-  orig: 29, 21
-  offset: 0, 0
-  index: -1
+bounds:443,465,29,21
 R_Leg_3
-  rotate: false
-  xy: 237, 301
-  size: 16, 43
-  orig: 16, 43
-  offset: 0, 0
-  index: -1
+bounds:237,301,16,43
 R_Leg_4
-  rotate: false
-  xy: 401, 454
-  size: 40, 32
-  orig: 40, 32
-  offset: 0, 0
-  index: -1
+bounds:401,454,40,32
 Tail_1
-  rotate: false
-  xy: 353, 450
-  size: 46, 36
-  orig: 46, 36
-  offset: 0, 0
-  index: -1
+bounds:353,450,46,36
 Tail_2
-  rotate: false
-  xy: 2, 293
-  size: 105, 193
-  orig: 105, 193
-  offset: 0, 0
-  index: -1
+bounds:2,293,105,193

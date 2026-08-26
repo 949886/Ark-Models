@@ -1,195 +1,66 @@
-
 enemy_5505_arctxi.png
-size: 328,328
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:328,328
+filter:Linear,Linear
 C_Cuan_1
-  rotate: true
-  xy: 262, 122
-  size: 192, 47
-  orig: 192, 47
-  offset: 0, 0
-  index: -1
+bounds:262,122,192,47
+rotate:90
 C_Cuan_10
-  rotate: true
-  xy: 2, 14
-  size: 10, 86
-  orig: 10, 86
-  offset: 0, 0
-  index: -1
+bounds:2,14,10,86
+rotate:90
 C_Cuan_11
-  rotate: false
-  xy: 311, 235
-  size: 9, 79
-  orig: 9, 79
-  offset: 0, 0
-  index: -1
+bounds:311,235,9,79
 C_Cuan_2
-  rotate: true
-  xy: 237, 21
-  size: 30, 38
-  orig: 30, 38
-  offset: 0, 0
-  index: -1
+bounds:237,21,30,38
+rotate:90
 C_Cuan_3
-  rotate: false
-  xy: 89, 3
-  size: 31, 20
-  orig: 31, 20
-  offset: 0, 0
-  index: -1
+bounds:89,3,31,20
 C_Cuan_4
-  rotate: false
-  xy: 152, 14
-  size: 41, 26
-  orig: 41, 26
-  offset: 0, 0
-  index: -1
+bounds:152,14,41,26
 C_Cuan_5
-  rotate: false
-  xy: 237, 53
-  size: 56, 25
-  orig: 56, 25
-  offset: 0, 0
-  index: -1
+bounds:237,53,56,25
 C_Cuan_6
-  rotate: false
-  xy: 2, 30
-  size: 24, 18
-  orig: 24, 18
-  offset: 0, 0
-  index: -1
+bounds:2,30,24,18
 C_Cuan_7
-  rotate: true
-  xy: 295, 58
-  size: 30, 25
-  orig: 30, 25
-  offset: 0, 0
-  index: -1
+bounds:295,58,30,25
+rotate:90
 C_Cuan_8
-  rotate: false
-  xy: 195, 7
-  size: 37, 25
-  orig: 37, 25
-  offset: 0, 0
-  index: -1
+bounds:195,7,37,25
 C_Cuan_9
-  rotate: false
-  xy: 311, 173
-  size: 10, 61
-  orig: 10, 61
-  offset: 0, 0
-  index: -1
+bounds:311,173,10,61
 C_L_Lun_B1
-  rotate: false
-  xy: 295, 89
-  size: 26, 31
-  orig: 26, 31
-  offset: 0, 0
-  index: -1
+bounds:295,89,26,31
 C_L_Lun_B2
-  rotate: true
-  xy: 277, 18
-  size: 34, 34
-  orig: 34, 34
-  offset: 0, 0
-  index: -1
+bounds:277,18,34,34
+rotate:90
 C_R_Lun_B2
-  rotate: true
-  xy: 277, 18
-  size: 34, 34
-  orig: 34, 34
-  offset: 0, 0
-  index: -1
+bounds:277,18,34,34
+rotate:90
 C_L_Lun_F1
-  rotate: false
-  xy: 311, 138
-  size: 9, 15
-  orig: 9, 15
-  offset: 0, 0
-  index: -1
+bounds:311,138,9,15
 C_R_Lun_F1
-  rotate: false
-  xy: 311, 138
-  size: 9, 15
-  orig: 9, 15
-  offset: 0, 0
-  index: -1
+bounds:311,138,9,15
 C_L_Lun_F2
-  rotate: false
-  xy: 78, 25
-  size: 35, 34
-  orig: 35, 34
-  offset: 0, 0
-  index: -1
+bounds:78,25,35,34
 C_Light
-  rotate: false
-  xy: 32, 29
-  size: 45, 31
-  orig: 45, 31
-  offset: 0, 0
-  index: -1
+bounds:32,29,45,31
 C_Light_1
-  rotate: false
-  xy: 2, 84
-  size: 192, 99
-  orig: 192, 99
-  offset: 0, 0
-  index: -1
+bounds:2,84,192,99
 C_Pin
-  rotate: false
-  xy: 2, 185
-  size: 259, 130
-  orig: 259, 130
-  offset: 0, 0
-  index: -1
+bounds:2,185,259,130
 C_R_Lun_B1
-  rotate: false
-  xy: 311, 156
-  size: 9, 16
-  orig: 9, 16
-  offset: 0, 0
-  index: -1
+bounds:311,156,9,16
 C_R_Lun_F2
-  rotate: false
-  xy: 115, 25
-  size: 35, 34
-  orig: 35, 34
-  offset: 0, 0
-  index: -1
+bounds:115,25,35,34
 C_Sai
-  rotate: false
-  xy: 237, 80
-  size: 56, 41
-  orig: 56, 41
-  offset: 0, 0
-  index: -1
+bounds:237,80,56,41
 C_Water
-  rotate: false
-  xy: 2, 41
-  size: 193, 41
-  orig: 193, 41
-  offset: 0, 0
-  index: -1
+bounds:2,41,193,41
 C_body
-  rotate: true
-  xy: 196, 48
-  size: 135, 21
-  orig: 135, 21
-  offset: 0, 0
-  index: -1
+bounds:196,48,135,21
+rotate:90
 C_body_1
-  rotate: true
-  xy: 237, 132
-  size: 52, 20
-  orig: 52, 20
-  offset: 0, 0
-  index: -1
+bounds:237,132,52,20
+rotate:90
 C_body_2
-  rotate: true
-  xy: 219, 34
-  size: 149, 17
-  orig: 149, 17
-  offset: 0, 0
-  index: -1
+bounds:219,34,149,17
+rotate:90

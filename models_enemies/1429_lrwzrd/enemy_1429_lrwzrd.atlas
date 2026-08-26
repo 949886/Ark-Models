@@ -1,13 +1,5 @@
-
 enemy_1429_lrwzrd.png
-size: 228,228
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:228,228
+filter:Linear,Linear
 Head
-  rotate: false
-  xy: 2, 2
-  size: 157, 215
-  orig: 157, 215
-  offset: 0, 0
-  index: -1
+bounds:2,2,157,215

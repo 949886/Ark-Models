@@ -1,125 +1,44 @@
-
 enemy_1051_norwiz.png
-size: 256,256
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:256,256
+filter:Linear,Linear
 C_Collar
-  rotate: true
-  xy: 46, 59
-  size: 61, 30
-  orig: 61, 30
-  offset: 0, 0
-  index: -1
+bounds:46,59,61,30
+rotate:90
 C_Head
-  rotate: false
-  xy: 2, 192
-  size: 67, 62
-  orig: 67, 62
-  offset: 0, 0
-  index: -1
+bounds:2,192,67,62
 C_L_Arm
-  rotate: false
-  xy: 53, 14
-  size: 24, 43
-  orig: 24, 43
-  offset: 0, 0
-  index: -1
+bounds:53,14,24,43
 C_L_Foot
-  rotate: false
-  xy: 70, 135
-  size: 32, 28
-  orig: 32, 28
-  offset: 0, 0
-  index: -1
+bounds:70,135,32,28
 C_L_Hand
-  rotate: false
-  xy: 201, 173
-  size: 40, 32
-  orig: 40, 32
-  offset: 0, 0
-  index: -1
+bounds:201,173,40,32
 C_L_Leg
-  rotate: false
-  xy: 2, 48
-  size: 42, 72
-  orig: 42, 72
-  offset: 0, 0
-  index: -1
+bounds:2,48,42,72
 C_L_Skirt
-  rotate: false
-  xy: 2, 122
-  size: 57, 68
-  orig: 57, 68
-  offset: 0, 0
-  index: -1
+bounds:2,122,57,68
 C_M_Skirt
-  rotate: true
-  xy: 2, 15
-  size: 31, 49
-  orig: 31, 49
-  offset: 0, 0
-  index: -1
+bounds:2,15,31,49
+rotate:90
 C_R_Arm
-  rotate: true
-  xy: 138, 179
-  size: 22, 41
-  orig: 22, 41
-  offset: 0, 0
-  index: -1
+bounds:138,179,22,41
+rotate:90
 C_R_Finger1
-  rotate: false
-  xy: 2, 2
-  size: 21, 10
-  orig: 21, 10
-  offset: 0, 0
-  index: -1
+bounds:2,2,21,10
 C_R_Fingers
-  rotate: true
-  xy: 181, 181
-  size: 20, 15
-  orig: 20, 15
-  offset: 0, 0
-  index: -1
+bounds:181,181,20,15
+rotate:90
 C_R_Foot
-  rotate: false
-  xy: 71, 165
-  size: 33, 28
-  orig: 33, 28
-  offset: 0, 0
-  index: -1
+bounds:71,165,33,28
 C_R_Hand
-  rotate: false
-  xy: 106, 171
-  size: 26, 22
-  orig: 26, 22
-  offset: 0, 0
-  index: -1
+bounds:106,171,26,22
 C_R_Leg
-  rotate: true
-  xy: 71, 195
-  size: 59, 65
-  orig: 59, 65
-  offset: 0, 0
-  index: -1
+bounds:71,195,59,65
+rotate:90
 C_R_Skirt
-  rotate: true
-  xy: 138, 203
-  size: 51, 61
-  orig: 51, 61
-  offset: 0, 0
-  index: -1
+bounds:138,203,51,61
+rotate:90
 C_Waist
-  rotate: false
-  xy: 201, 207
-  size: 47, 47
-  orig: 47, 47
-  offset: 0, 0
-  index: -1
+bounds:201,207,47,47
 C_Weapon
-  rotate: true
-  xy: 61, 133
-  size: 57, 7
-  orig: 57, 7
-  offset: 0, 0
-  index: -1
+bounds:61,133,57,7
+rotate:90

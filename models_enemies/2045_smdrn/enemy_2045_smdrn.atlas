@@ -1,27 +1,13 @@
-
 enemy_2045_smdrn.png
-size: 256,256
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:256,256
+filter:Linear,Linear
 L_Light
-  rotate: true
-  xy: 155, 143
-  size: 10, 8
-  orig: 11, 8
-  offset: 1, 0
-  index: -1
+bounds:155,143,10,8
+offsets:1,0,11,8
+rotate:90
 R_Light
-  rotate: false
-  xy: 155, 155
-  size: 9, 9
-  orig: 10, 9
-  offset: 0, 0
-  index: -1
+bounds:155,155,9,9
+offsets:0,0,10,9
 body
-  rotate: false
-  xy: 2, 101
-  size: 151, 63
-  orig: 152, 63
-  offset: 0, 0
-  index: -1
+bounds:2,101,151,63
+offsets:0,0,152,63

@@ -1,76 +1,30 @@
-
 enemy_2070_skzfbx.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 A_L_WheelA
-  rotate: true
-  xy: 25, 4
-  size: 19, 23
-  orig: 19, 23
-  offset: 0, 0
-  index: -1
+bounds:25,4,19,23
+rotate:90
 A_L_WheelB
-  rotate: false
-  xy: 50, 7
-  size: 16, 16
-  orig: 16, 16
-  offset: 0, 0
-  index: -1
+bounds:50,7,16,16
 A_L_WheelC
-  rotate: false
-  xy: 75, 7
-  size: 60, 60
-  orig: 60, 60
-  offset: 0, 0
-  index: -1
+bounds:75,7,60,60
 A_R_WheelA
-  rotate: true
-  xy: 2, 2
-  size: 21, 22
-  orig: 21, 22
-  offset: 0, 0
-  index: -1
+bounds:2,2,21,22
+rotate:90
 A_R_WheelB
-  rotate: false
-  xy: 137, 9
-  size: 13, 13
-  orig: 14, 14
-  offset: 0, 1
-  index: -1
+bounds:137,9,13,13
+offsets:0,1,14,14
 A_R_WheelC
-  rotate: false
-  xy: 137, 24
-  size: 43, 43
-  orig: 43, 43
-  offset: 0, 0
-  index: -1
+bounds:137,24,43,43
 Base
-  rotate: true
-  xy: 133, 69
-  size: 127, 52
-  orig: 127, 52
-  offset: 0, 0
-  index: -1
+bounds:133,69,127,52
+rotate:90
 Base_Fly
-  rotate: false
-  xy: 2, 68
-  size: 71, 127
-  orig: 71, 127
-  offset: 0, 0
-  index: -1
+bounds:2,68,71,127
 Lid
-  rotate: true
-  xy: 75, 73
-  size: 122, 56
-  orig: 122, 56
-  offset: 0, 0
-  index: -1
+bounds:75,73,122,56
+rotate:90
 Stack
-  rotate: true
-  xy: 2, 25
-  size: 41, 67
-  orig: 42, 67
-  offset: 0, 0
-  index: -1
+bounds:2,25,41,67
+offsets:0,0,42,67
+rotate:90

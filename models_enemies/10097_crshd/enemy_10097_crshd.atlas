@@ -1,230 +1,84 @@
-
 enemy_10097_crshd.png
-size: 300,300
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:300,300
+filter:Linear,Linear
 C_Body
-  rotate: true
-  xy: 120, 103
-  size: 56, 67
-  orig: 56, 67
-  offset: 0, 0
-  index: -1
+bounds:120,103,56,67
+rotate:90
 C_Book
-  rotate: false
-  xy: 2, 146
-  size: 130, 137
-  orig: 130, 137
-  offset: 0, 0
-  index: -1
+bounds:2,146,130,137
 C_Book_2
-  rotate: true
-  xy: 134, 161
-  size: 122, 56
-  orig: 122, 56
-  offset: 0, 0
-  index: -1
+bounds:134,161,122,56
+rotate:90
 C_Book_Paper
-  rotate: false
-  xy: 58, 4
-  size: 59, 22
-  orig: 59, 22
-  offset: 0, 0
-  index: -1
+bounds:58,4,59,22
 C_Book_Paper2
-  rotate: false
-  xy: 150, 81
-  size: 90, 32
-  orig: 90, 32
-  offset: 0, 0
-  index: -1
+bounds:150,81,90,32
 C_Earphone
-  rotate: true
-  xy: 208, 40
-  size: 39, 32
-  orig: 39, 32
-  offset: 0, 0
-  index: -1
+bounds:208,40,39,32
+rotate:90
 C_Earphone_Line
-  rotate: 180
-  xy: 218, 6
-  size: 50, 38
-  orig: 50, 38
-  offset: 0, 0
-  index: -1
+bounds:218,6,50,38
+rotate:180
 C_Face
-  rotate: true
-  xy: 254, 219
-  size: 64, 32
-  orig: 64, 32
-  offset: 0, 0
-  index: -1
+bounds:254,219,64,32
+rotate:90
 C_Hat
-  rotate: false
-  xy: 192, 158
-  size: 76, 53
-  orig: 76, 53
-  offset: 0, 0
-  index: -1
+bounds:192,158,76,53
 C_Hat_B
-  rotate: false
-  xy: 270, 159
-  size: 20, 16
-  orig: 20, 16
-  offset: 0, 0
-  index: -1
+bounds:270,159,20,16
 C_Head
-  rotate: true
-  xy: 192, 213
-  size: 70, 60
-  orig: 70, 60
-  offset: 0, 0
-  index: -1
+bounds:192,213,70,60
+rotate:90
 C_Hip
-  rotate: false
-  xy: 70, 89
-  size: 66, 34
-  orig: 66, 39
-  offset: 0, 0
-  index: -1
+bounds:70,89,66,34
+offsets:0,0,66,39
 C_L_Arm_1
-  rotate: 270
-  xy: 173, 14
-  size: 32, 38
-  orig: 32, 38
-  offset: 0, 0
-  index: -1
+bounds:173,14,32,38
+rotate:270
 C_L_Arm_2
-  rotate: true
-  xy: 258, 108
-  size: 48, 38
-  orig: 48, 38
-  offset: 0, 0
-  index: -1
+bounds:258,108,48,38
+rotate:90
 C_L_Coat
-  rotate: true
-  xy: 2, 105
-  size: 39, 67
-  orig: 39, 67
-  offset: 0, 0
-  index: -1
+bounds:2,105,39,67
+rotate:90
 C_L_Ear
-  rotate: true
-  xy: 35, 5
-  size: 29, 31
-  orig: 29, 31
-  offset: 0, 0
-  index: -1
+bounds:35,5,29,31
+rotate:90
 C_L_Foot
-  rotate: false
-  xy: 86, 27
-  size: 42, 23
-  orig: 42, 23
-  offset: 0, 0
-  index: -1
+bounds:86,27,42,23
 C_L_Hand
-  rotate: false
-  xy: 2, 16
-  size: 31, 26
-  orig: 31, 26
-  offset: 0, 0
-  index: -1
+bounds:2,16,31,26
 C_L_Hand_Finger
-  rotate: false
-  xy: 244, 138
-  size: 11, 18
-  orig: 11, 18
-  offset: 0, 0
-  index: -1
+bounds:244,138,11,18
 C_L_Leg_1
-  rotate: false
-  xy: 270, 177
-  size: 26, 40
-  orig: 26, 40
-  offset: 0, 0
-  index: -1
+bounds:270,177,26,40
 C_L_Leg_2
-  rotate: 180
-  xy: 2, 44
-  size: 30, 47
-  orig: 30, 47
-  offset: 0, 0
-  index: -1
+bounds:2,44,30,47
+rotate:180
 C_L_Leg_Sleeve
-  rotate: false
-  xy: 21, 68
-  size: 49, 38
-  orig: 49, 38
-  offset: 0, 0
-  index: -1
+bounds:21,68,49,38
 C_R_Arm_1
-  rotate: true
-  xy: 86, 54
-  size: 32, 40
-  orig: 32, 40
-  offset: 0, 0
-  index: -1
+bounds:86,54,32,40
+rotate:90
 C_R_Arm_2
-  rotate: false
-  xy: 128, 52
-  size: 36, 36
-  orig: 36, 36
-  offset: 0, 0
-  index: -1
+bounds:128,52,36,36
 C_R_Ear
-  rotate: false
-  xy: 277, 9
-  size: 21, 28
-  orig: 21, 28
-  offset: 0, 0
-  index: -1
+bounds:277,9,21,28
 C_R_Foot
-  rotate: false
-  xy: 130, 22
-  size: 41, 23
-  orig: 41, 23
-  offset: 0, 0
-  index: -1
+bounds:130,22,41,23
 C_R_Hand
-  rotate: false
-  xy: 52, 34
-  size: 32, 32
-  orig: 32, 32
-  offset: 0, 0
-  index: -1
+bounds:52,34,32,32
 C_R_Leg_1
-  rotate: true
-  xy: 166, 47
-  size: 32, 40
-  orig: 32, 40
-  offset: 0, 0
-  index: -1
+bounds:166,47,32,40
+rotate:90
 C_R_Leg_2
-  rotate: true
-  xy: 242, 38
-  size: 31, 42
-  orig: 31, 42
-  offset: 0, 0
-  index: -1
+bounds:242,38,31,42
+rotate:90
 C_R_Leg_Sleeve
-  rotate: 180
-  xy: 242, 67
-  size: 45, 40
-  orig: 45, 40
-  offset: 0, 0
-  index: -1
+bounds:242,67,45,40
+rotate:180
 C_Sweat
-  rotate: true
-  xy: 69, 128
-  size: 16, 37
-  orig: 16, 37
-  offset: 0, 0
-  index: -1
+bounds:69,128,16,37
+rotate:90
 C_Tail
-  rotate: false
-  xy: 188, 100
-  size: 69, 56
-  orig: 69, 56
-  offset: 0, 0
-  index: -1
+bounds:188,100,69,56

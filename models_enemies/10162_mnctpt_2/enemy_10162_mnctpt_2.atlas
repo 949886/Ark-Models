@@ -1,223 +1,79 @@
-
 enemy_10162_mnctpt_2.png
-size: 352,352
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:352,352
+filter:Linear,Linear
 C_arm_L1
-  rotate: false
-  xy: 36, 16
-  size: 33, 31
-  orig: 33, 31
-  offset: 0, 0
-  index: -1
+bounds:36,16,33,31
 C_arm_L2
-  rotate: true
-  xy: 287, 16
-  size: 35, 27
-  orig: 35, 27
-  offset: 0, 0
-  index: -1
+bounds:287,16,35,27
+rotate:90
 C_arm_L3
-  rotate: false
-  xy: 318, 82
-  size: 24, 29
-  orig: 24, 29
-  offset: 0, 0
-  index: -1
+bounds:318,82,24,29
 C_arm_R0
-  rotate: false
-  xy: 2, 16
-  size: 32, 33
-  orig: 32, 33
-  offset: 0, 0
-  index: -1
+bounds:2,16,32,33
 C_arm_R1
-  rotate: true
-  xy: 333, 330
-  size: 20, 13
-  orig: 20, 13
-  offset: 0, 0
-  index: -1
+bounds:333,330,20,13
+rotate:90
 C_arm_R2
-  rotate: false
-  xy: 257, 164
-  size: 18, 15
-  orig: 18, 15
-  offset: 0, 0
-  index: -1
+bounds:257,164,18,15
 C_arm_R3
-  rotate: false
-  xy: 161, 81
-  size: 20, 20
-  orig: 20, 20
-  offset: 0, 0
-  index: -1
+bounds:161,81,20,20
 C_arm_R4
-  rotate: false
-  xy: 316, 15
-  size: 25, 23
-  orig: 25, 23
-  offset: 0, 0
-  index: -1
+bounds:316,15,25,23
 C_arm_R5
-  rotate: true
-  xy: 318, 113
-  size: 27, 26
-  orig: 28, 26
-  offset: 1, 0
-  index: -1
+bounds:318,113,27,26
+offsets:1,0,28,26
+rotate:90
 C_arm_R6
-  rotate: 270
-  xy: 71, 3
-  size: 33, 22
-  orig: 33, 22
-  offset: 0, 0
-  index: -1
+bounds:71,3,33,22
+rotate:270
 C_body1
-  rotate: false
-  xy: 116, 34
-  size: 46, 67
-  orig: 46, 67
-  offset: 0, 0
-  index: -1
+bounds:116,34,46,67
 C_body2
-  rotate: false
-  xy: 241, 13
-  size: 44, 38
-  orig: 44, 38
-  offset: 0, 0
-  index: -1
+bounds:241,13,44,38
 C_head1
-  rotate: 180
-  xy: 197, 6
-  size: 35, 22
-  orig: 35, 22
-  offset: 0, 0
-  index: -1
+bounds:197,6,35,22
+rotate:180
 C_head2
-  rotate: false
-  xy: 184, 125
-  size: 91, 80
-  orig: 91, 80
-  offset: 0, 0
-  index: -1
+bounds:184,125,91,80
 C_leg_L1
-  rotate: 180
-  xy: 136, 16
-  size: 38, 20
-  orig: 38, 20
-  offset: 0, 0
-  index: -1
+bounds:136,16,38,20
+rotate:180
 C_leg_R1
-  rotate: 180
-  xy: 136, 16
-  size: 38, 20
-  orig: 38, 20
-  offset: 0, 0
-  index: -1
+bounds:136,16,38,20
+rotate:180
 C_leg_L2
-  rotate: true
-  xy: 292, 40
-  size: 42, 41
-  orig: 42, 41
-  offset: 0, 0
-  index: -1
+bounds:292,40,42,41
+rotate:90
 C_leg_L3
-  rotate: false
-  xy: 204, 22
-  size: 37, 44
-  orig: 37, 44
-  offset: 0, 0
-  index: -1
+bounds:204,22,37,44
 C_leg_R2
-  rotate: 180
-  xy: 163, 28
-  size: 44, 39
-  orig: 44, 39
-  offset: 0, 0
-  index: -1
+bounds:163,28,44,39
+rotate:180
 C_leg_R3
-  rotate: true
-  xy: 90, 17
-  size: 33, 40
-  orig: 33, 40
-  offset: 0, 0
-  index: -1
+bounds:90,17,33,40
+rotate:90
 C_vehicle1
-  rotate: true
-  xy: 277, 142
-  size: 62, 56
-  orig: 62, 56
-  offset: 0, 0
-  index: -1
+bounds:277,142,62,56
+rotate:90
 C_vehicle2
-  rotate: false
-  xy: 2, 200
-  size: 194, 150
-  orig: 194, 150
-  offset: 0, 0
-  index: -1
+bounds:2,200,194,150
 C_vehicle3
-  rotate: false
-  xy: 248, 53
-  size: 42, 29
-  orig: 42, 29
-  offset: 0, 0
-  index: -1
+bounds:248,53,42,29
 C_vehicle4
-  rotate: false
-  xy: 2, 103
-  size: 180, 95
-  orig: 180, 96
-  offset: 0, 1
-  index: -1
+bounds:2,103,180,95
+offsets:0,1,180,96
 C_vehicle5
-  rotate: false
-  xy: 198, 206
-  size: 133, 144
-  orig: 133, 144
-  offset: 0, 0
-  index: -1
+bounds:198,206,133,144
 C_vehicle6
-  rotate: false
-  xy: 254, 84
-  size: 62, 56
-  orig: 62, 56
-  offset: 0, 0
-  index: -1
+bounds:254,84,62,56
 C_vehicle7
-  rotate: false
-  xy: 254, 84
-  size: 62, 56
-  orig: 62, 56
-  offset: 0, 0
-  index: -1
+bounds:254,84,62,56
 C_weapon0
-  rotate: false
-  xy: 62, 49
-  size: 52, 52
-  orig: 52, 52
-  offset: 0, 0
-  index: -1
+bounds:62,49,52,52
 C_weapon1
-  rotate: true
-  xy: 2, 51
-  size: 50, 58
-  orig: 50, 58
-  offset: 0, 0
-  index: -1
+bounds:2,51,50,58
+rotate:90
 C_weapon2
-  rotate: false
-  xy: 333, 318
-  size: 13, 10
-  orig: 13, 10
-  offset: 0, 0
-  index: -1
+bounds:333,318,13,10
 C_weapon3
-  rotate: false
-  xy: 184, 67
-  size: 62, 56
-  orig: 62, 56
-  offset: 0, 0
-  index: -1
+bounds:184,67,62,56

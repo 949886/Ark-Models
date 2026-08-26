@@ -1,153 +1,47 @@
-
 enemy_4064_mupenb.png
-size: 416,416
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:416,416
+filter:Linear,Linear
 0
-  rotate: false
-  xy: 2, 119
-  size: 75, 67
-  orig: 75, 67
-  offset: 0, 0
-  index: -1
+bounds:2,119,75,67
 1
-  rotate: false
-  xy: 138, 46
-  size: 64, 60
-  orig: 64, 60
-  offset: 0, 0
-  index: -1
+bounds:138,46,64,60
 10
-  rotate: false
-  xy: 226, 196
-  size: 104, 76
-  orig: 104, 76
-  offset: 0, 0
-  index: -1
+bounds:226,196,104,76
 2
-  rotate: false
-  xy: 223, 60
-  size: 71, 64
-  orig: 71, 64
-  offset: 0, 0
-  index: -1
+bounds:223,60,71,64
 3
-  rotate: false
-  xy: 2, 54
-  size: 70, 63
-  orig: 70, 63
-  offset: 0, 0
-  index: -1
+bounds:2,54,70,63
 4
-  rotate: false
-  xy: 73, 53
-  size: 63, 62
-  orig: 63, 62
-  offset: 0, 0
-  index: -1
+bounds:73,53,63,62
 5
-  rotate: false
-  xy: 226, 125
-  size: 76, 68
-  orig: 76, 68
-  offset: 0, 0
-  index: -1
+bounds:226,125,76,68
 6
-  rotate: true
-  xy: 155, 109
-  size: 75, 66
-  orig: 75, 66
-  offset: 0, 0
-  index: -1
+bounds:155,109,75,66
+rotate:90
 7
-  rotate: false
-  xy: 304, 70
-  size: 75, 62
-  orig: 75, 62
-  offset: 0, 0
-  index: -1
+bounds:304,70,75,62
 8
-  rotate: false
-  xy: 78, 117
-  size: 75, 66
-  orig: 75, 66
-  offset: 0, 0
-  index: -1
+bounds:78,117,75,66
 9
-  rotate: false
-  xy: 332, 203
-  size: 77, 68
-  orig: 77, 68
-  offset: 0, 0
-  index: -1
+bounds:332,203,77,68
 CircleA
-  rotate: false
-  xy: 332, 133
-  size: 76, 68
-  orig: 76, 68
-  offset: 0, 0
-  index: -1
+bounds:332,133,76,68
 CircleB
-  rotate: false
-  xy: 2, 189
-  size: 97, 86
-  orig: 97, 86
-  offset: 0, 0
-  index: -1
+bounds:2,189,97,86
 CircleC
-  rotate: false
-  xy: 296, 10
-  size: 65, 58
-  orig: 65, 58
-  offset: 0, 0
-  index: -1
+bounds:296,10,65,58
 CircleD
-  rotate: false
-  xy: 203, 3
-  size: 63, 56
-  orig: 63, 56
-  offset: 0, 0
-  index: -1
+bounds:203,3,63,56
 CircleE
-  rotate: true
-  xy: 340, 295
-  size: 80, 71
-  orig: 80, 71
-  offset: 0, 0
-  index: -1
+bounds:340,295,80,71
+rotate:90
 HatA
-  rotate: false
-  xy: 118, 185
-  size: 106, 90
-  orig: 106, 90
-  offset: 0, 0
-  index: -1
+bounds:118,185,106,90
 HatB
-  rotate: false
-  xy: 2, 276
-  size: 115, 100
-  orig: 115, 100
-  offset: 0, 0
-  index: -1
+bounds:2,276,115,100
 HatC
-  rotate: false
-  xy: 118, 277
-  size: 115, 99
-  orig: 115, 99
-  offset: 0, 0
-  index: -1
+bounds:118,277,115,99
 Main
-  rotate: false
-  xy: 235, 273
-  size: 103, 103
-  orig: 103, 103
-  offset: 0, 0
-  index: -1
+bounds:235,273,103,103
 On
-  rotate: false
-  xy: 304, 169
-  size: 24, 25
-  orig: 24, 25
-  offset: 0, 0
-  index: -1
+bounds:304,169,24,25

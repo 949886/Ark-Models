@@ -1,181 +1,57 @@
-
 enemy_1033_handax_2.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 C_Band
-  rotate: false
-  xy: 168, 438
-  size: 75, 21
-  orig: 75, 21
-  offset: 0, 0
-  index: -1
+bounds:168,438,75,21
 C_Belt
-  rotate: false
-  xy: 56, 203
-  size: 9, 34
-  orig: 9, 34
-  offset: 0, 0
-  index: -1
+bounds:56,203,9,34
 C_Body
-  rotate: false
-  xy: 2, 340
-  size: 90, 89
-  orig: 90, 89
-  offset: 0, 0
-  index: -1
+bounds:2,340,90,89
 C_Collar
-  rotate: false
-  xy: 2, 239
-  size: 64, 50
-  orig: 64, 50
-  offset: 0, 0
-  index: -1
+bounds:2,239,64,50
 C_Head
-  rotate: false
-  xy: 94, 368
-  size: 68, 61
-  orig: 68, 61
-  offset: 0, 0
-  index: -1
+bounds:94,368,68,61
 C_Hip
-  rotate: false
-  xy: 278, 481
-  size: 91, 29
-  orig: 91, 29
-  offset: 0, 0
-  index: -1
+bounds:278,481,91,29
 C_HoodB
-  rotate: false
-  xy: 2, 291
-  size: 86, 47
-  orig: 86, 47
-  offset: 0, 0
-  index: -1
+bounds:2,291,86,47
 C_HoodF
-  rotate: false
-  xy: 168, 461
-  size: 108, 49
-  orig: 108, 49
-  offset: 0, 0
-  index: -1
+bounds:168,461,108,49
 C_L_Arm
-  rotate: true
-  xy: 371, 466
-  size: 44, 52
-  orig: 44, 52
-  offset: 0, 0
-  index: -1
+bounds:371,466,44,52
+rotate:90
 C_L_Calf
-  rotate: false
-  xy: 2, 180
-  size: 52, 57
-  orig: 52, 57
-  offset: 0, 0
-  index: -1
+bounds:2,180,52,57
 C_L_Finger_A
-  rotate: false
-  xy: 146, 342
-  size: 17, 24
-  orig: 17, 24
-  offset: 0, 0
-  index: -1
+bounds:146,342,17,24
 C_L_Finger_B
-  rotate: false
-  xy: 245, 442
-  size: 29, 17
-  orig: 29, 17
-  offset: 0, 0
-  index: -1
+bounds:245,442,29,17
 C_L_Foot
-  rotate: true
-  xy: 68, 241
-  size: 48, 27
-  orig: 48, 27
-  offset: 0, 0
-  index: -1
+bounds:68,241,48,27
+rotate:90
 C_L_Forearm
-  rotate: false
-  xy: 97, 246
-  size: 43, 44
-  orig: 43, 44
-  offset: 0, 0
-  index: -1
+bounds:97,246,43,44
 C_L_Hand
-  rotate: true
-  xy: 475, 479
-  size: 31, 35
-  orig: 31, 35
-  offset: 0, 0
-  index: -1
+bounds:475,479,31,35
+rotate:90
 C_L_Kneepad
-  rotate: false
-  xy: 90, 292
-  size: 48, 36
-  orig: 48, 36
-  offset: 0, 0
-  index: -1
+bounds:90,292,48,36
 C_L_Leg
-  rotate: false
-  xy: 2, 15
-  size: 47, 52
-  orig: 47, 52
-  offset: 0, 0
-  index: -1
+bounds:2,15,47,52
 C_R_Arm
-  rotate: true
-  xy: 2, 124
-  size: 54, 52
-  orig: 54, 52
-  offset: 0, 0
-  index: -1
+bounds:2,124,54,52
+rotate:90
 C_R_Calf
-  rotate: false
-  xy: 2, 69
-  size: 52, 53
-  orig: 52, 53
-  offset: 0, 0
-  index: -1
+bounds:2,69,52,53
 C_R_Foot
-  rotate: false
-  xy: 278, 453
-  size: 48, 26
-  orig: 48, 26
-  offset: 0, 0
-  index: -1
+bounds:278,453,48,26
 C_R_Forearm
-  rotate: false
-  xy: 366, 433
-  size: 47, 31
-  orig: 47, 31
-  offset: 0, 0
-  index: -1
+bounds:366,433,47,31
 C_R_Hand
-  rotate: false
-  xy: 328, 437
-  size: 36, 42
-  orig: 36, 42
-  offset: 0, 0
-  index: -1
+bounds:328,437,36,42
 C_R_Kneepad
-  rotate: false
-  xy: 94, 330
-  size: 50, 36
-  orig: 50, 36
-  offset: 0, 0
-  index: -1
+bounds:94,330,50,36
 C_R_Leg
-  rotate: false
-  xy: 425, 467
-  size: 48, 43
-  orig: 48, 43
-  offset: 0, 0
-  index: -1
+bounds:425,467,48,43
 C_Weapon
-  rotate: false
-  xy: 2, 431
-  size: 164, 79
-  orig: 164, 79
-  offset: 0, 0
-  index: -1
+bounds:2,431,164,79

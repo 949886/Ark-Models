@@ -1,69 +1,22 @@
-
 enemy_6024_crnbug.png
-size: 256,256
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:256,256
+filter:Linear,Linear
 A
-  rotate: false
-  xy: 20, 125
-  size: 6, 8
-  orig: 6, 8
-  offset: 0, 0
-  index: -1
+bounds:20,125,6,8
 B
-  rotate: false
-  xy: 2, 122
-  size: 17, 24
-  orig: 17, 29
-  offset: 0, 5
-  index: -1
+bounds:2,122,17,24
+offsets:0,5,17,29
 Body
-  rotate: false
-  xy: 2, 50
-  size: 143, 95
-  orig: 143, 95
-  offset: 0, 0
-  index: -1
+bounds:2,50,143,95
 C
-  rotate: false
-  xy: 68, 54
-  size: 12, 14
-  orig: 12, 14
-  offset: 0, 0
-  index: -1
+bounds:68,54,12,14
 D
-  rotate: false
-  xy: 97, 53
-  size: 14, 40
-  orig: 14, 40
-  offset: 0, 0
-  index: -1
+bounds:97,53,14,40
 E
-  rotate: false
-  xy: 54, 56
-  size: 12, 28
-  orig: 12, 28
-  offset: 0, 0
-  index: -1
+bounds:54,56,12,28
 F
-  rotate: false
-  xy: 108, 56
-  size: 14, 10
-  orig: 14, 10
-  offset: 0, 0
-  index: -1
+bounds:108,56,14,10
 G
-  rotate: false
-  xy: 67, 71
-  size: 14, 12
-  orig: 14, 12
-  offset: 0, 0
-  index: -1
+bounds:67,71,14,12
 H
-  rotate: false
-  xy: 2, 56
-  size: 25, 41
-  orig: 25, 41
-  offset: 0, 0
-  index: -1
+bounds:2,56,25,41

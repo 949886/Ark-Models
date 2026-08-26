@@ -1,174 +1,59 @@
-
 enemy_1244_ltssch.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 C_Back_Cloth
-  rotate: false
-  xy: 86, 272
-  size: 67, 68
-  orig: 67, 68
-  offset: 0, 0
-  index: -1
+bounds:86,272,67,68
 C_Belt
-  rotate: true
-  xy: 86, 421
-  size: 85, 27
-  orig: 85, 27
-  offset: 0, 0
-  index: -1
+bounds:86,421,85,27
+rotate:90
 C_Cloth
-  rotate: false
-  xy: 2, 131
-  size: 101, 135
-  orig: 101, 135
-  offset: 0, 0
-  index: -1
+bounds:2,131,101,135
 C_Head
-  rotate: false
-  xy: 155, 303
-  size: 32, 39
-  orig: 32, 39
-  offset: 0, 0
-  index: -1
+bounds:155,303,32,39
 C_L_Calf
-  rotate: false
-  xy: 166, 451
-  size: 30, 55
-  orig: 30, 55
-  offset: 0, 0
-  index: -1
+bounds:166,451,30,55
 C_L_Cloth
-  rotate: false
-  xy: 76, 6
-  size: 122, 123
-  orig: 122, 123
-  offset: 0, 0
-  index: -1
+bounds:76,6,122,123
 C_L_Ear
-  rotate: false
-  xy: 138, 344
-  size: 27, 19
-  orig: 27, 19
-  offset: 0, 0
-  index: -1
+bounds:138,344,27,19
 C_L_Foot
-  rotate: true
-  xy: 160, 182
-  size: 43, 25
-  orig: 43, 25
-  offset: 0, 0
-  index: -1
+bounds:160,182,43,25
+rotate:90
 C_L_Hand
-  rotate: true
-  xy: 148, 135
-  size: 33, 31
-  orig: 33, 31
-  offset: 0, 0
-  index: -1
+bounds:148,135,33,31
+rotate:90
 C_L_Hat
-  rotate: true
-  xy: 115, 430
-  size: 76, 49
-  orig: 76, 49
-  offset: 0, 0
-  index: -1
+bounds:115,430,76,49
+rotate:90
 C_L_Horn
-  rotate: false
-  xy: 155, 272
-  size: 38, 29
-  orig: 38, 29
-  offset: 0, 0
-  index: -1
+bounds:155,272,38,29
 C_L_Leg
-  rotate: true
-  xy: 105, 131
-  size: 28, 41
-  orig: 28, 41
-  offset: 0, 0
-  index: -1
+bounds:105,131,28,41
+rotate:90
 C_L_Scarf
-  rotate: false
-  xy: 86, 342
-  size: 50, 77
-  orig: 50, 77
-  offset: 0, 0
-  index: -1
+bounds:86,342,50,77
 C_Mask
-  rotate: false
-  xy: 138, 365
-  size: 33, 63
-  orig: 33, 63
-  offset: 0, 0
-  index: -1
+bounds:138,365,33,63
 C_R_Arm
-  rotate: false
-  xy: 187, 199
-  size: 26, 31
-  orig: 26, 31
-  offset: 0, 0
-  index: -1
+bounds:187,199,26,31
 C_R_Calf
-  rotate: false
-  xy: 105, 216
-  size: 29, 54
-  orig: 29, 54
-  offset: 0, 0
-  index: -1
+bounds:105,216,29,54
 C_R_Cloth
-  rotate: false
-  xy: 2, 2
-  size: 72, 127
-  orig: 72, 127
-  offset: 0, 0
-  index: -1
+bounds:2,2,72,127
 C_R_Ear
-  rotate: true
-  xy: 166, 433
-  size: 16, 15
-  orig: 16, 15
-  offset: 0, 0
-  index: -1
+bounds:166,433,16,15
+rotate:90
 C_R_Foot
-  rotate: true
-  xy: 136, 227
-  size: 43, 29
-  orig: 43, 29
-  offset: 0, 0
-  index: -1
+bounds:136,227,43,29
+rotate:90
 C_R_Hand
-  rotate: false
-  xy: 120, 170
-  size: 38, 44
-  orig: 38, 44
-  offset: 0, 0
-  index: -1
+bounds:120,170,38,44
 C_R_Horn
-  rotate: true
-  xy: 167, 232
-  size: 38, 29
-  orig: 38, 29
-  offset: 0, 0
-  index: -1
+bounds:167,232,38,29
+rotate:90
 C_R_Leg
-  rotate: false
-  xy: 181, 138
-  size: 26, 42
-  orig: 26, 42
-  offset: 0, 0
-  index: -1
+bounds:181,138,26,42
 C_R_Scarf
-  rotate: false
-  xy: 105, 161
-  size: 13, 53
-  orig: 13, 53
-  offset: 0, 0
-  index: -1
+bounds:105,161,13,53
 C_Weapon
-  rotate: false
-  xy: 2, 268
-  size: 82, 238
-  orig: 82, 238
-  offset: 0, 0
-  index: -1
+bounds:2,268,82,238

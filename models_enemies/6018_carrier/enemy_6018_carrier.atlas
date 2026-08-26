@@ -1,153 +1,51 @@
-
 enemy_6018_carrier.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 C_1
-  rotate: false
-  xy: 199, 80
-  size: 15, 14
-  orig: 15, 14
-  offset: 0, 0
-  index: -1
+bounds:199,80,15,14
 C_13
-  rotate: false
-  xy: 199, 80
-  size: 15, 14
-  orig: 15, 14
-  offset: 0, 0
-  index: -1
+bounds:199,80,15,14
 C_10
-  rotate: false
-  xy: 2, 11
-  size: 73, 6
-  orig: 73, 7
-  offset: 0, 1
-  index: -1
+bounds:2,11,73,6
+offsets:0,1,73,7
 C_11
-  rotate: false
-  xy: 72, 108
-  size: 90, 20
-  orig: 90, 20
-  offset: 0, 0
-  index: -1
+bounds:72,108,90,20
 C_12
-  rotate: false
-  xy: 94, 43
-  size: 82, 19
-  orig: 82, 19
-  offset: 0, 0
-  index: -1
+bounds:94,43,82,19
 C_15
-  rotate: false
-  xy: 72, 86
-  size: 90, 20
-  orig: 90, 20
-  offset: 0, 0
-  index: -1
+bounds:72,86,90,20
 C_16
-  rotate: true
-  xy: 178, 46
-  size: 82, 19
-  orig: 82, 19
-  offset: 0, 0
-  index: -1
+bounds:178,46,82,19
+rotate:90
 C_17
-  rotate: false
-  xy: 199, 64
-  size: 15, 14
-  orig: 15, 14
-  offset: 0, 0
-  index: -1
+bounds:199,64,15,14
 C_18
-  rotate: false
-  xy: 2, 33
-  size: 82, 7
-  orig: 82, 7
-  offset: 0, 0
-  index: -1
+bounds:2,33,82,7
 C_19
-  rotate: false
-  xy: 72, 64
-  size: 90, 20
-  orig: 90, 20
-  offset: 0, 0
-  index: -1
+bounds:72,64,90,20
 C_2
-  rotate: false
-  xy: 77, 9
-  size: 73, 6
-  orig: 73, 7
-  offset: 0, 1
-  index: -1
+bounds:77,9,73,6
+offsets:0,1,73,7
 C_14
-  rotate: false
-  xy: 77, 9
-  size: 73, 6
-  orig: 73, 7
-  offset: 0, 1
-  index: -1
+bounds:77,9,73,6
+offsets:0,1,73,7
 C_20
-  rotate: false
-  xy: 94, 17
-  size: 45, 24
-  orig: 45, 24
-  offset: 0, 0
-  index: -1
+bounds:94,17,45,24
 C_21
-  rotate: false
-  xy: 2, 75
-  size: 68, 53
-  orig: 68, 53
-  offset: 0, 0
-  index: -1
+bounds:2,75,68,53
 C_3
-  rotate: false
-  xy: 2, 42
-  size: 90, 20
-  orig: 90, 20
-  offset: 0, 0
-  index: -1
+bounds:2,42,90,20
 C_4
-  rotate: false
-  xy: 2, 19
-  size: 44, 12
-  orig: 44, 12
-  offset: 0, 0
-  index: -1
+bounds:2,19,44,12
 C_5
-  rotate: true
-  xy: 158, 130
-  size: 68, 55
-  orig: 68, 55
-  offset: 0, 0
-  index: -1
+bounds:158,130,68,55
+rotate:90
 C_6
-  rotate: false
-  xy: 199, 96
-  size: 13, 32
-  orig: 13, 32
-  offset: 0, 0
-  index: -1
+bounds:199,96,13,32
 C_7
-  rotate: 270
-  xy: 161, 4
-  size: 49, 53
-  orig: 49, 53
-  offset: 0, 0
-  index: -1
+bounds:161,4,49,53
+rotate:270
 C_8
-  rotate: false
-  xy: 2, 130
-  size: 154, 68
-  orig: 154, 68
-  offset: 0, 0
-  index: -1
+bounds:2,130,154,68
 C_9
-  rotate: false
-  xy: 141, 27
-  size: 15, 14
-  orig: 15, 14
-  offset: 0, 0
-  index: -1
+bounds:141,27,15,14

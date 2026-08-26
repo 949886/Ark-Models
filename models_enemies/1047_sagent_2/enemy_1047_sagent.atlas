@@ -1,223 +1,78 @@
-
 enemy_1047_sagent.png
-size: 256,256
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:256,256
+filter:Linear,Linear
 C_Arrow
-  rotate: true
-  xy: 2, 59
-  size: 131, 18
-  orig: 131, 18
-  offset: 0, 0
-  index: -1
+bounds:2,59,131,18
+rotate:90
 C_Arrows
-  rotate: false
-  xy: 22, 49
-  size: 44, 79
-  orig: 44, 79
-  offset: 0, 0
-  index: -1
+bounds:22,49,44,79
 C_Belt
-  rotate: false
-  xy: 189, 18
-  size: 17, 21
-  orig: 17, 21
-  offset: 0, 0
-  index: -1
+bounds:189,18,17,21
 C_Glasses
-  rotate: false
-  xy: 178, 190
-  size: 61, 23
-  orig: 61, 23
-  offset: 0, 0
-  index: -1
+bounds:178,190,61,23
 C_Glasses_B
-  rotate: true
-  xy: 177, 75
-  size: 28, 24
-  orig: 28, 24
-  offset: 0, 0
-  index: -1
+bounds:177,75,28,24
+rotate:90
 C_Glasses_C
-  rotate: false
-  xy: 163, 105
-  size: 27, 12
-  orig: 27, 12
-  offset: 0, 0
-  index: -1
+bounds:163,105,27,12
 C_Hat
-  rotate: false
-  xy: 178, 215
-  size: 63, 39
-  orig: 63, 39
-  offset: 0, 0
-  index: -1
+bounds:178,215,63,39
 C_Head
-  rotate: false
-  xy: 22, 130
-  size: 64, 60
-  orig: 64, 60
-  offset: 0, 0
-  index: -1
+bounds:22,130,64,60
 C_Hip
-  rotate: true
-  xy: 88, 141
-  size: 49, 35
-  orig: 49, 35
-  offset: 0, 0
-  index: -1
+bounds:88,141,49,35
+rotate:90
 C_L_Arm
-  rotate: true
-  xy: 65, 7
-  size: 33, 39
-  orig: 33, 39
-  offset: 0, 0
-  index: -1
+bounds:65,7,33,39
+rotate:90
 C_L_Armor
-  rotate: false
-  xy: 243, 236
-  size: 11, 18
-  orig: 11, 18
-  offset: 0, 0
-  index: -1
+bounds:243,236,11,18
 C_L_Calf
-  rotate: true
-  xy: 163, 151
-  size: 37, 47
-  orig: 37, 47
-  offset: 0, 0
-  index: -1
+bounds:163,151,37,47
+rotate:90
 C_L_Foot
-  rotate: false
-  xy: 163, 119
-  size: 37, 30
-  orig: 37, 30
-  offset: 0, 0
-  index: -1
+bounds:163,119,37,30
 C_L_Forearm
-  rotate: false
-  xy: 125, 105
-  size: 36, 36
-  orig: 36, 36
-  offset: 0, 0
-  index: -1
+bounds:125,105,36,36
 C_L_Hand
-  rotate: true
-  xy: 145, 72
-  size: 31, 30
-  orig: 31, 30
-  offset: 0, 0
-  index: -1
+bounds:145,72,31,30
+rotate:90
 C_L_Hand_B
-  rotate: false
-  xy: 146, 40
-  size: 31, 30
-  orig: 31, 30
-  offset: 0, 0
-  index: -1
+bounds:146,40,31,30
 C_L_Leg
-  rotate: true
-  xy: 212, 130
-  size: 31, 39
-  orig: 31, 39
-  offset: 0, 0
-  index: -1
+bounds:212,130,31,39
+rotate:90
 C_L_Vervel
-  rotate: true
-  xy: 179, 41
-  size: 32, 17
-  orig: 32, 17
-  offset: 0, 0
-  index: -1
+bounds:179,41,32,17
+rotate:90
 C_Line
-  rotate: true
-  xy: 38, 10
-  size: 37, 25
-  orig: 37, 25
-  offset: 0, 0
-  index: -1
+bounds:38,10,37,25
+rotate:90
 C_Quiver
-  rotate: false
-  xy: 68, 42
-  size: 37, 86
-  orig: 37, 86
-  offset: 0, 0
-  index: -1
+bounds:68,42,37,86
 C_R_Arm
-  rotate: false
-  xy: 126, 4
-  size: 30, 34
-  orig: 30, 34
-  offset: 0, 0
-  index: -1
+bounds:126,4,30,34
 C_R_Armor
-  rotate: false
-  xy: 212, 163
-  size: 42, 25
-  orig: 42, 25
-  offset: 0, 0
-  index: -1
+bounds:212,163,42,25
 C_R_Calf
-  rotate: false
-  xy: 125, 143
-  size: 36, 49
-  orig: 36, 49
-  offset: 0, 0
-  index: -1
+bounds:125,143,36,49
 C_R_Foot
-  rotate: false
-  xy: 107, 72
-  size: 36, 31
-  orig: 36, 31
-  offset: 0, 0
-  index: -1
+bounds:107,72,36,31
 C_R_Forearm
-  rotate: false
-  xy: 2, 2
-  size: 34, 38
-  orig: 34, 38
-  offset: 0, 0
-  index: -1
+bounds:2,2,34,38
 C_R_Hand
-  rotate: false
-  xy: 158, 5
-  size: 29, 33
-  orig: 29, 33
-  offset: 0, 0
-  index: -1
+bounds:158,5,29,33
 C_R_Leg
-  rotate: true
-  xy: 107, 40
-  size: 30, 37
-  orig: 30, 37
-  offset: 0, 0
-  index: -1
+bounds:107,40,30,37
+rotate:90
 C_R_Vervel
-  rotate: true
-  xy: 106, 2
-  size: 36, 18
-  orig: 36, 18
-  offset: 0, 0
-  index: -1
+bounds:106,2,36,18
+rotate:90
 C_Vest_A
-  rotate: true
-  xy: 102, 194
-  size: 60, 74
-  orig: 60, 74
-  offset: 0, 0
-  index: -1
+bounds:102,194,60,74
+rotate:90
 C_Vest_B
-  rotate: true
-  xy: 198, 54
-  size: 19, 17
-  orig: 19, 17
-  offset: 0, 0
-  index: -1
+bounds:198,54,19,17
+rotate:90
 C_Weapon
-  rotate: false
-  xy: 2, 192
-  size: 98, 62
-  orig: 98, 62
-  offset: 0, 0
-  index: -1
+bounds:2,192,98,62

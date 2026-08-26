@@ -1,209 +1,76 @@
-
 enemy_7070_xbrckg.png
-size: 376,376
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:376,376
+filter:Linear,Linear
 F_arm_L1
-  rotate: true
-  xy: 252, 122
-  size: 74, 122
-  orig: 74, 123
-  offset: 0, 1
-  index: -1
+bounds:252,122,74,122
+offsets:0,1,74,123
+rotate:90
 F_arm_L2
-  rotate: false
-  xy: 153, 7
-  size: 30, 53
-  orig: 30, 53
-  offset: 0, 0
-  index: -1
+bounds:153,7,30,53
 F_arm_L3
-  rotate: true
-  xy: 234, 46
-  size: 74, 83
-  orig: 74, 123
-  offset: 0, 0
-  index: -1
+bounds:234,46,74,83
+offsets:0,0,74,123
+rotate:90
 F_arm_R1
-  rotate: true
-  xy: 139, 119
-  size: 66, 111
-  orig: 66, 111
-  offset: 0, 0
-  index: -1
+bounds:139,119,66,111
+rotate:90
 F_arm_R2
-  rotate: false
-  xy: 318, 9
-  size: 35, 45
-  orig: 35, 45
-  offset: 0, 0
-  index: -1
+bounds:318,9,35,45
 F_arm_R3
-  rotate: false
-  xy: 2, 76
-  size: 26, 38
-  orig: 26, 38
-  offset: 0, 0
-  index: -1
+bounds:2,76,26,38
 F_arm_R4
-  rotate: false
-  xy: 244, 7
-  size: 26, 37
-  orig: 26, 38
-  offset: 0, 1
-  index: -1
+bounds:244,7,26,37
+offsets:0,1,26,38
 F_arm_R5
-  rotate: true
-  xy: 177, 190
-  size: 24, 36
-  orig: 24, 36
-  offset: 0, 0
-  index: -1
+bounds:177,190,24,36
+rotate:90
 F_arm_R6
-  rotate: 270
-  xy: 2, 116
-  size: 66, 111
-  orig: 66, 111
-  offset: 0, 0
-  index: -1
+bounds:2,116,66,111
+rotate:270
 F_arm_R7
-  rotate: 180
-  xy: 314, 200
-  size: 60, 69
-  orig: 60, 69
-  offset: 0, 0
-  index: -1
+bounds:314,200,60,69
+rotate:180
 F_beard1
-  rotate: true
-  xy: 116, 135
-  size: 40, 21
-  orig: 40, 21
-  offset: 0, 0
-  index: -1
+bounds:116,135,40,21
+rotate:90
 F_beard2
-  rotate: false
-  xy: 22, 318
-  size: 24, 16
-  orig: 24, 16
-  offset: 0, 0
-  index: -1
+bounds:22,318,24,16
 F_body1
-  rotate: false
-  xy: 103, 62
-  size: 78, 55
-  orig: 78, 55
-  offset: 0, 0
-  index: -1
+bounds:103,62,78,55
 F_body2
-  rotate: false
-  xy: 32, 52
-  size: 60, 63
-  orig: 60, 63
-  offset: 0, 0
-  index: -1
+bounds:32,52,60,63
 F_body3
-  rotate: false
-  xy: 41, 21
-  size: 47, 29
-  orig: 48, 29
-  offset: 0, 0
-  index: -1
+bounds:41,21,47,29
+offsets:0,0,48,29
 F_body4
-  rotate: false
-  xy: 2, 174
-  size: 196, 160
-  orig: 196, 160
-  offset: 0, 0
-  index: -1
+bounds:2,174,196,160
 F_body5
-  rotate: false
-  xy: 321, 291
-  size: 46, 43
-  orig: 46, 43
-  offset: 0, 0
-  index: -1
+bounds:321,291,46,43
 F_body6
-  rotate: false
-  xy: 94, 5
-  size: 57, 55
-  orig: 57, 55
-  offset: 0, 0
-  index: -1
+bounds:94,5,57,55
 F_body7
-  rotate: true
-  xy: 318, 56
-  size: 64, 53
-  orig: 66, 53
-  offset: 0, 0
-  index: -1
+bounds:318,56,64,53
+offsets:0,0,66,53
+rotate:90
 F_body8
-  rotate: false
-  xy: 185, 3
-  size: 31, 31
-  orig: 31, 31
-  offset: 0, 0
-  index: -1
+bounds:185,3,31,31
 F_body9
-  rotate: true
-  xy: 200, 198
-  size: 137, 119
-  orig: 137, 119
-  offset: 0, 0
-  index: -1
+bounds:200,198,137,119
+rotate:90
 F_borw_L
-  rotate: false
-  xy: 2, 317
-  size: 18, 17
-  orig: 18, 17
-  offset: 0, 0
-  index: -1
+bounds:2,317,18,17
 F_borw_R
-  rotate: false
-  xy: 175, 324
-  size: 14, 10
-  orig: 14, 10
-  offset: 0, 0
-  index: -1
+bounds:175,324,14,10
 F_eye_L00
-  rotate: false
-  xy: 280, 10
-  size: 36, 36
-  orig: 36, 36
-  offset: 0, 0
-  index: -1
+bounds:280,10,36,36
 F_eye_L1
-  rotate: false
-  xy: 47, 329
-  size: 7, 5
-  orig: 7, 5
-  offset: 0, 0
-  index: -1
+bounds:47,329,7,5
 F_eye_L11
-  rotate: false
-  xy: 321, 272
-  size: 17, 17
-  orig: 17, 17
-  offset: 0, 0
-  index: -1
+bounds:321,272,17,17
 F_eye_L22
-  rotate: false
-  xy: 2, 13
-  size: 37, 37
-  orig: 37, 37
-  offset: 0, 0
-  index: -1
+bounds:2,13,37,37
 F_eye_L2_1
-  rotate: false
-  xy: 355, 23
-  size: 18, 31
-  orig: 18, 31
-  offset: 0, 0
-  index: -1
+bounds:355,23,18,31
 F_leg_L
-  rotate: 180
-  xy: 183, 37
-  size: 60, 69
-  orig: 60, 69
-  offset: 0, 0
-  index: -1
+bounds:183,37,60,69
+rotate:180

@@ -1,244 +1,89 @@
-
 enemy_9004_anlock.png
-size: 288,288
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:288,288
+filter:Linear,Linear
 F_Bag
-  rotate: true
-  xy: 252, 168
-  size: 29, 24
-  orig: 29, 24
-  offset: 0, 0
-  index: -1
+bounds:252,168,29,24
+rotate:90
 F_Bangs
-  rotate: false
-  xy: 148, 5
-  size: 30, 33
-  orig: 30, 33
-  offset: 0, 0
-  index: -1
+bounds:148,5,30,33
 F_Body
-  rotate: true
-  xy: 94, 212
-  size: 60, 47
-  orig: 60, 47
-  offset: 0, 0
-  index: -1
+bounds:94,212,60,47
+rotate:90
 F_Chest
-  rotate: true
-  xy: 2, 64
-  size: 60, 70
-  orig: 60, 70
-  offset: 0, 0
-  index: -1
+bounds:2,64,60,70
+rotate:90
 F_Head
-  rotate: false
-  xy: 2, 190
-  size: 96, 90
-  orig: 96, 90
-  offset: 0, 0
-  index: -1
+bounds:2,190,96,90
 F_Hip
-  rotate: true
-  xy: 143, 27
-  size: 61, 35
-  orig: 61, 35
-  offset: 0, 0
-  index: -1
+bounds:143,27,61,35
+rotate:90
 F_LT_A
-  rotate: false
-  xy: 2, 19
-  size: 114, 58
-  orig: 114, 58
-  offset: 0, 0
-  index: -1
+bounds:2,19,114,58
 F_LT_B
-  rotate: true
-  xy: 197, 203
-  size: 59, 42
-  orig: 59, 42
-  offset: 0, 0
-  index: -1
+bounds:197,203,59,42
+rotate:90
 F_LT_C
-  rotate: 270
-  xy: 191, 57
-  size: 62, 30
-  orig: 62, 30
-  offset: 0, 0
-  index: -1
+bounds:191,57,62,30
+rotate:270
 F_L_Arm
-  rotate: false
-  xy: 143, 181
-  size: 53, 42
-  orig: 53, 42
-  offset: 0, 0
-  index: -1
+bounds:143,181,53,42
 F_L_Foot
-  rotate: false
-  xy: 213, 16
-  size: 45, 23
-  orig: 45, 25
-  offset: 0, 2
-  index: -1
+bounds:213,16,45,23
+offsets:0,2,45,25
 F_L_Forearm
-  rotate: 180
-  xy: 179, 234
-  size: 31, 46
-  orig: 31, 46
-  offset: 0, 0
-  index: -1
+bounds:179,234,31,46
+rotate:180
 F_L_Hand_A
-  rotate: true
-  xy: 213, 40
-  size: 34, 33
-  orig: 34, 33
-  offset: 0, 0
-  index: -1
+bounds:213,40,34,33
+rotate:90
 F_L_Hand_B
-  rotate: true
-  xy: 61, 3
-  size: 21, 26
-  orig: 21, 26
-  offset: 0, 0
-  index: -1
+bounds:61,3,21,26
+rotate:90
 F_L_Horn
-  rotate: false
-  xy: 263, 235
-  size: 16, 46
-  orig: 16, 46
-  offset: 0, 0
-  index: -1
+bounds:263,235,16,46
 F_L_Leg
-  rotate: false
-  xy: 140, 225
-  size: 43, 56
-  orig: 43, 56
-  offset: 0, 0
-  index: -1
+bounds:140,225,43,56
 F_L_Legring
-  rotate: true
-  xy: 241, 229
-  size: 51, 21
-  orig: 51, 21
-  offset: 0, 0
-  index: -1
+bounds:241,229,51,21
+rotate:90
 F_L_Sleeve
-  rotate: false
-  xy: 208, 122
-  size: 36, 43
-  orig: 36, 43
-  offset: 0, 0
-  index: -1
+bounds:208,122,36,43
 F_L_Thigh
-  rotate: true
-  xy: 88, 12
-  size: 52, 53
-  orig: 52, 53
-  offset: 0, 0
-  index: -1
+bounds:88,12,52,53
+rotate:90
 F_R_Arm
-  rotate: false
-  xy: 167, 83
-  size: 38, 54
-  orig: 38, 54
-  offset: 0, 0
-  index: -1
+bounds:167,83,38,54
 F_R_Foot
-  rotate: false
-  xy: 40, 169
-  size: 43, 20
-  orig: 43, 20
-  offset: 0, 0
-  index: -1
+bounds:40,169,43,20
 F_R_Footline
-  rotate: false
-  xy: 245, 52
-  size: 23, 34
-  orig: 23, 34
-  offset: 0, 0
-  index: -1
+bounds:245,52,23,34
 F_R_Forearm
-  rotate: true
-  xy: 217, 77
-  size: 42, 35
-  orig: 42, 35
-  offset: 0, 0
-  index: -1
+bounds:217,77,42,35
+rotate:90
 F_R_Hand_A
-  rotate: true
-  xy: 252, 198
-  size: 29, 29
-  orig: 29, 29
-  offset: 0, 0
-  index: -1
+bounds:252,198,29,29
+rotate:90
 F_R_Hand_B
-  rotate: false
-  xy: 245, 133
-  size: 30, 31
-  orig: 30, 31
-  offset: 0, 0
-  index: -1
+bounds:245,133,30,31
 F_R_Hand_C
-  rotate: false
-  xy: 2, 263
-  size: 13, 17
-  orig: 13, 17
-  offset: 0, 0
-  index: -1
+bounds:2,263,13,17
 F_R_Horn
-  rotate: false
-  xy: 222, 166
-  size: 28, 39
-  orig: 28, 39
-  offset: 0, 0
-  index: -1
+bounds:222,166,28,39
 F_R_Leg
-  rotate: 180
-  xy: 76, 80
-  size: 51, 64
-  orig: 51, 64
-  offset: 0, 0
-  index: -1
+bounds:76,80,51,64
+rotate:180
 F_R_Sleeve
-  rotate: false
-  xy: 180, 15
-  size: 31, 40
-  orig: 31, 40
-  offset: 0, 0
-  index: -1
+bounds:180,15,31,40
 F_R_Thigh
-  rotate: true
-  xy: 99, 160
-  size: 50, 51
-  orig: 50, 51
-  offset: 0, 0
-  index: -1
+bounds:99,160,50,51
+rotate:90
 F_Stone_A
-  rotate: true
-  xy: 180, 150
-  size: 29, 41
-  orig: 29, 41
-  offset: 0, 0
-  index: -1
+bounds:180,150,29,41
+rotate:90
 F_Stone_B
-  rotate: false
-  xy: 128, 138
-  size: 35, 21
-  orig: 35, 21
-  offset: 0, 0
-  index: -1
+bounds:128,138,35,21
 F_Tail
-  rotate: true
-  xy: 116, 75
-  size: 94, 63
-  orig: 94, 63
-  offset: 0, 0
-  index: -1
+bounds:116,75,94,63
+rotate:90
 F_Weapon
-  rotate: false
-  xy: 2, 125
-  size: 98, 64
-  orig: 98, 64
-  offset: 0, 0
-  index: -1
+bounds:2,125,98,64

@@ -1,146 +1,57 @@
-
 enemy_4014_mugnfu_2.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 Body
-  rotate: false
-  xy: 2, 271
-  size: 63, 92
-  orig: 67, 92
-  offset: 0, 0
-  index: -1
+bounds:2,271,63,92
+offsets:0,0,67,92
 Cap
-  rotate: true
-  xy: 2, 86
-  size: 61, 33
-  orig: 61, 33
-  offset: 0, 0
-  index: -1
+bounds:2,86,61,33
+rotate:90
 Ear_L
-  rotate: true
-  xy: 57, 48
-  size: 23, 31
-  orig: 23, 31
-  offset: 0, 0
-  index: -1
+bounds:57,48,23,31
+rotate:90
 Ear_R
-  rotate: 180
-  xy: 88, 22
-  size: 20, 28
-  orig: 20, 28
-  offset: 0, 0
-  index: -1
+bounds:88,22,20,28
+rotate:180
 Face
-  rotate: false
-  xy: 59, 28
-  size: 27, 18
-  orig: 27, 18
-  offset: 0, 0
-  index: -1
+bounds:59,28,27,18
 FaceB
-  rotate: false
-  xy: 52, 13
-  size: 31, 13
-  orig: 31, 13
-  offset: 0, 0
-  index: -1
+bounds:52,13,31,13
 Head
-  rotate: false
-  xy: 38, 104
-  size: 63, 49
-  orig: 63, 49
-  offset: 0, 0
-  index: -1
+bounds:38,104,63,49
 L_Foot
-  rotate: true
-  xy: 2, 22
-  size: 40, 25
-  orig: 40, 25
-  offset: 0, 0
-  index: -1
+bounds:2,22,40,25
+rotate:90
 R_Foot
-  rotate: true
-  xy: 2, 22
-  size: 40, 25
-  orig: 40, 25
-  offset: 0, 0
-  index: -1
+bounds:2,22,40,25
+rotate:90
 L_Forearm
-  rotate: false
-  xy: 2, 64
-  size: 28, 20
-  orig: 28, 20
-  offset: 0, 0
-  index: -1
+bounds:2,64,28,20
 L_Hand
-  rotate: true
-  xy: 28, 19
-  size: 20, 22
-  orig: 20, 22
-  offset: 0, 0
-  index: -1
+bounds:28,19,20,22
+rotate:90
 L_Leg
-  rotate: 270
-  xy: 37, 68
-  size: 39, 41
-  orig: 39, 41
-  offset: 0, 0
-  index: -1
+bounds:37,68,39,41
+rotate:270
 L_Upperarm
-  rotate: false
-  xy: 2, 5
-  size: 24, 23
-  orig: 24, 23
-  offset: 0, 0
-  index: -1
+bounds:2,5,24,23
 R_Forearm
-  rotate: true
-  xy: 78, 72
-  size: 30, 27
-  orig: 30, 27
-  offset: 0, 0
-  index: -1
+bounds:78,72,30,27
+rotate:90
 R_Hand
-  rotate: true
-  xy: 85, 3
-  size: 17, 19
-  orig: 17, 19
-  offset: 0, 0
-  index: -1
+bounds:85,3,17,19
+rotate:90
 R_Leg
-  rotate: false
-  xy: 63, 317
-  size: 41, 46
-  orig: 41, 46
-  offset: 0, 0
-  index: -1
+bounds:63,317,41,46
 R_Upperarm
-  rotate: true
-  xy: 32, 42
-  size: 26, 25
-  orig: 27, 25
-  offset: 1, 0
-  index: -1
+bounds:32,42,26,25
+offsets:1,0,27,25
+rotate:90
 Tail
-  rotate: 180
-  xy: 2, 149
-  size: 98, 52
-  orig: 98, 52
-  offset: 0, 0
-  index: -1
+bounds:2,149,98,52
+rotate:180
 WeaponA
-  rotate: false
-  xy: 63, 208
-  size: 39, 101
-  orig: 39, 101
-  offset: 0, 0
-  index: -1
+bounds:63,208,39,101
 WeaponB
-  rotate: true
-  xy: 2, 194
-  size: 75, 59
-  orig: 75, 59
-  offset: 0, 0
-  index: -1
+bounds:2,194,75,59
+rotate:90

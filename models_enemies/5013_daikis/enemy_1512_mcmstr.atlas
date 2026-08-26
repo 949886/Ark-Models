@@ -1,531 +1,185 @@
-
 enemy_1512_mcmstr.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 S_B_Body
-  rotate: false
-  xy: 267, 17
-  size: 43, 47
-  orig: 43, 47
-  offset: 0, 0
-  index: -1
+bounds:267,17,43,47
 S_B_Box
-  rotate: true
-  xy: 331, 407
-  size: 30, 22
-  orig: 30, 22
-  offset: 0, 0
-  index: -1
+bounds:331,407,30,22
+rotate:90
 S_B_Eye_c
-  rotate: true
-  xy: 500, 395
-  size: 13, 10
-  orig: 13, 10
-  offset: 0, 0
-  index: -1
+bounds:500,395,13,10
+rotate:90
 S_B_Eye_t
-  rotate: true
-  xy: 433, 385
-  size: 15, 8
-  orig: 15, 8
-  offset: 0, 0
-  index: -1
+bounds:433,385,15,8
+rotate:90
 S_B_Head
-  rotate: true
-  xy: 312, 18
-  size: 47, 46
-  orig: 47, 46
-  offset: 0, 0
-  index: -1
+bounds:312,18,47,46
+rotate:90
 S_B_Leg_L
-  rotate: false
-  xy: 413, 303
-  size: 21, 19
-  orig: 21, 19
-  offset: 0, 0
-  index: -1
+bounds:413,303,21,19
 S_B_Leg_R
-  rotate: false
-  xy: 408, 265
-  size: 20, 16
-  orig: 20, 16
-  offset: 0, 0
-  index: -1
+bounds:408,265,20,16
 S_B_Mouth
-  rotate: true
-  xy: 376, 346
-  size: 32, 41
-  orig: 32, 41
-  offset: 0, 0
-  index: -1
+bounds:376,346,32,41
+rotate:90
 S_B_Mouth_C
-  rotate: false
-  xy: 314, 171
-  size: 38, 57
-  orig: 38, 57
-  offset: 0, 0
-  index: -1
+bounds:314,171,38,57
 S_B_Mouth_C_t
-  rotate: false
-  xy: 408, 252
-  size: 17, 11
-  orig: 17, 11
-  offset: 0, 0
-  index: -1
+bounds:408,252,17,11
 S_B_Spanner
-  rotate: false
-  xy: 312, 2
-  size: 31, 14
-  orig: 31, 14
-  offset: 0, 0
-  index: -1
+bounds:312,2,31,14
 S_B_Tail
-  rotate: true
-  xy: 332, 376
-  size: 29, 18
-  orig: 29, 18
-  offset: 0, 0
-  index: -1
+bounds:332,376,29,18
+rotate:90
 S_B_Wing_L
-  rotate: true
-  xy: 89, 2
-  size: 26, 42
-  orig: 26, 42
-  offset: 0, 0
-  index: -1
+bounds:89,2,26,42
+rotate:90
 S_B_Wing_R
-  rotate: true
-  xy: 133, 2
-  size: 26, 40
-  orig: 26, 40
-  offset: 0, 0
-  index: -1
+bounds:133,2,26,40
+rotate:90
 S_Body
-  rotate: false
-  xy: 2, 286
-  size: 96, 116
-  orig: 96, 116
-  offset: 0, 0
-  index: -1
+bounds:2,286,96,116
 S_Body_B
-  rotate: true
-  xy: 127, 443
-  size: 67, 128
-  orig: 67, 128
-  offset: 0, 0
-  index: -1
+bounds:127,443,67,128
+rotate:90
 S_Body_C
-  rotate: true
-  xy: 2, 103
-  size: 89, 86
-  orig: 89, 86
-  offset: 0, 0
-  index: -1
+bounds:2,103,89,86
+rotate:90
 S_Body_Cloth
-  rotate: true
-  xy: 245, 402
-  size: 35, 84
-  orig: 35, 84
-  offset: 0, 0
-  index: -1
+bounds:245,402,35,84
+rotate:90
 S_Body_shackle_A
-  rotate: true
-  xy: 355, 376
-  size: 53, 19
-  orig: 53, 19
-  offset: 0, 0
-  index: -1
+bounds:355,376,53,19
+rotate:90
 S_Body_shackle_B
-  rotate: false
-  xy: 175, 2
-  size: 59, 28
-  orig: 59, 28
-  offset: 0, 0
-  index: -1
+bounds:175,2,59,28
 S_Cannon
-  rotate: false
-  xy: 100, 285
-  size: 94, 49
-  orig: 94, 49
-  offset: 0, 0
-  index: -1
+bounds:100,285,94,49
 S_Cannon_Cover
-  rotate: true
-  xy: 375, 287
-  size: 17, 32
-  orig: 17, 32
-  offset: 0, 0
-  index: -1
+bounds:375,287,17,32
+rotate:90
 S_Chimney_A
-  rotate: true
-  xy: 127, 402
-  size: 39, 116
-  orig: 39, 116
-  offset: 0, 0
-  index: -1
+bounds:127,402,39,116
+rotate:90
 S_Chimney_B
-  rotate: false
-  xy: 182, 229
-  size: 76, 44
-  orig: 76, 44
-  offset: 0, 0
-  index: -1
+bounds:182,229,76,44
 S_Chimney_C
-  rotate: false
-  xy: 90, 229
-  size: 90, 54
-  orig: 90, 54
-  offset: 0, 0
-  index: -1
+bounds:90,229,90,54
 S_Control_rod_A
-  rotate: false
-  xy: 354, 178
-  size: 23, 50
-  orig: 23, 50
-  offset: 0, 0
-  index: -1
+bounds:354,178,23,50
 S_Control_rod_B
-  rotate: false
-  xy: 350, 287
-  size: 23, 51
-  orig: 23, 51
-  offset: 0, 0
-  index: -1
+bounds:350,287,23,51
 S_Head
-  rotate: false
-  xy: 355, 431
-  size: 86, 79
-  orig: 86, 79
-  offset: 0, 0
-  index: -1
+bounds:355,431,86,79
 S_Head_shackle
-  rotate: true
-  xy: 443, 410
-  size: 9, 64
-  orig: 9, 64
-  offset: 0, 0
-  index: -1
+bounds:443,410,9,64
+rotate:90
 S_In_B_Body
-  rotate: false
-  xy: 360, 31
-  size: 44, 45
-  orig: 44, 45
-  offset: 0, 0
-  index: -1
+bounds:360,31,44,45
 S_In_B_Eye
-  rotate: true
-  xy: 500, 381
-  size: 12, 10
-  orig: 12, 10
-  offset: 0, 0
-  index: -1
+bounds:500,381,12,10
+rotate:90
 S_In_B_Eyeball
-  rotate: true
-  xy: 350, 282
-  size: 3, 4
-  orig: 3, 4
-  offset: 0, 0
-  index: -1
+bounds:350,282,3,4
+rotate:90
 S_In_B_Head
-  rotate: true
-  xy: 311, 67
-  size: 48, 44
-  orig: 48, 44
-  offset: 0, 0
-  index: -1
+bounds:311,67,48,44
+rotate:90
 S_In_B_Leg_L
-  rotate: false
-  xy: 409, 283
-  size: 21, 18
-  orig: 21, 18
-  offset: 0, 0
-  index: -1
+bounds:409,283,21,18
 S_In_B_Leg_R
-  rotate: true
-  xy: 413, 203
-  size: 20, 15
-  orig: 20, 15
-  offset: 0, 0
-  index: -1
+bounds:413,203,20,15
+rotate:90
 S_In_B_Mouth
-  rotate: false
-  xy: 236, 2
-  size: 28, 35
-  orig: 28, 35
-  offset: 0, 0
-  index: -1
+bounds:236,2,28,35
 S_In_B_Mouth_B
-  rotate: false
-  xy: 355, 128
-  size: 28, 48
-  orig: 28, 48
-  offset: 0, 0
-  index: -1
+bounds:355,128,28,48
 S_In_B_Tail
-  rotate: false
-  xy: 346, 230
-  size: 32, 19
-  orig: 32, 19
-  offset: 0, 0
-  index: -1
+bounds:346,230,32,19
 S_In_B_Wing_L
-  rotate: false
-  xy: 360, 2
-  size: 37, 27
-  orig: 37, 27
-  offset: 0, 0
-  index: -1
+bounds:360,2,37,27
 S_In_B_Wing_R
-  rotate: false
-  xy: 380, 225
-  size: 39, 25
-  orig: 39, 25
-  offset: 0, 0
-  index: -1
+bounds:380,225,39,25
 S_L_Arm
-  rotate: false
-  xy: 162, 156
-  size: 48, 71
-  orig: 48, 71
-  offset: 0, 0
-  index: -1
+bounds:162,156,48,71
 S_L_Arm_tube_A
-  rotate: false
-  xy: 357, 78
-  size: 32, 48
-  orig: 32, 48
-  offset: 0, 0
-  index: -1
+bounds:357,78,32,48
 S_L_Arm_tube_B
-  rotate: true
-  xy: 376, 252
-  size: 33, 30
-  orig: 33, 30
-  offset: 0, 0
-  index: -1
+bounds:376,252,33,30
+rotate:90
 S_L_Arm_tube_C
-  rotate: false
-  xy: 161, 32
-  size: 46, 51
-  orig: 46, 51
-  offset: 0, 0
-  index: -1
+bounds:161,32,46,51
 S_L_Calf
-  rotate: true
-  xy: 313, 117
-  size: 52, 40
-  orig: 52, 40
-  offset: 0, 0
-  index: -1
+bounds:313,117,52,40
+rotate:90
 S_L_Eye_dizzy
-  rotate: false
-  xy: 413, 324
-  size: 22, 20
-  orig: 22, 20
-  offset: 0, 0
-  index: -1
+bounds:413,324,22,20
 S_L_Foot
-  rotate: false
-  xy: 209, 39
-  size: 56, 42
-  orig: 56, 42
-  offset: 0, 0
-  index: -1
+bounds:209,39,56,42
 S_L_Forearm
-  rotate: false
-  xy: 100, 336
-  size: 92, 64
-  orig: 92, 64
-  offset: 0, 0
-  index: -1
+bounds:100,336,92,64
 S_L_Forearm_T
-  rotate: true
-  xy: 332, 340
-  size: 34, 31
-  orig: 34, 31
-  offset: 0, 0
-  index: -1
+bounds:332,340,34,31
+rotate:90
 S_L_Forearm_shackle
-  rotate: true
-  xy: 90, 103
-  size: 51, 77
-  orig: 51, 77
-  offset: 0, 0
-  index: -1
+bounds:90,103,51,77
+rotate:90
 S_L_Hand
-  rotate: false
-  xy: 169, 85
-  size: 41, 69
-  orig: 41, 69
-  offset: 0, 0
-  index: -1
+bounds:169,85,41,69
 S_L_Hand_Nail
-  rotate: true
-  xy: 443, 388
-  size: 20, 55
-  orig: 20, 55
-  offset: 0, 0
-  index: -1
+bounds:443,388,20,55
+rotate:90
 S_L_Hand_Nail_B
-  rotate: true
-  xy: 376, 380
-  size: 20, 55
-  orig: 20, 55
-  offset: 0, 0
-  index: -1
+bounds:376,380,20,55
+rotate:90
 S_L_Leg
-  rotate: true
-  xy: 196, 275
-  size: 59, 66
-  orig: 59, 66
-  offset: 0, 0
-  index: -1
+bounds:196,275,59,66
+rotate:90
 S_L_Shoulder
-  rotate: false
-  xy: 257, 439
-  size: 96, 71
-  orig: 96, 71
-  offset: 0, 0
-  index: -1
+bounds:257,439,96,71
 S_L_Shoulder_B
-  rotate: false
-  xy: 379, 194
-  size: 32, 29
-  orig: 32, 29
-  offset: 0, 0
-  index: -1
+bounds:379,194,32,29
 S_R_Arm
-  rotate: false
-  xy: 212, 155
-  size: 48, 72
-  orig: 48, 72
-  offset: 0, 0
-  index: -1
+bounds:212,155,48,72
 S_R_Calf
-  rotate: true
-  xy: 269, 66
-  size: 52, 40
-  orig: 52, 40
-  offset: 0, 0
-  index: -1
+bounds:269,66,52,40
+rotate:90
 S_R_Foot
-  rotate: true
-  xy: 269, 120
-  size: 56, 42
-  orig: 56, 42
-  offset: 0, 0
-  index: -1
+bounds:269,120,56,42
+rotate:90
 S_R_Forearm
-  rotate: true
-  xy: 212, 83
-  size: 70, 55
-  orig: 70, 55
-  offset: 0, 0
-  index: -1
+bounds:212,83,70,55
+rotate:90
 S_R_Forearm_tube
-  rotate: false
-  xy: 376, 402
-  size: 65, 27
-  orig: 65, 27
-  offset: 0, 0
-  index: -1
+bounds:376,402,65,27
 S_R_Leg
-  rotate: true
-  xy: 264, 340
-  size: 60, 66
-  orig: 60, 66
-  offset: 0, 0
-  index: -1
+bounds:264,340,60,66
+rotate:90
 S_R_Saw
-  rotate: false
-  xy: 90, 156
-  size: 70, 71
-  orig: 70, 71
-  offset: 0, 0
-  index: -1
+bounds:90,156,70,71
 S_R_Saw_C
-  rotate: false
-  xy: 89, 30
-  size: 70, 71
-  orig: 70, 71
-  offset: 0, 0
-  index: -1
+bounds:89,30,70,71
 S_R_Shoulder
-  rotate: false
-  xy: 264, 282
-  size: 84, 56
-  orig: 84, 56
-  offset: 0, 0
-  index: -1
+bounds:264,282,84,56
 S_Stand
-  rotate: true
-  xy: 264, 251
-  size: 29, 110
-  orig: 29, 110
-  offset: 0, 0
-  index: -1
+bounds:264,251,29,110
+rotate:90
 S_Top_Cloth
-  rotate: false
-  xy: 260, 230
-  size: 84, 19
-  orig: 84, 19
-  offset: 0, 0
-  index: -1
+bounds:260,230,84,19
 S_Top_Frame
-  rotate: false
-  xy: 2, 404
-  size: 123, 106
-  orig: 123, 106
-  offset: 0, 0
-  index: -1
+bounds:2,404,123,106
 S_Top_Net
-  rotate: false
-  xy: 443, 421
-  size: 65, 89
-  orig: 65, 89
-  offset: 0, 0
-  index: -1
+bounds:443,421,65,89
 S_Top_Seat
-  rotate: false
-  xy: 194, 336
-  size: 68, 64
-  orig: 68, 64
-  offset: 0, 0
-  index: -1
+bounds:194,336,68,64
 S_Wheel
-  rotate: true
-  xy: 2, 11
-  size: 90, 85
-  orig: 90, 85
-  offset: 0, 0
-  index: -1
+bounds:2,11,90,85
+rotate:90
 S_Wheel_B
-  rotate: false
-  xy: 262, 178
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
+bounds:262,178,50,50
 S_Wheel_G
-  rotate: false
-  xy: 2, 194
-  size: 86, 90
-  orig: 86, 90
-  offset: 0, 0
-  index: -1
+bounds:2,194,86,90
 S_Wheel_S
-  rotate: false
-  xy: 375, 306
-  size: 36, 38
-  orig: 36, 38
-  offset: 0, 0
-  index: -1
+bounds:375,306,36,38
 S_light
-  rotate: false
-  xy: 419, 346
-  size: 18, 32
-  orig: 18, 32
-  offset: 0, 0
-  index: -1
+bounds:419,346,18,32

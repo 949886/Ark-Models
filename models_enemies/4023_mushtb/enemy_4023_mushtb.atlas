@@ -1,167 +1,64 @@
-
 enemy_4023_mushtb.png
-size: 252,252
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:252,252
+filter:Linear,Linear
 C_Body
-  rotate: true
-  xy: 111, 95
-  size: 153, 110
-  orig: 163, 121
-  offset: 10, 11
-  index: -1
+bounds:111,95,153,110
+offsets:10,11,163,121
+rotate:90
 C_EyeWhite
-  rotate: false
-  xy: 43, 9
-  size: 18, 18
-  orig: 18, 18
-  offset: 0, 0
-  index: -1
+bounds:43,9,18,18
 C_Eyeball
-  rotate: false
-  xy: 111, 215
-  size: 13, 19
-  orig: 13, 19
-  offset: 0, 0
-  index: -1
+bounds:111,215,13,19
 C_Eyeball_2
-  rotate: false
-  xy: 122, 54
-  size: 16, 17
-  orig: 16, 17
-  offset: 0, 0
-  index: -1
+bounds:122,54,16,17
 C_Eyebrow
-  rotate: false
-  xy: 215, 195
-  size: 12, 7
-  orig: 12, 8
-  offset: 0, 1
-  index: -1
+bounds:215,195,12,7
+offsets:0,1,12,8
 C_Eyelash_D
-  rotate: false
-  xy: 141, 241
-  size: 12, 6
-  orig: 12, 6
-  offset: 0, 0
-  index: -1
+bounds:141,241,12,6
 C_Eyelash_U
-  rotate: false
-  xy: 111, 236
-  size: 28, 11
-  orig: 28, 11
-  offset: 0, 0
-  index: -1
+bounds:111,236,28,11
 C_Head
-  rotate: false
-  xy: 2, 128
-  size: 107, 119
-  orig: 107, 119
-  offset: 0, 0
-  index: -1
+bounds:2,128,107,119
 C_L_Ear
-  rotate: 270
-  xy: 75, 42
-  size: 50, 48
-  orig: 50, 48
-  offset: 0, 0
-  index: -1
+bounds:75,42,50,48
+rotate:270
 C_L_Ear_Deco
-  rotate: false
-  xy: 227, 5
-  size: 23, 23
-  orig: 23, 24
-  offset: 0, 1
-  index: -1
+bounds:227,5,23,23
+offsets:0,1,23,24
 C_L_Leg_1_1
-  rotate: false
-  xy: 213, 204
-  size: 34, 44
-  orig: 34, 44
-  offset: 0, 0
-  index: -1
+bounds:213,204,34,44
 C_L_Leg_1_2
-  rotate: 180
-  xy: 186, 30
-  size: 48, 44
-  orig: 48, 44
-  offset: 0, 0
-  index: -1
+bounds:186,30,48,44
+rotate:180
 C_L_Leg_2_1
-  rotate: true
-  xy: 120, 19
-  size: 28, 46
-  orig: 28, 46
-  offset: 0, 0
-  index: -1
+bounds:120,19,28,46
+rotate:90
 C_L_Leg_2_2
-  rotate: true
-  xy: 2, 21
-  size: 39, 41
-  orig: 39, 41
-  offset: 0, 0
-  index: -1
+bounds:2,21,39,41
+rotate:90
 C_R_Ear
-  rotate: false
-  xy: 221, 142
-  size: 27, 61
-  orig: 27, 61
-  offset: 0, 0
-  index: -1
+bounds:221,142,27,61
 C_R_Leg_1_1
-  rotate: 270
-  xy: 165, 3
-  size: 28, 42
-  orig: 28, 42
-  offset: 0, 0
-  index: -1
+bounds:165,3,28,42
+rotate:270
 C_R_Leg_1_2
-  rotate: true
-  xy: 44, 15
-  size: 44, 37
-  orig: 44, 37
-  offset: 0, 0
-  index: -1
+bounds:44,15,44,37
+rotate:90
 C_R_Leg_1_Sleeve
-  rotate: 270
-  xy: 142, 47
-  size: 49, 54
-  orig: 49, 54
-  offset: 0, 0
-  index: -1
+bounds:142,47,49,54
+rotate:270
 C_R_Leg_2_1
-  rotate: 270
-  xy: 2, 4
-  size: 26, 35
-  orig: 26, 35
-  offset: 0, 0
-  index: -1
+bounds:2,4,26,35
+rotate:270
 C_R_Leg_2_2
-  rotate: 270
-  xy: 82, 6
-  size: 38, 35
-  orig: 38, 35
-  offset: 0, 0
-  index: -1
+bounds:82,6,38,35
+rotate:270
 C_R_Sleeve
-  rotate: 180
-  xy: 200, 73
-  size: 49, 54
-  orig: 49, 54
-  offset: 0, 0
-  index: -1
+bounds:200,73,49,54
+rotate:180
 C_Scope
-  rotate: false
-  xy: 2, 61
-  size: 71, 65
-  orig: 71, 66
-  offset: 0, 1
-  index: -1
+bounds:2,61,71,65
+offsets:0,1,71,66
 C_Tail
-  rotate: false
-  xy: 75, 74
-  size: 71, 51
-  orig: 71, 51
-  offset: 0, 0
-  index: -1
+bounds:75,74,71,51

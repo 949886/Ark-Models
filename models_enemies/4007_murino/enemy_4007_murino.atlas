@@ -1,181 +1,67 @@
-
 enemy_4007_murino.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 C_Body
-  rotate: false
-  xy: 2, 398
-  size: 149, 110
-  orig: 155, 136
-  offset: 6, 26
-  index: -1
+bounds:2,398,149,110
+offsets:6,26,155,136
 C_Box
-  rotate: true
-  xy: 423, 417
-  size: 91, 79
-  orig: 91, 79
-  offset: 0, 0
-  index: -1
+bounds:423,417,91,79
+rotate:90
 C_Box_L
-  rotate: false
-  xy: 180, 359
-  size: 43, 19
-  orig: 43, 19
-  offset: 0, 0
-  index: -1
+bounds:180,359,43,19
 C_Box_R
-  rotate: false
-  xy: 135, 363
-  size: 43, 19
-  orig: 43, 19
-  offset: 0, 0
-  index: -1
+bounds:135,363,43,19
 C_Can_1
-  rotate: true
-  xy: 358, 401
-  size: 35, 57
-  orig: 35, 57
-  offset: 0, 0
-  index: -1
+bounds:358,401,35,57
+rotate:90
 C_Can_2
-  rotate: true
-  xy: 135, 384
-  size: 35, 57
-  orig: 35, 57
-  offset: 0, 0
-  index: -1
+bounds:135,384,35,57
+rotate:90
 C_Eye
-  rotate: false
-  xy: 81, 371
-  size: 9, 12
-  orig: 9, 12
-  offset: 0, 0
-  index: -1
+bounds:81,371,9,12
 C_Eye_Closed
-  rotate: false
-  xy: 401, 499
-  size: 19, 9
-  orig: 19, 9
-  offset: 0, 0
-  index: -1
+bounds:401,499,19,9
 C_Eye_D
-  rotate: false
-  xy: 326, 384
-  size: 12, 15
-  orig: 12, 15
-  offset: 0, 0
-  index: -1
+bounds:326,384,12,15
 C_Eye_In
-  rotate: false
-  xy: 338, 427
-  size: 14, 14
-  orig: 14, 14
-  offset: 0, 0
-  index: -1
+bounds:338,427,14,14
 C_Eye_U
-  rotate: false
-  xy: 321, 372
-  size: 19, 8
-  orig: 19, 8
-  offset: 0, 0
-  index: -1
+bounds:321,372,19,8
 C_Head
-  rotate: true
-  xy: 152, 421
-  size: 87, 134
-  orig: 87, 134
-  offset: 0, 0
-  index: -1
+bounds:152,421,87,134
+rotate:90
 C_L_Ear
-  rotate: true
-  xy: 339, 363
-  size: 38, 43
-  orig: 38, 43
-  offset: 0, 0
-  index: -1
+bounds:339,363,38,43
+rotate:90
 C_L_Leg_1_1
-  rotate: false
-  xy: 472, 374
-  size: 35, 41
-  orig: 35, 41
-  offset: 0, 0
-  index: -1
+bounds:472,374,35,41
 C_L_Leg_1_2
-  rotate: 270
-  xy: 2, 376
-  size: 48, 43
-  orig: 48, 43
-  offset: 0, 0
-  index: -1
+bounds:2,376,48,43
+rotate:270
 C_L_Leg_2_1
-  rotate: true
-  xy: 92, 370
-  size: 29, 41
-  orig: 29, 41
-  offset: 0, 0
-  index: -1
+bounds:92,370,29,41
+rotate:90
 C_L_Leg_2_2
-  rotate: 270
-  xy: 281, 365
-  size: 41, 39
-  orig: 41, 39
-  offset: 0, 0
-  index: -1
+bounds:281,365,41,39
+rotate:270
 C_Mouth
-  rotate: false
-  xy: 194, 380
-  size: 46, 40
-  orig: 46, 40
-  offset: 0, 0
-  index: -1
+bounds:194,380,46,40
 C_R_Leg_1_1
-  rotate: true
-  xy: 417, 374
-  size: 41, 54
-  orig: 41, 54
-  offset: 0, 0
-  index: -1
+bounds:417,374,41,54
+rotate:90
 C_R_Leg_1_2
-  rotate: false
-  xy: 43, 361
-  size: 42, 35
-  orig: 42, 35
-  offset: 0, 0
-  index: -1
+bounds:43,361,42,35
 C_R_Leg_2_1
-  rotate: 270
-  xy: 420, 353
-  size: 27, 33
-  orig: 27, 33
-  offset: 0, 0
-  index: -1
+bounds:420,353,27,33
+rotate:270
 C_R_Leg_2_2
-  rotate: 270
-  xy: 384, 361
-  size: 38, 35
-  orig: 38, 35
-  offset: 0, 0
-  index: -1
+bounds:384,361,38,35
+rotate:270
 C_R_Sleeve
-  rotate: false
-  xy: 242, 379
-  size: 37, 41
-  orig: 37, 41
-  offset: 0, 0
-  index: -1
+bounds:242,379,37,41
 C_Sheild
-  rotate: true
-  xy: 287, 438
-  size: 71, 134
-  orig: 71, 134
-  offset: 0, 0
-  index: -1
+bounds:287,438,71,134
+rotate:90
 C_Tail
-  rotate: 180
-  xy: 287, 400
-  size: 69, 46
-  orig: 69, 46
-  offset: 0, 0
-  index: -1
+bounds:287,400,69,46
+rotate:180

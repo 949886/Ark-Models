@@ -1,209 +1,70 @@
-
 enemy_1072_dlancer_2.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 C_Armer
-  rotate: false
-  xy: 297, 481
-  size: 49, 29
-  orig: 49, 29
-  offset: 0, 0
-  index: -1
+bounds:297,481,49,29
 C_Chest
-  rotate: false
-  xy: 123, 388
-  size: 44, 59
-  orig: 44, 59
-  offset: 0, 0
-  index: -1
+bounds:123,388,44,59
 C_Cloak
-  rotate: false
-  xy: 58, 449
-  size: 147, 61
-  orig: 147, 61
-  offset: 0, 0
-  index: -1
+bounds:58,449,147,61
 C_Coat_Collar
-  rotate: false
-  xy: 58, 259
-  size: 54, 50
-  orig: 54, 50
-  offset: 0, 0
-  index: -1
+bounds:58,259,54,50
 C_Head
-  rotate: false
-  xy: 58, 311
-  size: 63, 136
-  orig: 63, 136
-  offset: 0, 0
-  index: -1
+bounds:58,311,63,136
 C_L_Arm
-  rotate: false
-  xy: 2, 67
-  size: 39, 61
-  orig: 39, 61
-  offset: 0, 0
-  index: -1
+bounds:2,67,39,61
 C_L_Coat
-  rotate: false
-  xy: 2, 130
-  size: 43, 102
-  orig: 43, 102
-  offset: 0, 0
-  index: -1
+bounds:2,130,43,102
 C_L_Coat_Rape
-  rotate: true
-  xy: 207, 466
-  size: 17, 78
-  orig: 17, 78
-  offset: 0, 0
-  index: -1
+bounds:207,466,17,78
+rotate:90
 C_L_Forearm
-  rotate: false
-  xy: 91, 197
-  size: 26, 38
-  orig: 26, 38
-  offset: 0, 0
-  index: -1
+bounds:91,197,26,38
 C_L_Forearm_Rape
-  rotate: true
-  xy: 24, 2
-  size: 13, 50
-  orig: 13, 50
-  offset: 0, 0
-  index: -1
+bounds:24,2,13,50
+rotate:90
 C_L_Hand
-  rotate: false
-  xy: 259, 435
-  size: 29, 29
-  orig: 29, 29
-  offset: 0, 0
-  index: -1
+bounds:259,435,29,29
 C_L_Leg
-  rotate: false
-  xy: 59, 192
-  size: 30, 43
-  orig: 30, 43
-  offset: 0, 0
-  index: -1
+bounds:59,192,30,43
 C_L_calf
-  rotate: false
-  xy: 169, 390
-  size: 41, 57
-  orig: 41, 57
-  offset: 0, 0
-  index: -1
+bounds:169,390,41,57
 C_L_foot
-  rotate: false
-  xy: 248, 401
-  size: 36, 32
-  orig: 36, 32
-  offset: 0, 0
-  index: -1
+bounds:248,401,36,32
 C_Pelvis
-  rotate: false
-  xy: 212, 435
-  size: 45, 29
-  orig: 45, 29
-  offset: 0, 0
-  index: -1
+bounds:212,435,45,29
 C_R_Arm
-  rotate: true
-  xy: 443, 480
-  size: 30, 47
-  orig: 30, 47
-  offset: 0, 0
-  index: -1
+bounds:443,480,30,47
+rotate:90
 C_R_Calf
-  rotate: true
-  xy: 348, 475
-  size: 35, 48
-  orig: 35, 48
-  offset: 0, 0
-  index: -1
+bounds:348,475,35,48
+rotate:90
 C_R_Coat
-  rotate: true
-  xy: 207, 485
-  size: 25, 88
-  orig: 25, 88
-  offset: 0, 0
-  index: -1
+bounds:207,485,25,88
+rotate:90
 C_R_Foot
-  rotate: false
-  xy: 398, 473
-  size: 43, 37
-  orig: 43, 37
-  offset: 0, 0
-  index: -1
+bounds:398,473,43,37
 C_R_Forearm
-  rotate: true
-  xy: 123, 303
-  size: 22, 35
-  orig: 22, 35
-  offset: 0, 0
-  index: -1
+bounds:123,303,22,35
+rotate:90
 C_R_Hand_Palm
-  rotate: false
-  xy: 114, 272
-  size: 31, 29
-  orig: 31, 29
-  offset: 0, 0
-  index: -1
+bounds:114,272,31,29
 C_R_Hand_finger
-  rotate: true
-  xy: 114, 244
-  size: 26, 29
-  orig: 26, 29
-  offset: 0, 0
-  index: -1
+bounds:114,244,26,29
+rotate:90
 C_R_Leg
-  rotate: false
-  xy: 212, 393
-  size: 34, 40
-  orig: 34, 40
-  offset: 0, 0
-  index: -1
+bounds:212,393,34,40
 C_Tape_a
-  rotate: false
-  xy: 47, 185
-  size: 10, 47
-  orig: 10, 47
-  offset: 0, 0
-  index: -1
+bounds:47,185,10,47
 C_Tape_b
-  rotate: false
-  xy: 24, 17
-  size: 22, 48
-  orig: 22, 48
-  offset: 0, 0
-  index: -1
+bounds:24,17,22,48
 C_Tape_c
-  rotate: true
-  xy: 58, 237
-  size: 20, 51
-  orig: 20, 51
-  offset: 0, 0
-  index: -1
+bounds:58,237,20,51
+rotate:90
 C_Tape_d
-  rotate: false
-  xy: 2, 2
-  size: 20, 63
-  orig: 20, 63
-  offset: 0, 0
-  index: -1
+bounds:2,2,20,63
 C_Waist
-  rotate: true
-  xy: 123, 327
-  size: 59, 41
-  orig: 59, 41
-  offset: 0, 0
-  index: -1
+bounds:123,327,59,41
+rotate:90
 C_weapon_Lance
-  rotate: false
-  xy: 2, 234
-  size: 54, 276
-  orig: 54, 276
-  offset: 0, 0
-  index: -1
+bounds:2,234,54,276

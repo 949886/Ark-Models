@@ -1,181 +1,69 @@
-
 enemy_1285_sgwlf.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 F_Annex_a
-  rotate: true
-  xy: 369, 418
-  size: 55, 81
-  orig: 55, 81
-  offset: 0, 0
-  index: -1
+bounds:369,418,55,81
+rotate:90
 F_Annex_b
-  rotate: true
-  xy: 77, 446
-  size: 33, 66
-  orig: 33, 66
-  offset: 0, 0
-  index: -1
+bounds:77,446,33,66
+rotate:90
 F_Annex_c
-  rotate: false
-  xy: 410, 342
-  size: 71, 68
-  orig: 71, 68
-  offset: 0, 0
-  index: -1
+bounds:410,342,71,68
 F_Boby
-  rotate: true
-  xy: 335, 351
-  size: 65, 73
-  orig: 65, 73
-  offset: 0, 0
-  index: -1
+bounds:335,351,65,73
+rotate:90
 F_Coat_a
-  rotate: true
-  xy: 248, 360
-  size: 61, 85
-  orig: 61, 85
-  offset: 0, 0
-  index: -1
+bounds:248,360,61,85
+rotate:90
 F_Coat_b
-  rotate: false
-  xy: 161, 480
-  size: 56, 27
-  orig: 56, 27
-  offset: 0, 0
-  index: -1
+bounds:161,480,56,27
 F_Coat_c
-  rotate: true
-  xy: 306, 423
-  size: 51, 61
-  orig: 51, 61
-  offset: 0, 0
-  index: -1
+bounds:306,423,51,61
+rotate:90
 F_Coat_d
-  rotate: true
-  xy: 388, 475
-  size: 32, 56
-  orig: 32, 56
-  offset: 0, 0
-  index: -1
+bounds:388,475,32,56
+rotate:90
 F_Coat_e
-  rotate: true
-  xy: 82, 481
-  size: 26, 77
-  orig: 26, 77
-  offset: 0, 0
-  index: -1
+bounds:82,481,26,77
+rotate:90
 F_Coat_f
-  rotate: true
-  xy: 2, 388
-  size: 59, 62
-  orig: 59, 62
-  offset: 0, 0
-  index: -1
+bounds:2,388,59,62
+rotate:90
 F_Hair_a
-  rotate: true
-  xy: 219, 478
-  size: 29, 30
-  orig: 29, 30
-  offset: 0, 0
-  index: -1
+bounds:219,478,29,30
+rotate:90
 F_Hair_b
-  rotate: false
-  xy: 144, 379
-  size: 102, 59
-  orig: 102, 59
-  offset: 0, 0
-  index: -1
+bounds:144,379,102,59
 F_Head
-  rotate: false
-  xy: 66, 387
-  size: 76, 57
-  orig: 76, 57
-  offset: 0, 0
-  index: -1
+bounds:66,387,76,57
 F_Hip
-  rotate: false
-  xy: 286, 476
-  size: 61, 31
-  orig: 61, 31
-  offset: 0, 0
-  index: -1
+bounds:286,476,61,31
 F_L_Calf
-  rotate: true
-  xy: 446, 475
-  size: 32, 33
-  orig: 32, 33
-  offset: 0, 0
-  index: -1
+bounds:446,475,32,33
+rotate:90
 F_L_Foot
-  rotate: false
-  xy: 2, 484
-  size: 38, 23
-  orig: 38, 23
-  offset: 0, 0
-  index: -1
+bounds:2,484,38,23
 F_L_Hand_a
-  rotate: true
-  xy: 202, 440
-  size: 35, 60
-  orig: 35, 60
-  offset: 0, 0
-  index: -1
+bounds:202,440,35,60
+rotate:90
 F_L_Hand_b
-  rotate: false
-  xy: 145, 444
-  size: 55, 34
-  orig: 55, 34
-  offset: 0, 0
-  index: -1
+bounds:145,444,55,34
 F_L_Hand_c
-  rotate: true
-  xy: 2, 450
-  size: 32, 35
-  orig: 32, 35
-  offset: 0, 0
-  index: -1
+bounds:2,450,32,35
+rotate:90
 F_L_Leg
-  rotate: true
-  xy: 264, 437
-  size: 37, 40
-  orig: 37, 40
-  offset: 0, 0
-  index: -1
+bounds:264,437,37,40
+rotate:90
 F_R_Calf
-  rotate: true
-  xy: 251, 477
-  size: 30, 33
-  orig: 30, 33
-  offset: 0, 0
-  index: -1
+bounds:251,477,30,33
+rotate:90
 F_R_Foot
-  rotate: false
-  xy: 42, 484
-  size: 38, 23
-  orig: 38, 23
-  offset: 0, 0
-  index: -1
+bounds:42,484,38,23
 F_R_Hand_a
-  rotate: true
-  xy: 39, 449
-  size: 33, 36
-  orig: 33, 36
-  offset: 0, 0
-  index: -1
+bounds:39,449,33,36
+rotate:90
 F_R_Leg
-  rotate: true
-  xy: 349, 476
-  size: 31, 37
-  orig: 31, 37
-  offset: 0, 0
-  index: -1
+bounds:349,476,31,37
+rotate:90
 F_Tail
-  rotate: false
-  xy: 452, 412
-  size: 55, 61
-  orig: 55, 61
-  offset: 0, 0
-  index: -1
+bounds:452,412,55,61

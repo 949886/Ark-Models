@@ -1,83 +1,27 @@
-
 enemy_4063_muflyb.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 BallA
-  rotate: false
-  xy: 51, 40
-  size: 14, 14
-  orig: 14, 14
-  offset: 0, 0
-  index: -1
+bounds:51,40,14,14
 BallB
-  rotate: false
-  xy: 145, 5
-  size: 14, 14
-  orig: 14, 14
-  offset: 0, 0
-  index: -1
+bounds:145,5,14,14
 BallC
-  rotate: false
-  xy: 150, 68
-  size: 14, 14
-  orig: 14, 14
-  offset: 0, 0
-  index: -1
+bounds:150,68,14,14
 BallD
-  rotate: false
-  xy: 96, 144
-  size: 17, 17
-  orig: 17, 17
-  offset: 0, 0
-  index: -1
+bounds:96,144,17,17
 BallE
-  rotate: false
-  xy: 29, 8
-  size: 17, 17
-  orig: 17, 17
-  offset: 0, 0
-  index: -1
+bounds:29,8,17,17
 BallF
-  rotate: false
-  xy: 153, 84
-  size: 14, 14
-  orig: 14, 14
-  offset: 0, 0
-  index: -1
+bounds:153,84,14,14
 Gold
-  rotate: false
-  xy: 45, 4
-  size: 98, 55
-  orig: 98, 55
-  offset: 0, 0
-  index: -1
+bounds:45,4,98,55
 Hat
-  rotate: true
-  xy: 2, 11
-  size: 55, 30
-  orig: 55, 30
-  offset: 0, 0
-  index: -1
+bounds:2,11,55,30
+rotate:90
 Main
-  rotate: false
-  xy: 2, 56
-  size: 105, 105
-  orig: 105, 105
-  offset: 0, 0
-  index: -1
+bounds:2,56,105,105
 Red
-  rotate: true
-  xy: 97, 48
-  size: 114, 59
-  orig: 114, 59
-  offset: 0, 0
-  index: -1
+bounds:97,48,114,59
+rotate:90
 Ruby
-  rotate: false
-  xy: 129, 22
-  size: 44, 45
-  orig: 44, 45
-  offset: 0, 0
-  index: -1
+bounds:129,22,44,45

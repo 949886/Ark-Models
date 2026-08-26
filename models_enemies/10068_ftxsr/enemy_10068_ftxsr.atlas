@@ -1,181 +1,65 @@
-
 enemy_10068_ftxsr.png
-size: 228,228
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:228,228
+filter:Linear,Linear
 Hand_L_A
-  rotate: true
-  xy: 195, 194
-  size: 23, 23
-  orig: 23, 23
-  offset: 0, 0
-  index: -1
+bounds:195,194,23,23
+rotate:90
 Hand_L_B
-  rotate: 270
-  xy: 112, 98
-  size: 18, 24
-  orig: 18, 24
-  offset: 0, 0
-  index: -1
+bounds:112,98,18,24
+rotate:270
 Hand_L_C
-  rotate: true
-  xy: 207, 72
-  size: 24, 14
-  orig: 24, 14
-  offset: 0, 0
-  index: -1
+bounds:207,72,24,14
+rotate:90
 Hand_L_D
-  rotate: false
-  xy: 13, 12
-  size: 44, 18
-  orig: 44, 18
-  offset: 0, 0
-  index: -1
+bounds:13,12,44,18
 Hand_L_E
-  rotate: false
-  xy: 154, 3
-  size: 41, 28
-  orig: 41, 28
-  offset: 0, 0
-  index: -1
+bounds:154,3,41,28
 Hand_L_F
-  rotate: 180
-  xy: 81, 23
-  size: 45, 36
-  orig: 45, 36
-  offset: 0, 0
-  index: -1
+bounds:81,23,45,36
+rotate:180
 Hand_R_A
-  rotate: true
-  xy: 81, 13
-  size: 20, 21
-  orig: 20, 21
-  offset: 0, 0
-  index: -1
+bounds:81,13,20,21
+rotate:90
 Hand_R_B
-  rotate: false
-  xy: 63, 204
-  size: 29, 14
-  orig: 29, 14
-  offset: 0, 0
-  index: -1
+bounds:63,204,29,14
 Hand_R_C
-  rotate: true
-  xy: 206, 99
-  size: 26, 15
-  orig: 26, 15
-  offset: 0, 0
-  index: -1
+bounds:206,99,26,15
+rotate:90
 Hand_R_D
-  rotate: false
-  xy: 2, 125
-  size: 29, 18
-  orig: 29, 18
-  offset: 0, 0
-  index: -1
+bounds:2,125,29,18
 Hand_R_E
-  rotate: false
-  xy: 2, 178
-  size: 62, 39
-  orig: 62, 39
-  offset: 0, 0
-  index: -1
+bounds:2,178,62,39
 Tree_A
-  rotate: false
-  xy: 110, 85
-  size: 10, 17
-  orig: 10, 17
-  offset: 0, 0
-  index: -1
+bounds:110,85,10,17
 Tree_B
-  rotate: false
-  xy: 96, 51
-  size: 16, 11
-  orig: 16, 11
-  offset: 0, 0
-  index: -1
+bounds:96,51,16,11
 Tree_C
-  rotate: true
-  xy: 2, 141
-  size: 16, 10
-  orig: 16, 10
-  offset: 0, 0
-  index: -1
+bounds:2,141,16,10
+rotate:90
 Tree_D
-  rotate: false
-  xy: 214, 25
-  size: 12, 12
-  orig: 12, 12
-  offset: 0, 0
-  index: -1
+bounds:214,25,12,12
 Tree_E
-  rotate: false
-  xy: 2, 95
-  size: 153, 123
-  orig: 153, 123
-  offset: 0, 0
-  index: -1
+bounds:2,95,153,123
 Tree_F
-  rotate: false
-  xy: 2, 77
-  size: 10, 16
-  orig: 10, 16
-  offset: 0, 0
-  index: -1
+bounds:2,77,10,16
 Tree_G
-  rotate: false
-  xy: 128, 12
-  size: 9, 16
-  orig: 9, 16
-  offset: 0, 0
-  index: -1
+bounds:128,12,9,16
 Tree_Ha
-  rotate: 180
-  xy: 15, 63
-  size: 94, 36
-  orig: 94, 36
-  offset: 0, 0
-  index: -1
+bounds:15,63,94,36
+rotate:180
 Tree_Hb
-  rotate: 270
-  xy: 120, 29
-  size: 58, 62
-  orig: 58, 62
-  offset: 0, 0
-  index: -1
+bounds:120,29,58,62
+rotate:270
 Tree_Hc
-  rotate: false
-  xy: 2, 27
-  size: 51, 35
-  orig: 51, 35
-  offset: 0, 0
-  index: -1
+bounds:2,27,51,35
 Tree_Hd
-  rotate: 180
-  xy: 178, 25
-  size: 40, 50
-  orig: 40, 50
-  offset: 0, 0
-  index: -1
+bounds:178,25,40,50
+rotate:180
 Tree_He
-  rotate: 270
-  xy: 137, 73
-  size: 77, 68
-  orig: 77, 68
-  offset: 0, 0
-  index: -1
+bounds:137,73,77,68
+rotate:270
 Tree_I
-  rotate: true
-  xy: 156, 126
-  size: 92, 64
-  orig: 92, 64
-  offset: 0, 0
-  index: -1
+bounds:156,126,92,64
+rotate:90
 Ye
-  rotate: false
-  xy: 55, 25
-  size: 25, 36
-  orig: 25, 36
-  offset: 0, 0
-  index: -1
+bounds:55,25,25,36

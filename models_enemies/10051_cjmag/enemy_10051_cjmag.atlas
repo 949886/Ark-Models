@@ -1,139 +1,55 @@
-
 enemy_10051_cjmag.png
-size: 328,328
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:328,328
+filter:Linear,Linear
 C_Body_01
-  rotate: true
-  xy: 2, 36
-  size: 92, 121
-  orig: 92, 121
-  offset: 0, 0
-  index: -1
+bounds:2,36,92,121
+rotate:90
 C_Body_02
-  rotate: true
-  xy: 69, 11
-  size: 39, 82
-  orig: 39, 82
-  offset: 0, 0
-  index: -1
+bounds:69,11,39,82
+rotate:90
 C_Body_03
-  rotate: true
-  xy: 217, 3
-  size: 98, 70
-  orig: 98, 70
-  offset: 0, 0
-  index: -1
+bounds:217,3,98,70
+rotate:90
 C_Chopsticks_01
-  rotate: true
-  xy: 151, 103
-  size: 43, 150
-  orig: 45, 150
-  offset: 1, 0
-  index: -1
+bounds:151,103,43,150
+offsets:1,0,45,150
+rotate:90
 C_Chopsticks_02
-  rotate: true
-  xy: 2, 130
-  size: 47, 147
-  orig: 48, 149
-  offset: 1, 1
-  index: -1
+bounds:2,130,47,147
+offsets:1,1,48,149
+rotate:90
 C_Chopsticks_03
-  rotate: false
-  xy: 78, 179
-  size: 56, 147
-  orig: 56, 147
-  offset: 0, 0
-  index: -1
+bounds:78,179,56,147
 C_Chopsticks_04
-  rotate: false
-  xy: 2, 187
-  size: 74, 139
-  orig: 74, 139
-  offset: 0, 0
-  index: -1
+bounds:2,187,74,139
 C_Chopsticks_05
-  rotate: false
-  xy: 136, 179
-  size: 54, 147
-  orig: 56, 147
-  offset: 1, 0
-  index: -1
+bounds:136,179,54,147
+offsets:1,0,56,147
 C_Chopsticks_06
-  rotate: false
-  xy: 192, 220
-  size: 70, 106
-  orig: 70, 106
-  offset: 0, 0
-  index: -1
+bounds:192,220,70,106
 C_Chopsticks_07
-  rotate: true
-  xy: 192, 148
-  size: 70, 106
-  orig: 70, 106
-  offset: 0, 0
-  index: -1
+bounds:192,148,70,106
+rotate:90
 C_Head_01
-  rotate: false
-  xy: 42, 13
-  size: 27, 75
-  orig: 27, 75
-  offset: 0, 0
-  index: -1
+bounds:42,13,27,75
 C_Head_02
-  rotate: true
-  xy: 116, 22
-  size: 80, 122
-  orig: 80, 122
-  offset: 0, 0
-  index: -1
+bounds:116,22,80,122
+rotate:90
 C_Head_03
-  rotate: false
-  xy: 309, 293
-  size: 12, 33
-  orig: 12, 33
-  offset: 0, 0
-  index: -1
+bounds:309,293,12,33
 C_L_Hand_01
-  rotate: false
-  xy: 264, 62
-  size: 52, 39
-  orig: 52, 39
-  offset: 0, 0
-  index: -1
+bounds:264,62,52,39
 C_L_Hand_02
-  rotate: false
-  xy: 264, 276
-  size: 43, 50
-  orig: 44, 50
-  offset: 0, 0
-  index: -1
+bounds:264,276,43,50
+offsets:0,0,44,50
 C_L_Hand_03
-  rotate: false
-  xy: 98, 109
-  size: 32, 21
-  orig: 32, 22
-  offset: 0, 1
-  index: -1
+bounds:98,109,32,21
+offsets:0,1,32,22
 C_R_Hand_01
-  rotate: true
-  xy: 288, 14
-  size: 46, 36
-  orig: 46, 36
-  offset: 0, 0
-  index: -1
+bounds:288,14,46,36
+rotate:90
 C_R_Hand_02
-  rotate: false
-  xy: 264, 224
-  size: 43, 50
-  orig: 44, 50
-  offset: 0, 0
-  index: -1
+bounds:264,224,43,50
+offsets:0,0,44,50
 C_R_Hand_03
-  rotate: false
-  xy: 151, 161
-  size: 34, 16
-  orig: 34, 16
-  offset: 0, 0
-  index: -1
+bounds:151,161,34,16

@@ -1,167 +1,61 @@
-
 enemy_1351_yhhshp.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 F_B_L_Leg
-  rotate: false
-  xy: 279, 289
-  size: 25, 21
-  orig: 25, 21
-  offset: 0, 0
-  index: -1
+bounds:279,289,25,21
 F_B_Leg_A
-  rotate: false
-  xy: 341, 292
-  size: 26, 36
-  orig: 26, 36
-  offset: 0, 0
-  index: -1
+bounds:341,292,26,36
 F_B_Leg_B
-  rotate: true
-  xy: 488, 450
-  size: 28, 22
-  orig: 28, 22
-  offset: 0, 0
-  index: -1
+bounds:488,450,28,22
+rotate:90
 F_B_Leg_C
-  rotate: 270
-  xy: 404, 290
-  size: 21, 31
-  orig: 21, 31
-  offset: 0, 0
-  index: -1
+bounds:404,290,21,31
+rotate:270
 F_B_Leg_D
-  rotate: true
-  xy: 488, 479
-  size: 31, 21
-  orig: 31, 21
-  offset: 0, 0
-  index: -1
+bounds:488,479,31,21
+rotate:90
 F_Eye
-  rotate: false
-  xy: 234, 502
-  size: 8, 9
-  orig: 8, 9
-  offset: 0, 0
-  index: -1
+bounds:234,502,8,9
 F_F_L_Leg
-  rotate: false
-  xy: 363, 491
-  size: 18, 20
-  orig: 18, 20
-  offset: 0, 0
-  index: -1
+bounds:363,491,18,20
 F_F_R_Leg
-  rotate: true
-  xy: 488, 421
-  size: 27, 21
-  orig: 27, 21
-  offset: 0, 0
-  index: -1
+bounds:488,421,27,21
+rotate:90
 F_Hair
-  rotate: false
-  xy: 380, 344
-  size: 90, 58
-  orig: 90, 58
-  offset: 0, 0
-  index: -1
+bounds:380,344,90,58
 F_Head
-  rotate: true
-  xy: 367, 306
-  size: 47, 60
-  orig: 47, 60
-  offset: 0, 0
-  index: -1
+bounds:367,306,47,60
+rotate:90
 F_L_Ear
-  rotate: false
-  xy: 306, 288
-  size: 27, 22
-  orig: 27, 22
-  offset: 0, 0
-  index: -1
+bounds:306,288,27,22
 F_L_Horn
-  rotate: false
-  xy: 429, 311
-  size: 43, 28
-  orig: 43, 28
-  offset: 0, 0
-  index: -1
+bounds:429,311,43,28
 F_Pu
-  rotate: true
-  xy: 474, 302
-  size: 38, 32
-  orig: 38, 32
-  offset: 0, 0
-  index: -1
+bounds:474,302,38,32
+rotate:90
 F_R_Ear
-  rotate: false
-  xy: 381, 288
-  size: 21, 16
-  orig: 21, 16
-  offset: 0, 0
-  index: -1
+bounds:381,288,21,16
 F_R_Horn
-  rotate: true
-  xy: 211, 290
-  size: 33, 36
-  orig: 33, 36
-  offset: 0, 0
-  index: -1
+bounds:211,290,33,36
+rotate:90
 F_Wool_I
-  rotate: true
-  xy: 472, 341
-  size: 61, 37
-  orig: 61, 37
-  offset: 0, 0
-  index: -1
+bounds:472,341,61,37
+rotate:90
 F_Wool_II
-  rotate: true
-  xy: 249, 289
-  size: 20, 28
-  orig: 20, 28
-  offset: 0, 0
-  index: -1
+bounds:249,289,20,28
+rotate:90
 F_Wool_IV
-  rotate: true
-  xy: 383, 403
-  size: 107, 103
-  orig: 107, 103
-  offset: 0, 0
-  index: -1
+bounds:383,403,107,103
+rotate:90
 F_Wool_V
-  rotate: true
-  xy: 332, 473
-  size: 38, 36
-  orig: 38, 36
-  offset: 0, 0
-  index: -1
+bounds:332,473,38,36
+rotate:90
 F_Wool_VI
-  rotate: false
-  xy: 211, 477
-  size: 22, 33
-  orig: 22, 33
-  offset: 0, 0
-  index: -1
+bounds:211,477,22,33
 F_Wool_VII
-  rotate: false
-  xy: 437, 291
-  size: 18, 19
-  orig: 18, 19
-  offset: 0, 0
-  index: -1
+bounds:437,291,18,19
 F_Wool_VIII
-  rotate: true
-  xy: 211, 311
-  size: 200, 171
-  orig: 200, 171
-  offset: 0, 0
-  index: -1
+bounds:211,311,200,171
+rotate:90
 Roll
-  rotate: false
-  xy: 2, 305
-  size: 207, 205
-  orig: 207, 205
-  offset: 0, 0
-  index: -1
+bounds:2,305,207,205

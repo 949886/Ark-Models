@@ -1,216 +1,86 @@
-
 enemy_10034_cnvsax_2.png
-size: 264,264
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:264,264
+filter:Linear,Linear
 Chest
-  rotate: true
-  xy: 202, 129
-  size: 62, 47
-  orig: 62, 47
-  offset: 0, 0
-  index: -1
+bounds:202,129,62,47
+rotate:90
 Ear_D
-  rotate: false
-  xy: 84, 56
-  size: 17, 17
-  orig: 17, 18
-  offset: 0, 0
-  index: -1
+bounds:84,56,17,17
+offsets:0,0,17,18
 Ear_L
-  rotate: 270
-  xy: 228, 4
-  size: 26, 33
-  orig: 26, 33
-  offset: 0, 0
-  index: -1
+bounds:228,4,26,33
+rotate:270
 Ear_R
-  rotate: true
-  xy: 175, 4
-  size: 16, 31
-  orig: 23, 31
-  offset: 7, 0
-  index: -1
+bounds:175,4,16,31
+offsets:7,0,23,31
+rotate:90
 Face
-  rotate: false
-  xy: 95, 99
-  size: 52, 54
-  orig: 52, 55
-  offset: 0, 1
-  index: -1
+bounds:95,99,52,54
+offsets:0,1,52,55
 FingerA
-  rotate: false
-  xy: 149, 236
-  size: 18, 11
-  orig: 19, 11
-  offset: 0, 0
-  index: -1
+bounds:149,236,18,11
+offsets:0,0,19,11
 FingerB
-  rotate: false
-  xy: 125, 87
-  size: 18, 10
-  orig: 18, 10
-  offset: 0, 0
-  index: -1
+bounds:125,87,18,10
 FingerC
-  rotate: false
-  xy: 2, 39
-  size: 17, 10
-  orig: 17, 10
-  offset: 0, 0
-  index: -1
+bounds:2,39,17,10
 FingerD
-  rotate: false
-  xy: 149, 165
-  size: 13, 9
-  orig: 13, 9
-  offset: 0, 0
-  index: -1
+bounds:149,165,13,9
 HairB
-  rotate: true
-  xy: 149, 164
-  size: 84, 58
-  orig: 84, 58
-  offset: 0, 0
-  index: -1
+bounds:149,164,84,58
+rotate:90
 HairL
-  rotate: 180
-  xy: 126, 6
-  size: 35, 33
-  orig: 35, 33
-  offset: 0, 0
-  index: -1
+bounds:126,6,35,33
+rotate:180
 Hat
-  rotate: true
-  xy: 95, 155
-  size: 92, 52
-  orig: 92, 52
-  offset: 0, 0
-  index: -1
+bounds:95,155,92,52
+rotate:90
 Hip
-  rotate: false
-  xy: 189, 57
-  size: 50, 34
-  orig: 50, 36
-  offset: 0, 2
-  index: -1
+bounds:189,57,50,34
+offsets:0,2,50,36
 L_Foot
-  rotate: true
-  xy: 239, 29
-  size: 41, 23
-  orig: 41, 23
-  offset: 0, 0
-  index: -1
+bounds:239,29,41,23
+rotate:90
 L_Forearm
-  rotate: false
-  xy: 36, 62
-  size: 43, 33
-  orig: 44, 33
-  offset: 0, 0
-  index: -1
+bounds:36,62,43,33
+offsets:0,0,44,33
 L_Shank
-  rotate: false
-  xy: 149, 64
-  size: 39, 46
-  orig: 39, 46
-  offset: 0, 0
-  index: -1
+bounds:149,64,39,46
 L_Thigh
-  rotate: false
-  xy: 2, 51
-  size: 32, 44
-  orig: 32, 44
-  offset: 0, 0
-  index: -1
+bounds:2,51,32,44
 L_Thumb
-  rotate: true
-  xy: 79, 3
-  size: 21, 23
-  orig: 21, 23
-  offset: 0, 0
-  index: -1
+bounds:79,3,21,23
+rotate:90
 L_Upperarm
-  rotate: 270
-  xy: 2, 14
-  size: 20, 47
-  orig: 20, 47
-  offset: 0, 0
-  index: -1
+bounds:2,14,20,47
+rotate:270
 Mustache
-  rotate: false
-  xy: 232, 79
-  size: 29, 11
-  orig: 29, 13
-  offset: 0, 1
-  index: -1
+bounds:232,79,29,11
+offsets:0,1,29,13
 R_Foot
-  rotate: false
-  xy: 84, 26
-  size: 40, 24
-  orig: 40, 24
-  offset: 0, 0
-  index: -1
+bounds:84,26,40,24
 R_Forearm
-  rotate: false
-  xy: 192, 22
-  size: 35, 32
-  orig: 35, 32
-  offset: 0, 0
-  index: -1
+bounds:192,22,35,32
 R_Hand
-  rotate: true
-  xy: 155, 20
-  size: 34, 35
-  orig: 34, 35
-  offset: 0, 0
-  index: -1
+bounds:155,20,34,35
+rotate:90
 R_Shank
-  rotate: true
-  xy: 194, 91
-  size: 36, 53
-  orig: 37, 54
-  offset: 1, 1
-  index: -1
+bounds:194,91,36,53
+offsets:1,1,37,54
+rotate:90
 R_Thigh
-  rotate: false
-  xy: 149, 112
-  size: 43, 50
-  orig: 43, 50
-  offset: 0, 0
-  index: -1
+bounds:149,112,43,50
 R_Upperarm
-  rotate: true
-  xy: 36, 32
-  size: 28, 46
-  orig: 29, 46
-  offset: 0, 0
-  index: -1
+bounds:36,32,28,46
+offsets:0,0,29,46
+rotate:90
 Tail
-  rotate: false
-  xy: 88, 47
-  size: 66, 50
-  orig: 66, 50
-  offset: 0, 0
-  index: -1
+bounds:88,47,66,50
 Tuba
-  rotate: false
-  xy: 2, 97
-  size: 91, 150
-  orig: 93, 151
-  offset: 0, 0
-  index: -1
+bounds:2,97,91,150
+offsets:0,0,93,151
 Waist
-  rotate: false
-  xy: 208, 192
-  size: 53, 55
-  orig: 53, 55
-  offset: 0, 0
-  index: -1
+bounds:208,192,53,55
 palm
-  rotate: true
-  xy: 51, 5
-  size: 25, 26
-  orig: 25, 26
-  offset: 0, 0
-  index: -1
+bounds:51,5,25,26
+rotate:90

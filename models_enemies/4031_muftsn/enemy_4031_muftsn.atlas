@@ -1,34 +1,12 @@
-
 enemy_4031_muftsn.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 a
-  rotate: false
-  xy: 97, 7
-  size: 15, 16
-  orig: 15, 16
-  offset: 0, 0
-  index: -1
+bounds:97,7,15,16
 b
-  rotate: false
-  xy: 2, 16
-  size: 15, 17
-  orig: 16, 17
-  offset: 1, 0
-  index: -1
+bounds:2,16,15,17
+offsets:1,0,16,17
 c
-  rotate: false
-  xy: 2, 92
-  size: 15, 5
-  orig: 15, 5
-  offset: 0, 0
-  index: -1
+bounds:2,92,15,5
 d
-  rotate: false
-  xy: 2, 3
-  size: 111, 94
-  orig: 111, 94
-  offset: 0, 0
-  index: -1
+bounds:2,3,111,94

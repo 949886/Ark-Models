@@ -1,209 +1,77 @@
-
 enemy_10032_cnvsnp_2.png
-size: 240,240
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:240,240
+filter:Linear,Linear
 C_Arm_L
-  rotate: false
-  xy: 182, 171
-  size: 21, 37
-  orig: 21, 37
-  offset: 0, 0
-  index: -1
+bounds:182,171,21,37
 C_Arm_R
-  rotate: false
-  xy: 102, 8
-  size: 20, 30
-  orig: 20, 31
-  offset: 0, 0
-  index: -1
+bounds:102,8,20,30
+offsets:0,0,20,31
 C_Calf_L
-  rotate: false
-  xy: 115, 26
-  size: 38, 52
-  orig: 38, 52
-  offset: 0, 0
-  index: -1
+bounds:115,26,38,52
 C_Calf_R
-  rotate: 180
-  xy: 136, 73
-  size: 36, 52
-  orig: 36, 52
-  offset: 0, 0
-  index: -1
+bounds:136,73,36,52
+rotate:180
 C_Clothes_1
-  rotate: 180
-  xy: 205, 125
-  size: 23, 27
-  orig: 23, 27
-  offset: 0, 0
-  index: -1
+bounds:205,125,23,27
+rotate:180
 C_Clothes_2
-  rotate: false
-  xy: 205, 98
-  size: 19, 24
-  orig: 19, 24
-  offset: 0, 0
-  index: -1
+bounds:205,98,19,24
 C_Clothes_3
-  rotate: false
-  xy: 94, 218
-  size: 41, 19
-  orig: 41, 19
-  offset: 0, 0
-  index: -1
+bounds:94,218,41,19
 C_Clothes_4
-  rotate: false
-  xy: 124, 136
-  size: 29, 74
-  orig: 29, 74
-  offset: 0, 0
-  index: -1
+bounds:124,136,29,74
 C_Clothes_5
-  rotate: false
-  xy: 143, 57
-  size: 46, 21
-  orig: 46, 21
-  offset: 0, 0
-  index: -1
+bounds:143,57,46,21
 C_Clothes_6
-  rotate: false
-  xy: 89, 165
-  size: 46, 49
-  orig: 46, 49
-  offset: 0, 0
-  index: -1
+bounds:89,165,46,49
 C_Ear_L
-  rotate: 180
-  xy: 200, 154
-  size: 21, 35
-  orig: 21, 35
-  offset: 0, 0
-  index: -1
+bounds:200,154,21,35
+rotate:180
 C_Ear_R
-  rotate: false
-  xy: 210, 183
-  size: 21, 29
-  orig: 21, 29
-  offset: 0, 0
-  index: -1
+bounds:210,183,21,29
 C_Face
-  rotate: true
-  xy: 2, 13
-  size: 51, 58
-  orig: 51, 58
-  offset: 0, 0
-  index: -1
+bounds:2,13,51,58
+rotate:90
 C_Forearm_L
-  rotate: true
-  xy: 204, 22
-  size: 25, 20
-  orig: 25, 20
-  offset: 0, 0
-  index: -1
+bounds:204,22,25,20
+rotate:90
 C_Forearm_R
-  rotate: 180
-  xy: 177, 33
-  size: 30, 39
-  orig: 31, 40
-  offset: 0, 1
-  index: -1
+bounds:177,33,30,39
+offsets:0,1,31,40
+rotate:180
 C_Hair_1
-  rotate: true
-  xy: 61, 4
-  size: 70, 56
-  orig: 70, 56
-  offset: 0, 0
-  index: -1
+bounds:61,4,70,56
+rotate:90
 C_Hair_2
-  rotate: false
-  xy: 2, 143
-  size: 91, 94
-  orig: 91, 94
-  offset: 0, 0
-  index: -1
+bounds:2,143,91,94
 C_Hand_L
-  rotate: false
-  xy: 182, 5
-  size: 20, 25
-  orig: 20, 25
-  offset: 0, 0
-  index: -1
+bounds:182,5,20,25
 C_Hand_R_1
-  rotate: false
-  xy: 181, 209
-  size: 24, 27
-  orig: 24, 27
-  offset: 0, 0
-  index: -1
+bounds:181,209,24,27
 C_Hand_R_2
-  rotate: true
-  xy: 207, 213
-  size: 23, 22
-  orig: 23, 22
-  offset: 0, 0
-  index: -1
+bounds:207,213,23,22
+rotate:90
 C_Hip
-  rotate: 270
-  xy: 151, 3
-  size: 46, 29
-  orig: 46, 29
-  offset: 0, 0
-  index: -1
+bounds:151,3,46,29
+rotate:270
 C_Leg_L
-  rotate: false
-  xy: 152, 158
-  size: 34, 41
-  orig: 34, 41
-  offset: 0, 0
-  index: -1
+bounds:152,158,34,41
 C_Leg_R
-  rotate: 270
-  xy: 137, 201
-  size: 36, 42
-  orig: 36, 42
-  offset: 0, 0
-  index: -1
+bounds:137,201,36,42
+rotate:270
 C_Mask
-  rotate: false
-  xy: 2, 65
-  size: 80, 76
-  orig: 80, 76
-  offset: 0, 0
-  index: -1
+bounds:2,65,80,76
 C_Pole
-  rotate: false
-  xy: 173, 80
-  size: 9, 76
-  orig: 9, 76
-  offset: 0, 0
-  index: -1
+bounds:173,80,9,76
 C_Shoes_L
-  rotate: true
-  xy: 184, 123
-  size: 34, 20
-  orig: 34, 20
-  offset: 0, 0
-  index: -1
+bounds:184,123,34,20
+rotate:90
 C_Shoes_R
-  rotate: true
-  xy: 184, 87
-  size: 34, 19
-  orig: 34, 19
-  offset: 0, 0
-  index: -1
+bounds:184,87,34,19
+rotate:90
 C_Tail
-  rotate: 270
-  xy: 98, 69
-  size: 67, 47
-  orig: 67, 47
-  offset: 0, 0
-  index: -1
+bounds:98,69,67,47
+rotate:270
 C_Weapoon
-  rotate: 270
-  xy: 77, 107
-  size: 65, 56
-  orig: 65, 56
-  offset: 0, 0
-  index: -1
+bounds:77,107,65,56
+rotate:270

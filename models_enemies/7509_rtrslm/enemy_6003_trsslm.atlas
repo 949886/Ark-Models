@@ -1,27 +1,10 @@
-
 enemy_6003_trsslm.png
-size: 256,256
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:256,256
+filter:Linear,Linear
 Body
-  rotate: false
-  xy: 2, 116
-  size: 163, 86
-  orig: 163, 86
-  offset: 0, 0
-  index: -1
+bounds:2,116,163,86
 Body2
-  rotate: true
-  xy: 129, 87
-  size: 27, 13
-  orig: 27, 13
-  offset: 0, 0
-  index: -1
+bounds:129,87,27,13
+rotate:90
 Shell
-  rotate: false
-  xy: 2, 2
-  size: 125, 112
-  orig: 125, 112
-  offset: 0, 0
-  index: -1
+bounds:2,2,125,112

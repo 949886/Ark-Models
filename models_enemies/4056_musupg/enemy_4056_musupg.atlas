@@ -1,258 +1,97 @@
-
 enemy_4056_musupg.png
-size: 364,364
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:364,364
+filter:Linear,Linear
 C_Angry_Mark
-  rotate: false
-  xy: 321, 17
-  size: 39, 39
-  orig: 39, 39
-  offset: 0, 0
-  index: -1
+bounds:321,17,39,39
 C_Body
-  rotate: true
-  xy: 106, 52
-  size: 61, 88
-  orig: 66, 88
-  offset: 0, 0
-  index: -1
+bounds:106,52,61,88
+offsets:0,0,66,88
+rotate:90
 C_C1
-  rotate: false
-  xy: 2, 114
-  size: 107, 78
-  orig: 109, 78
-  offset: 1, 0
-  index: -1
+bounds:2,114,107,78
+offsets:1,0,109,78
 C_C2
-  rotate: false
-  xy: 2, 194
-  size: 112, 79
-  orig: 113, 80
-  offset: 0, 0
-  index: -1
+bounds:2,194,112,79
+offsets:0,0,113,80
 C_C3
-  rotate: true
-  xy: 256, 242
-  size: 118, 82
-  orig: 120, 82
-  offset: 1, 0
-  index: -1
+bounds:256,242,118,82
+offsets:1,0,120,82
+rotate:90
 C_C4
-  rotate: false
-  xy: 2, 275
-  size: 125, 85
-  orig: 127, 85
-  offset: 1, 0
-  index: -1
+bounds:2,275,125,85
+offsets:1,0,127,85
 C_Eye
-  rotate: false
-  xy: 218, 5
-  size: 27, 12
-  orig: 27, 12
-  offset: 0, 0
-  index: -1
+bounds:218,5,27,12
 C_Hat
-  rotate: false
-  xy: 259, 24
-  size: 60, 33
-  orig: 60, 33
-  offset: 0, 0
-  index: -1
+bounds:259,24,60,33
 C_Head
-  rotate: false
-  xy: 196, 47
-  size: 62, 48
-  orig: 62, 48
-  offset: 0, 0
-  index: -1
+bounds:196,47,62,48
 C_L_Arm
-  rotate: false
-  xy: 2, 31
-  size: 24, 27
-  orig: 24, 27
-  offset: 0, 0
-  index: -1
+bounds:2,31,24,27
 C_L_Ear
-  rotate: true
-  xy: 2, 6
-  size: 22, 29
-  orig: 22, 29
-  offset: 0, 0
-  index: -1
+bounds:2,6,22,29
+rotate:90
 C_L_Foot
-  rotate: true
-  xy: 339, 119
-  size: 41, 23
-  orig: 41, 23
-  offset: 0, 0
-  index: -1
+bounds:339,119,41,23
+rotate:90
 C_L_Forearm
-  rotate: false
-  xy: 100, 7
-  size: 27, 20
-  orig: 27, 20
-  offset: 0, 0
-  index: -1
+bounds:100,7,27,20
 C_L_Hnad
-  rotate: true
-  xy: 340, 244
-  size: 19, 21
-  orig: 19, 21
-  offset: 0, 0
-  index: -1
+bounds:340,244,19,21
+rotate:90
 C_L_Leg
-  rotate: true
-  xy: 177, 8
-  size: 38, 40
-  orig: 38, 40
-  offset: 0, 0
-  index: -1
+bounds:177,8,38,40
+rotate:90
 C_Mask
-  rotate: false
-  xy: 259, 58
-  size: 70, 38
-  orig: 70, 38
-  offset: 0, 0
-  index: -1
+bounds:259,58,70,38
 C_Mouth
-  rotate: false
-  xy: 28, 40
-  size: 16, 6
-  orig: 16, 6
-  offset: 0, 0
-  index: -1
+bounds:28,40,16,6
 C_Mouth_02
-  rotate: false
-  xy: 195, 100
-  size: 14, 12
-  orig: 14, 12
-  offset: 0, 0
-  index: -1
+bounds:195,100,14,12
 C_PI_3
-  rotate: 180
-  xy: 129, 4
-  size: 28, 13
-  orig: 28, 13
-  offset: 0, 0
-  index: -1
+bounds:129,4,28,13
+rotate:180
 C_PPI
-  rotate: false
-  xy: 2, 43
-  size: 111, 70
-  orig: 111, 70
-  offset: 0, 0
-  index: -1
+bounds:2,43,111,70
 C_Pi_1
-  rotate: true
-  xy: 340, 328
-  size: 33, 20
-  orig: 33, 20
-  offset: 0, 0
-  index: -1
+bounds:340,328,33,20
+rotate:90
 C_Pi_2
-  rotate: false
-  xy: 276, 5
-  size: 36, 17
-  orig: 36, 17
-  offset: 0, 0
-  index: -1
+bounds:276,5,36,17
 C_R_Arm
-  rotate: false
-  xy: 217, 166
-  size: 28, 25
-  orig: 28, 27
-  offset: 0, 1
-  index: -1
+bounds:217,166,28,25
+offsets:0,1,28,27
 C_R_Ear
-  rotate: true
-  xy: 247, 3
-  size: 19, 27
-  orig: 19, 27
-  offset: 0, 0
-  index: -1
+bounds:247,3,19,27
+rotate:90
 C_R_Foot
-  rotate: true
-  xy: 340, 264
-  size: 39, 21
-  orig: 39, 21
-  offset: 0, 0
-  index: -1
+bounds:340,264,39,21
+rotate:90
 C_R_Forearm
-  rotate: true
-  xy: 331, 65
-  size: 30, 27
-  orig: 30, 27
-  offset: 0, 0
-  index: -1
+bounds:331,65,30,27
+rotate:90
 C_R_Forearm_2
-  rotate: false
-  xy: 219, 18
-  size: 32, 27
-  orig: 32, 27
-  offset: 0, 0
-  index: -1
+bounds:219,18,32,27
 C_R_Hand
-  rotate: false
-  xy: 339, 98
-  size: 18, 19
-  orig: 18, 19
-  offset: 0, 0
-  index: -1
+bounds:339,98,18,19
 C_R_Hand_2
-  rotate: false
-  xy: 340, 304
-  size: 22, 22
-  orig: 22, 22
-  offset: 0, 0
-  index: -1
+bounds:340,304,22,22
 C_R_Leg
-  rotate: true
-  xy: 131, 13
-  size: 39, 45
-  orig: 39, 45
-  offset: 0, 0
-  index: -1
+bounds:131,13,39,45
+rotate:90
 C_Tail
-  rotate: 180
-  xy: 33, 9
-  size: 97, 52
-  orig: 97, 52
-  offset: 0, 0
-  index: -1
+bounds:33,9,97,52
+rotate:180
 C_Weapon
-  rotate: true
-  xy: 217, 97
-  size: 62, 120
-  orig: 62, 120
-  offset: 0, 0
-  index: -1
+bounds:217,97,62,120
+rotate:90
 C_X1
-  rotate: false
-  xy: 111, 114
-  size: 104, 76
-  orig: 104, 77
-  offset: 0, 0
-  index: -1
+bounds:111,114,104,76
+offsets:0,0,104,77
 C_X2
-  rotate: false
-  xy: 248, 161
-  size: 111, 79
-  orig: 111, 79
-  offset: 0, 0
-  index: -1
+bounds:248,161,111,79
 C_X3
-  rotate: false
-  xy: 129, 192
-  size: 117, 82
-  orig: 119, 82
-  offset: 1, 0
-  index: -1
+bounds:129,192,117,82
+offsets:1,0,119,82
 C_X4
-  rotate: false
-  xy: 129, 276
-  size: 125, 84
-  orig: 125, 84
-  offset: 0, 0
-  index: -1
+bounds:129,276,125,84

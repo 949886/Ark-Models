@@ -1,41 +1,13 @@
-
 enemy_7047_xbdit.png
-size: 216,216
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:216,216
+filter:Linear,Linear
 A
-  rotate: false
-  xy: 2, 13
-  size: 18, 48
-  orig: 18, 48
-  offset: 0, 0
-  index: -1
+bounds:2,13,18,48
 B
-  rotate: false
-  xy: 21, 4
-  size: 17, 15
-  orig: 17, 15
-  offset: 0, 0
-  index: -1
+bounds:21,4,17,15
 C
-  rotate: false
-  xy: 32, 114
-  size: 12, 14
-  orig: 12, 14
-  offset: 0, 0
-  index: -1
+bounds:32,114,12,14
 D
-  rotate: false
-  xy: 2, 114
-  size: 12, 14
-  orig: 12, 14
-  offset: 0, 0
-  index: -1
+bounds:2,114,12,14
 E
-  rotate: false
-  xy: 2, 3
-  size: 104, 126
-  orig: 104, 126
-  offset: 0, 0
-  index: -1
+bounds:2,3,104,126

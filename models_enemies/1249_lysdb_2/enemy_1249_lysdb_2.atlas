@@ -1,167 +1,58 @@
-
 enemy_1249_lysdb_2.png
-size: 256,256
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:256,256
+filter:Linear,Linear
 F_Bag
-  rotate: true
-  xy: 106, 58
-  size: 33, 29
-  orig: 33, 29
-  offset: 0, 0
-  index: -1
+bounds:106,58,33,29
+rotate:90
 F_Belt
-  rotate: false
-  xy: 60, 10
-  size: 56, 13
-  orig: 56, 13
-  offset: 0, 0
-  index: -1
+bounds:60,10,56,13
 F_Braid
-  rotate: true
-  xy: 2, 4
-  size: 42, 56
-  orig: 42, 56
-  offset: 0, 0
-  index: -1
+bounds:2,4,42,56
+rotate:90
 F_Chest
-  rotate: true
-  xy: 2, 110
-  size: 61, 58
-  orig: 61, 58
-  offset: 0, 0
-  index: -1
+bounds:2,110,61,58
+rotate:90
 F_Head
-  rotate: false
-  xy: 2, 173
-  size: 67, 81
-  orig: 67, 81
-  offset: 0, 0
-  index: -1
+bounds:2,173,67,81
 F_Hip
-  rotate: true
-  xy: 71, 192
-  size: 62, 26
-  orig: 62, 26
-  offset: 0, 0
-  index: -1
+bounds:71,192,62,26
+rotate:90
 F_L_Arm
-  rotate: true
-  xy: 106, 93
-  size: 35, 34
-  orig: 35, 34
-  offset: 0, 0
-  index: -1
+bounds:106,93,35,34
+rotate:90
 F_L_Foot
-  rotate: false
-  xy: 71, 173
-  size: 39, 17
-  orig: 39, 17
-  offset: 0, 0
-  index: -1
+bounds:71,173,39,17
 F_L_Forearm
-  rotate: false
-  xy: 106, 130
-  size: 37, 41
-  orig: 37, 41
-  offset: 0, 0
-  index: -1
+bounds:106,130,37,41
 F_L_Hand
-  rotate: false
-  xy: 153, 25
-  size: 30, 28
-  orig: 30, 28
-  offset: 0, 0
-  index: -1
+bounds:153,25,30,28
 F_L_Leg
-  rotate: false
-  xy: 2, 48
-  size: 52, 60
-  orig: 52, 60
-  offset: 0, 0
-  index: -1
+bounds:2,48,52,60
 F_L_Thigh
-  rotate: false
-  xy: 99, 212
-  size: 38, 42
-  orig: 38, 42
-  offset: 0, 0
-  index: -1
+bounds:99,212,38,42
 F_Line
-  rotate: true
-  xy: 62, 112
-  size: 12, 20
-  orig: 12, 20
-  offset: 0, 0
-  index: -1
+bounds:62,112,12,20
+rotate:90
 F_Paper
-  rotate: true
-  xy: 161, 2
-  size: 21, 29
-  orig: 21, 29
-  offset: 0, 0
-  index: -1
+bounds:161,2,21,29
+rotate:90
 F_R_Arm
-  rotate: false
-  xy: 137, 55
-  size: 26, 36
-  orig: 26, 36
-  offset: 0, 0
-  index: -1
+bounds:137,55,26,36
 F_R_Foot
-  rotate: false
-  xy: 118, 5
-  size: 41, 18
-  orig: 41, 18
-  offset: 0, 0
-  index: -1
+bounds:118,5,41,18
 F_R_Forearm
-  rotate: true
-  xy: 120, 175
-  size: 35, 39
-  orig: 35, 39
-  offset: 0, 0
-  index: -1
+bounds:120,175,35,39
+rotate:90
 F_R_Hand
-  rotate: false
-  xy: 142, 101
-  size: 26, 27
-  orig: 26, 27
-  offset: 0, 0
-  index: -1
+bounds:142,101,26,27
 F_R_Leg
-  rotate: false
-  xy: 56, 51
-  size: 48, 57
-  orig: 48, 57
-  offset: 0, 0
-  index: -1
+bounds:56,51,48,57
 F_R_Thigh
-  rotate: false
-  xy: 62, 126
-  size: 42, 45
-  orig: 42, 45
-  offset: 0, 0
-  index: -1
+bounds:62,126,42,45
 F_Radio
-  rotate: false
-  xy: 99, 192
-  size: 19, 18
-  orig: 19, 18
-  offset: 0, 0
-  index: -1
+bounds:99,192,19,18
 F_Waist
-  rotate: false
-  xy: 139, 230
-  size: 54, 24
-  orig: 54, 24
-  offset: 0, 0
-  index: -1
+bounds:139,230,54,24
 F_Weapon
-  rotate: true
-  xy: 60, 25
-  size: 24, 91
-  orig: 24, 91
-  offset: 0, 0
-  index: -1
+bounds:60,25,24,91
+rotate:90

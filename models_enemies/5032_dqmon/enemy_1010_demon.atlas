@@ -1,216 +1,70 @@
-
 enemy_1010_demon.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 Armor
-  rotate: true
-  xy: 283, 310
-  size: 64, 39
-  orig: 64, 39
-  offset: 0, 0
-  index: -1
+bounds:283,310,64,39
+rotate:90
 Bag
-  rotate: true
-  xy: 88, 99
-  size: 34, 28
-  orig: 34, 28
-  offset: 0, 0
-  index: -1
+bounds:88,99,34,28
+rotate:90
 Head
-  rotate: false
-  xy: 2, 135
-  size: 59, 63
-  orig: 59, 63
-  offset: 0, 0
-  index: -1
+bounds:2,135,59,63
 L_Arm
-  rotate: false
-  xy: 2, 10
-  size: 31, 58
-  orig: 31, 58
-  offset: 0, 0
-  index: -1
+bounds:2,10,31,58
 L_Arm_ B
-  rotate: false
-  xy: 55, 75
-  size: 31, 58
-  orig: 31, 58
-  offset: 0, 0
-  index: -1
+bounds:55,75,31,58
 L_Bracer
-  rotate: false
-  xy: 436, 473
-  size: 34, 37
-  orig: 34, 37
-  offset: 0, 0
-  index: -1
+bounds:436,473,34,37
 L_Calf
-  rotate: false
-  xy: 116, 154
-  size: 40, 44
-  orig: 40, 44
-  offset: 0, 0
-  index: -1
+bounds:116,154,40,44
 L_Foot_A
-  rotate: true
-  xy: 35, 34
-  size: 34, 25
-  orig: 34, 25
-  offset: 0, 0
-  index: -1
+bounds:35,34,34,25
+rotate:90
 L_Foot_B
-  rotate: false
-  xy: 436, 443
-  size: 33, 28
-  orig: 33, 28
-  offset: 0, 0
-  index: -1
+bounds:436,443,33,28
 L_Hand
-  rotate: false
-  xy: 324, 308
-  size: 31, 31
-  orig: 31, 31
-  offset: 0, 0
-  index: -1
+bounds:324,308,31,31
 L_Hand_A
-  rotate: false
-  xy: 472, 477
-  size: 35, 33
-  orig: 35, 33
-  offset: 0, 0
-  index: -1
+bounds:472,477,35,33
 L_Hand_B
-  rotate: true
-  xy: 35, 2
-  size: 30, 33
-  orig: 30, 33
-  offset: 0, 0
-  index: -1
+bounds:35,2,30,33
+rotate:90
 L_Horn
-  rotate: true
-  xy: 283, 261
-  size: 47, 33
-  orig: 47, 33
-  offset: 0, 0
-  index: -1
+bounds:283,261,47,33
+rotate:90
 L_Kneecap
-  rotate: false
-  xy: 324, 341
-  size: 26, 33
-  orig: 26, 33
-  offset: 0, 0
-  index: -1
+bounds:324,341,26,33
 L_Leg
-  rotate: false
-  xy: 338, 387
-  size: 42, 58
-  orig: 42, 58
-  offset: 0, 0
-  index: -1
+bounds:338,387,42,58
 R_Arm
-  rotate: false
-  xy: 230, 250
-  size: 51, 59
-  orig: 51, 59
-  offset: 0, 0
-  index: -1
+bounds:230,250,51,59
 R_Bracer
-  rotate: false
-  xy: 158, 163
-  size: 34, 35
-  orig: 34, 35
-  offset: 0, 0
-  index: -1
+bounds:158,163,34,35
 R_Calf
-  rotate: false
-  xy: 230, 214
-  size: 47, 34
-  orig: 47, 34
-  offset: 0, 0
-  index: -1
+bounds:230,214,47,34
 R_Foot_A
-  rotate: true
-  xy: 62, 39
-  size: 34, 25
-  orig: 34, 25
-  offset: 0, 0
-  index: -1
+bounds:62,39,34,25
+rotate:90
 R_Foot_B
-  rotate: false
-  xy: 318, 279
-  size: 32, 27
-  orig: 32, 27
-  offset: 0, 0
-  index: -1
+bounds:318,279,32,27
 R_Hand
-  rotate: false
-  xy: 230, 311
-  size: 51, 63
-  orig: 51, 63
-  offset: 0, 0
-  index: -1
+bounds:230,311,51,63
 R_Horn
-  rotate: false
-  xy: 194, 163
-  size: 32, 35
-  orig: 32, 35
-  offset: 0, 0
-  index: -1
+bounds:194,163,32,35
 R_Kneecap
-  rotate: true
-  xy: 318, 252
-  size: 25, 33
-  orig: 25, 33
-  offset: 0, 0
-  index: -1
+bounds:318,252,25,33
+rotate:90
 R_Leg
-  rotate: false
-  xy: 391, 455
-  size: 43, 55
-  orig: 43, 55
-  offset: 0, 0
-  index: -1
+bounds:391,455,43,55
 Spark_1
-  rotate: false
-  xy: 338, 447
-  size: 51, 63
-  orig: 51, 63
-  offset: 0, 0
-  index: -1
+bounds:338,447,51,63
 Spark_2
-  rotate: false
-  xy: 2, 70
-  size: 51, 63
-  orig: 51, 63
-  offset: 0, 0
-  index: -1
+bounds:2,70,51,63
 Spark_3
-  rotate: false
-  xy: 63, 135
-  size: 51, 63
-  orig: 51, 63
-  offset: 0, 0
-  index: -1
+bounds:63,135,51,63
 Waist
-  rotate: false
-  xy: 230, 376
-  size: 106, 134
-  orig: 106, 134
-  offset: 0, 0
-  index: -1
+bounds:230,376,106,134
 Weapon
-  rotate: false
-  xy: 2, 200
-  size: 226, 88
-  orig: 226, 88
-  offset: 0, 0
-  index: -1
+bounds:2,200,226,88
 Weapon_attack
-  rotate: false
-  xy: 2, 290
-  size: 226, 220
-  orig: 226, 220
-  offset: 0, 0
-  index: -1
+bounds:2,290,226,220

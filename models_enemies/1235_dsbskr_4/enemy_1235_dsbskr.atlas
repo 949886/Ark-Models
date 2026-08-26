@@ -1,132 +1,46 @@
-
 enemy_1235_dsbskr.png
-size: 512,512
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
+size:512,512
+filter:Linear,Linear
 Foot
-  rotate: false
-  xy: 319, 405
-  size: 120, 61
-  orig: 120, 61
-  offset: 0, 0
-  index: -1
+bounds:319,405,120,61
 Footb
-  rotate: false
-  xy: 163, 416
-  size: 71, 60
-  orig: 71, 60
-  offset: 0, 0
-  index: -1
+bounds:163,416,71,60
 Footc
-  rotate: true
-  xy: 157, 482
-  size: 26, 38
-  orig: 26, 38
-  offset: 0, 0
-  index: -1
+bounds:157,482,26,38
+rotate:90
 Footd
-  rotate: false
-  xy: 318, 470
-  size: 110, 38
-  orig: 110, 38
-  offset: 0, 0
-  index: -1
+bounds:318,470,110,38
 Foote
-  rotate: false
-  xy: 2, 492
-  size: 44, 16
-  orig: 44, 16
-  offset: 0, 0
-  index: -1
+bounds:2,492,44,16
 Hand_L
-  rotate: false
-  xy: 441, 368
-  size: 67, 98
-  orig: 67, 98
-  offset: 0, 0
-  index: -1
+bounds:441,368,67,98
 Hand_Lb
-  rotate: false
-  xy: 233, 478
-  size: 39, 30
-  orig: 39, 30
-  offset: 0, 0
-  index: -1
+bounds:233,478,39,30
 Hand_Lc
-  rotate: false
-  xy: 48, 483
-  size: 52, 25
-  orig: 52, 25
-  offset: 0, 0
-  index: -1
+bounds:48,483,52,25
 Hand_Ld
-  rotate: true
-  xy: 430, 468
-  size: 40, 51
-  orig: 40, 51
-  offset: 0, 0
-  index: -1
+bounds:430,468,40,51
+rotate:90
 Hand_R
-  rotate: true
-  xy: 78, 340
-  size: 74, 104
-  orig: 74, 104
-  offset: 0, 0
-  index: -1
+bounds:78,340,74,104
+rotate:90
 Hand_Rb
-  rotate: false
-  xy: 274, 475
-  size: 42, 33
-  orig: 42, 33
-  offset: 0, 0
-  index: -1
+bounds:274,475,42,33
 Hand_Rc
-  rotate: false
-  xy: 102, 483
-  size: 53, 25
-  orig: 53, 25
-  offset: 0, 0
-  index: -1
+bounds:102,483,53,25
 Hand_Rd
-  rotate: false
-  xy: 197, 482
-  size: 34, 26
-  orig: 34, 26
-  offset: 0, 0
-  index: -1
+bounds:197,482,34,26
 Head
-  rotate: true
-  xy: 184, 308
-  size: 98, 115
-  orig: 98, 115
-  offset: 0, 0
-  index: -1
+bounds:184,308,98,115
+rotate:90
 Hip
-  rotate: false
-  xy: 2, 425
-  size: 78, 56
-  orig: 78, 56
-  offset: 0, 0
-  index: -1
+bounds:2,425,78,56
 Shoulder_L
-  rotate: true
-  xy: 2, 350
-  size: 73, 74
-  orig: 73, 74
-  offset: 0, 0
-  index: -1
+bounds:2,350,73,74
+rotate:90
 Shoulder_R
-  rotate: true
-  xy: 236, 408
-  size: 60, 81
-  orig: 60, 81
-  offset: 0, 0
-  index: -1
+bounds:236,408,60,81
+rotate:90
 body
-  rotate: true
-  xy: 82, 424
-  size: 56, 79
-  orig: 56, 79
-  offset: 0, 0
-  index: -1
+bounds:82,424,56,79
+rotate:90
